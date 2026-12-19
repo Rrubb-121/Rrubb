@@ -1,6 +1,6 @@
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心
-Description: 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，适用于 iPhone。
+Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（仅限 iPhone）。
 Maintainer: Rrubb
 Author: evgeniy558（Rrubb维护版）
 Section: Tweaks
@@ -12,14 +12,14 @@ Version: 3.0-beta+ccborderpower.v29-1
 Installed-Size: 17663
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v29-1_iphoneos-arm64.deb
-Size: 6233856
-MD5sum: 8d3b78a8390ac2e448b28e9781f0b6be
-SHA1: f1b4b32dfcbf179c66bf784c82b2cd2e04d48ccc
-SHA256: d6cbc405d746a64791669a994ecbce78debd1c30bcbc952b6efd6808b19faa43
+Size: 6232050
+MD5sum: 0bc027672ccb0c770e9f0c5c52870950
+SHA1: 378b9b796fbf241931a92f9e0e162c3ac5ed159e
+SHA256: 3509f08b267fe8c897f964424b406780e01df5e4f75c4ecbce5c18a0935892ea
 
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心
-Description: 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，适用于 iPhone。
+Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（仅限 iPhone）。
 Maintainer: Rrubb
 Author: evgeniy558（Rrubb维护版）
 Section: Tweaks
@@ -39,7 +39,7 @@ SHA256: 149320f95c9f5c5685bc3884f8624eea50425380fd31fa692851fcf61b68c669
 
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心
-Description: 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，适用于 iPhone。
+Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（仅限 iPhone）。
 Maintainer: Rrubb
 Author: evgeniy558（Rrubb维护版）
 Section: Tweaks
@@ -58,7 +58,7 @@ SHA256: 1f15c4ceebcacb813c18cba582c369b2ded96700e0cb67f6ee09dfd8097b1e6f
 
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心
-Description: 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，适用于 iPhone。
+Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（仅限 iPhone）。
 Maintainer: Rrubb
 Author: evgeniy558（Rrubb维护版）
 Section: Tweaks
@@ -110,6 +110,24 @@ Size: 8654
 MD5sum: 63bc73975a3a3e9555ad9594d9ce3527
 SHA1: f1cbd98c26ca6921c733755f5b5f1c5644cb8232
 SHA256: 60524d9ed2f0522202737f036db0e41063b0fc620ccde77d4781c40d81b4487e
+
+Package: com.local.widget17
+Name: Widget17 小组件刷新助手 (RootHide)
+Description: 面向 iOS 16 的桌面小组件原地刷新与诊断工具，支持小鹏刷新链路、只读宿主诊断、请求代次记录和宿主快照实验。
+Maintainer: Rrubb
+Author: Rrubb
+Section: Tweaks
+Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate | libellekit
+Architecture: iphoneos-arm64e
+Version: 0.3.28
+Installed-Size: 492
+Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.widget17.json
+SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.widget17.json
+Filename: pool/com.local.widget17_0.3.28_iphoneos-arm64e.deb
+Size: 105166
+MD5sum: 3546b5aceb1c396ec1698c079c46fb20
+SHA1: e065c55350290eab9ab3e7443c0f4df49781ecc1
+SHA256: 954432a2a18edf38d37c37941fd69be382cb01233c32485ac067108d76582c9e
 
 Package: com.rrubb.controlcenterkeeprefresh
 Name: 控制中心继续刷新(RootHide)
@@ -201,21 +219,3 @@ Size: 11238
 MD5sum: 6f3ce8e7df706a72cdf3cd6e682ba13c
 SHA1: 66e8398202aeac207811567e766fb51d9af4878e
 SHA256: 63de0ceebe75927673e8c2f223865ac874e8bce08484385fadbe551912e273f1
-
-Package: com.local.widget17
-Name: Widget17 小组件刷新助手 (RootHide)
-Description: 面向 iOS 16 的桌面小组件原地刷新与诊断工具，支持小鹏刷新链路、只读宿主诊断、请求代次记录和宿主快照实验。
-Maintainer: Rrubb
-Author: Rrubb
-Section: Tweaks
-Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate | libellekit
-Architecture: iphoneos-arm64e
-Version: 0.3.28
-Installed-Size: 492
-Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.widget17.json
-SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.widget17.json
-Filename: pool/com.local.widget17_0.3.28_iphoneos-arm64e.deb
-Size: 105166
-MD5sum: 3546b5aceb1c396ec1698c079c46fb20
-SHA1: e065c55350290eab9ab3e7443c0f4df49781ecc1
-SHA256: 954432a2a18edf38d37c37941fd69be382cb01233c32485ac067108d76582c9e
