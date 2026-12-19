@@ -4,21 +4,21 @@ Suite: stable
 Codename: rrubb
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e all
 Components: main
-Date: Sat, 19 Dec 2026 20:50:55 +0000
+Date: Sat, 19 Dec 2026 20:51:29 +0000
 Description: Rrubb自用源
 MD5Sum:
- 8c3bc0a6e70c0ab3d5949cd23b38f402       6971 Packages
- c5638dac8756f3fc82cf9e0a65e574eb       2295 Packages.gz
- df0d6e509063e472b912ea68caaab7a6       2482 Packages.bz2
+ d9831ec2c56e62dae562dfb25161c87c       7803 Packages
+ 7ec8a0f14d4f20deae1b417df3a78dfa       2407 Packages.gz
+ f38647d8eaed714b2733a6608e9dddd3       2620 Packages.bz2
 SHA1:
- c2f8d629e308fff7c3e68a497d57a0cb21f75d7e       6971 Packages
- 98bfc0b0229b9f4a82b35cea4fc078508a40d308       2295 Packages.gz
- f2e0c30ab80ac5ad29cec10c44fca3be81be2e01       2482 Packages.bz2
+ b48b5df7bff963effd238cd82a479fcadb196cde       7803 Packages
+ 586853e54ffad8644b642f75a7467799e2941df8       2407 Packages.gz
+ fd4c2e43f7387984f761762a6e06d7d6e4de0268       2620 Packages.bz2
 SHA256:
- 52b1b4977a7ce9a7fe7b5473e4c8b1439b3cb900defa481c19595b1d9a82b12f       6971 Packages
- c35bee832c6adc1c4d0191aac158e48880a5ec7467f141387ee63b97765cdd6e       2295 Packages.gz
- bfbad7d21cbb3835d025178df62493e81426b93ea7586831c5c69f6a9105e0fe       2482 Packages.bz2
+ f9e7062a0bca6ae75f57093f2b4c38ac12fe118243b58f71be8e5fade7b24f11       7803 Packages
+ 566dc42d12a85a55c5e4f8ca3b9c590eed617f4d4630ec49222b4fa990601987       2407 Packages.gz
+ c86999c0015f862d26d65fdf2629f1278732e3401bd145e22ddc1b3a3ba0ad86       2620 Packages.bz2
 SHA512:
- 6aece5b32c2717834c9425aa857098360e5c262ba385507f9f6eb8b7c9bb7658cdea6bde7dea75786d0414f7b003dedc5886f16f816c373a33d706940de6483e       6971 Packages
- af400021bea149d6db2b9ed895139401955dac66541ba4ecf267aa466da6eb130c6ff0f31d93fc263d16c85ea205873acb365efa81be9b608df2e5b1572739ca       2295 Packages.gz
- a8689e63453a0a8e40b5dfba6bbe526cae9b43a75813e970d80c3be81a7e3dd4df128d60cc084eeac238d0412ba6fb7e7d865e1c1f47bf0edc3f3b94f02c9131       2482 Packages.bz2
+ 0733df93b1f18058bdf6a18ec586f3cff07fc3ffe8eae9357887bdde06a12e8d85301964c0a088cbdde5dbb995c6bfee318596e7cf33856b3671240df0582c4d       7803 Packages
+ e2ec215cc09f6263a60b426f1330c9cfe20cd342e869f0a70eedf98bd145e617fc400ef51c6c7c84c0d331b35b0f406b6490307fc0d9281fbc56821192f6b9b6       2407 Packages.gz
+ 1f00fd12c6070b5c3de1aef5658c2d04216055b6acd06fba295cf4256dbaffa0217b163e508cc7b63a3cbab7d981f0437e5dfcfeb7e8bd52feecf0657a0badf3       2620 Packages.bz2

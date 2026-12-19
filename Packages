@@ -72,6 +72,24 @@ MD5sum: e36676856296efbd6ab192036fc7d21d
 SHA1: 12435b0b22c2d3a393cb94fa8674fb2f7eb2d61a
 SHA256: 815e8579656870da381dbba745a8e9d2325394c5b19f9a337901a3abcfe54e21
 
+Package: com.local.instantbanners
+Name: 即时通知横幅
+Description: 减少连续收到通知时横幅之间的等待，保留系统原有动画和自动关闭，并可在设置中开关。
+Maintainer: Rrubb
+Author: Rrubb
+Section: Tweaks
+Depends: mobilesubstrate | libellekit, preferenceloader, firmware (>= 16.3), firmware (<< 16.4)
+Architecture: iphoneos-arm64e
+Version: 1.0.0-test14
+Installed-Size: 188
+Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.instantbanners.json
+SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.instantbanners.json
+Filename: pool/com.local.instantbanners_1.0.0-test14_iphoneos-arm64e.deb
+Size: 8654
+MD5sum: 63bc73975a3a3e9555ad9594d9ce3527
+SHA1: f1cbd98c26ca6921c733755f5b5f1c5644cb8232
+SHA256: 60524d9ed2f0522202737f036db0e41063b0fc620ccde77d4781c40d81b4487e
+
 Package: com.local.widget17
 Name: Widget17 小组件刷新助手 (RootHide)
 Description: 面向 iOS 16 的桌面小组件原地刷新与诊断工具，支持小鹏刷新链路和只读宿主诊断。
