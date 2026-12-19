@@ -1,5 +1,9 @@
 {
-  "Description": "调整 iOS 16.3 的通知横幅显示时机，并在系统设置中提供开关。",
+  "Name": "即时通知横幅",
+  "Description": "减少连续收到通知时横幅之间的等待，保留系统原有动画和自动关闭，并可在设置中开关。",
+  "Author": "Rrubb",
+  "Maintainer": "Rrubb",
+  "Section": "Tweaks",
   "Depiction": "https://rrubb-121.github.io/Rrubb/depictions/com.local.instantbanners.json",
   "SileoDepiction": "https://rrubb-121.github.io/Rrubb/depictions/com.local.instantbanners.json"
 }

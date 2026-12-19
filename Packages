@@ -56,9 +56,9 @@ SHA256: ea7169a3c15ef857b5c1f7da07a2708e39e052b399dce1595fb3173d3d0b7ff7
 
 Package: com.local.instantbanners
 Name: 即时通知横幅
-Description: 调整 iOS 16.3 的通知横幅显示时机，并在系统设置中提供开关。
-Maintainer: Local Build
-Author: Local Build
+Description: 减少连续收到通知时横幅之间的等待，保留系统原有动画和自动关闭，并可在设置中开关。
+Maintainer: Rrubb
+Author: Rrubb
 Section: Tweaks
 Depends: mobilesubstrate | libellekit, preferenceloader, firmware (>= 16.3), firmware (<< 16.4)
 Architecture: iphoneos-arm64e
@@ -89,6 +89,25 @@ Size: 103484
 MD5sum: a1198f9d08ccbc3e359fc4f35aedbbec
 SHA1: b36e795087de3c98f8af896344d9588cbaf54c5a
 SHA256: 625f8e26e80b1aa4fb7f9f570f7e41a31c03b512cca44ef955daae81a1b3d066
+
+Package: com.xyzl.customnotisoundcn
+Name: 自定义通知声音
+Description: 自定义各应用及应用内联系人的通知声音和振动模式，支持设置振动时序与强度。
+Maintainer: xyzl
+Author: xyzl（Rrubb维护版）
+Section: Tweaks
+Depends: mobilesubstrate | libellekit, preferenceloader, com.opa334.altlist, firmware (>= 14.0)
+Architecture: iphoneos-arm64e
+Version: 1.7-3-1+haptics.32
+Installed-Size: 1180
+Pre-Depends: rootless-compat(>= 0.9)
+Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.xyzl.customnotisoundcn.json
+SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.xyzl.customnotisoundcn.json
+Filename: pool/com.xyzl.customnotisoundcn_1.7-3-1+haptics.32_iphoneos-arm64e.deb
+Size: 192036
+MD5sum: 055873450643a33753ab3a93e6648fb2
+SHA1: 1e8195a6f336d764da3349ca708e35d727f0628e
+SHA256: 2441d72500d83d8bab1c2cf30ddd93791dbb8ace215cfcaf4a36fde5325dc01f
 
 Package: io.github.local.sleepfocusnodim
 Name: 睡眠专注不变暗

@@ -6,6 +6,8 @@ on:
     paths:
       - "pool/**/*.deb"
       - "pool/*.deb"
+      - "tools/build-apt-index.py"
+      - ".github/workflows/rebuild-apt-index.yml"
 
 permissions:
   contents: write
@@ -16,6 +18,9 @@ jobs:
     steps:
       - name: Check out source
         uses: actions/checkout@v4
+
+      - name: Install Zstandard support
+        run: python3 -m pip install zstandard
 
       - name: Build package indexes
         run: python3 tools/build-apt-index.py .

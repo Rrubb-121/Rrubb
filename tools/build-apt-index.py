@@ -45,16 +45,25 @@ def read_ar_members(data: bytes):
 
 
 def read_control(package_path: Path) -> list[tuple[str, str]]:
-    control_archive = next(
+    control_member = next(
         (
-            payload
+            (name, payload)
             for name, payload in read_ar_members(package_path.read_bytes())
             if name.startswith("control.tar")
         ),
         None,
     )
-    if control_archive is None:
+    if control_member is None:
         raise ValueError(f"{package_path}: control archive is missing")
+    control_name, control_archive = control_member
+    if control_name.endswith(".zst"):
+        try:
+            import zstandard
+        except ImportError as exc:
+            raise RuntimeError(
+                "reading control.tar.zst requires the Python 'zstandard' package"
+            ) from exc
+        control_archive = zstandard.ZstdDecompressor().decompress(control_archive)
     with tarfile.open(fileobj=io.BytesIO(control_archive), mode="r:*") as archive:
         control_member = next(
             (
