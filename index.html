@@ -271,7 +271,8 @@
 
     .copy-button {
       display: inline-flex;
-      width: 58px;
+      min-width: 58px;
+      width: auto;
       height: 30px;
       align-items: center;
       justify-content: center;
@@ -298,10 +299,13 @@
     .copy-button svg { width: 12px; height: 12px; flex: 0 0 auto; }
 
     .copy-button.is-copied {
+      min-width: 78px;
       border-color: rgba(130, 229, 189, .24);
       background: rgba(100, 211, 164, .1);
       color: #a8e6c5;
     }
+
+    .copy-button.is-copied svg { display: none; }
 
     .source-url {
       display: block;
@@ -351,27 +355,11 @@
       white-space: nowrap;
     }
 
-    .detail-value svg { width: 13px; height: 13px; color: #78dab9; }
+    .detail-value svg { width: 7px; height: 7px; color: #8292ae; }
+    .detail-value.is-online svg { color: #78dab9; }
+    .detail-value.is-offline { color: #f0a39c; }
+    .detail-value.is-offline svg { color: #f0a39c; }
     .detail-value strong { color: #8eb0ff; font-size: 14px; }
-
-    .empty-note {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin: 15px 0 0;
-      color: #8395b5;
-      font-size: 11px;
-      line-height: 1.6;
-    }
-
-    .empty-note::before {
-      width: 5px;
-      height: 5px;
-      flex: 0 0 auto;
-      border-radius: 50%;
-      background: #6684bf;
-      content: "";
-    }
 
     .toast {
       position: fixed;
@@ -411,7 +399,6 @@
       .detail { min-height: 52px; padding: 9px 11px; }
       .detail-label { font-size: 9px; letter-spacing: .04em; }
       .detail-value { gap: 4px; font-size: 11px; }
-      .empty-note { margin-top: 12px; font-size: 10px; }
     }
 
     @media (max-width: 350px) {
@@ -471,19 +458,17 @@
 
     <div class="details" aria-label="软件源状态">
       <div class="detail">
-        <span class="detail-label">连接方式</span>
-        <span class="detail-value">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 2.8 8.4 7 10 4.2-1.6 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
-          已加密
+        <span class="detail-label">源状态</span>
+        <span class="detail-value is-online" id="source-status" aria-live="polite">
+          <svg viewBox="0 0 8 8" fill="currentColor" aria-hidden="true"><circle cx="4" cy="4" r="3.5"/></svg>
+          <span id="source-status-text">检测中</span>
         </span>
       </div>
       <div class="detail">
         <span class="detail-label">软件包</span>
-        <span class="detail-value"><strong>0</strong> 个</span>
+        <span class="detail-value"><strong id="package-count">—</strong> 个</span>
       </div>
     </div>
-
-    <p class="empty-note">目前还没有发布插件包。</p>
   </main>
 
   <div class="toast" id="toast" role="status" aria-live="polite">源地址已复制</div>
@@ -493,7 +478,32 @@
     const copyButton = document.getElementById('copy-button');
     const copyLabel = document.getElementById('copy-label');
     const toast = document.getElementById('toast');
+    const sourceStatus = document.getElementById('source-status');
+    const packageCount = document.getElementById('package-count');
+    const packagesUrl = new URL('Packages', window.location.href);
     let resetTimer;
+    const sourceStatusText = document.getElementById('source-status-text');
+
+    async function refreshSourceStatus() {
+      const requestUrl = new URL(packagesUrl);
+      requestUrl.searchParams.set('check', Date.now().toString());
+
+      try {
+        const response = await fetch(requestUrl, { cache: 'no-store' });
+        if (!response.ok) throw new Error('Source index is unavailable');
+
+        const packages = await response.text();
+        const count = (packages.match(/^Package:\s/gm) || []).length;
+        packageCount.textContent = count.toLocaleString('zh-CN');
+        sourceStatus.classList.remove('is-offline');
+        sourceStatus.classList.add('is-online');
+        sourceStatusText.textContent = '在线';
+      } catch {
+        sourceStatus.classList.remove('is-online');
+        sourceStatus.classList.add('is-offline');
+        sourceStatusText.textContent = '暂不可用';
+      }
+    }
 
     function copyWithLegacyMethod(value) {
       const helper = document.createElement('textarea');
@@ -529,18 +539,25 @@
 
       copyButton.classList.add('is-copied');
       copyButton.setAttribute('aria-label', '源地址已复制');
-      copyLabel.textContent = '已复制';
+      copyLabel.textContent = '复制成功';
+      toast.textContent = '源地址复制成功';
       toast.classList.add('show');
       window.clearTimeout(resetTimer);
       resetTimer = window.setTimeout(() => {
         copyButton.classList.remove('is-copied');
         copyButton.setAttribute('aria-label', '复制源地址');
         copyLabel.textContent = '复制';
+        toast.textContent = '源地址已复制';
         toast.classList.remove('show');
       }, 1900);
     }
 
     copyButton.addEventListener('click', copySourceAddress);
+    refreshSourceStatus();
+    window.setInterval(refreshSourceStatus, 60000);
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) refreshSourceStatus();
+    });
   </script>
 </body>
 </html>
