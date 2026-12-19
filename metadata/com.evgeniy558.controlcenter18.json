@@ -1,0 +1,9 @@
+{
+  "Name": "ControlCenter18 控制中心",
+  "Description": "将 iOS 18 风格的控制中心带到 iOS 16 和 iOS 17，支持多页面、自定义模块、连接控制和右上角电源菜单。",
+  "Author": "evgeniy558 Rrubb维护版",
+  "Maintainer": "Rrubb",
+  "Section": "Tweaks",
+  "Depiction": "https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json",
+  "SileoDepiction": "https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json"
+}
