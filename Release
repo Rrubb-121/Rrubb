@@ -1,5 +1,5 @@
 Origin: Rrubb-121
-Label: Rrubb 源
+Label: Rrubb 自用源
 Suite: stable
 Codename: rrubb
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e all
@@ -22,3 +22,4 @@ SHA512:
  cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e          0 Packages
  2e5247dde5799863460d50de4380c6fc7c7d5bd46ad677030a6da236e482bfc9a616b312d9c63ec2c42d9f2942c7bd0c0f142572df973c654c4bc11ece688d37         20 Packages.gz
  6de201dfed1d45412509c65deb34690dc2d09c6aafccfe491fd2f440f92842b9c755b61dc7bcdd4cc0c9f18cf46c2b3a1241e99c4c2a33fff5555e7b2f0b6348         14 Packages.bz2
+
