@@ -1,9 +1,9 @@
 {
   "Name": "ControlCenter18 控制中心",
-  "Description": "iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（仅限 iPhone）。",
+  "Description": "iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（仅限 iPhone）。\n ControlCenter18 将 iOS 18 控制中心带到 iOS 16 和 iOS 17；模块、页面和手势均按 iOS 18 的方式运行，不是主题或简单换肤。\n 仅支持 iPhone，不支持 iPad。可创建多个页面并滑动切换，也可调整模块尺寸；部分模块支持更灵活的尺寸。\n 可直接在控制中心添加、移动或移除模块，无需进入设置。连接模块集中管理 Wi-Fi、蓝牙、隔空投送、蜂窝数据、个人热点、VPN 和飞行模式。\n 音乐播放器显示专辑封面与匹配歌曲颜色的光效；还包括专注模式、手电筒、计时器、计算器、相机、扫码器、静音、听力、快捷指令和打开应用等模块。\n 设置位于“设置 → ControlCenter18”。安装后默认关闭，请手动启用并注销 SpringBoard；设置中可保存和导入布局预设，也可提交崩溃日志（日志保留 3 天）。\n 使用前请关闭其他会更改控制中心主题、模块样式或布局的插件，以免冲突。本插件仍为测试版；遇到问题时可从设置中提交崩溃日志。",
   "Author": "evgeniy558（Rrubb维护版）",
   "Maintainer": "Rrubb",
   "Section": "Tweaks",
-  "Depiction": "https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json",
-  "SileoDepiction": "https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json"
+  "Depiction": "https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18-v29-1.json",
+  "SileoDepiction": "https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18-v29-1.json"
 }
