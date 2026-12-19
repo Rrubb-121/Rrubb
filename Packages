@@ -1,8 +1,8 @@
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心
-Description: 将 iOS 18 风格的控制中心带到 iOS 16 和 iOS 17，支持多页面、自定义模块、连接控制和右上角电源菜单。
+Description: 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，适用于 iPhone。
 Maintainer: Rrubb
-Author: evgeniy558 Rrubb维护版
+Author: evgeniy558（Rrubb维护版）
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
 Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
@@ -19,9 +19,9 @@ SHA256: d6cbc405d746a64791669a994ecbce78debd1c30bcbc952b6efd6808b19faa43
 
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心
-Description: 将 iOS 18 风格的控制中心带到 iOS 16 和 iOS 17，支持多页面、自定义模块、连接控制和右上角电源菜单。
+Description: 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，适用于 iPhone。
 Maintainer: Rrubb
-Author: evgeniy558 Rrubb维护版
+Author: evgeniy558（Rrubb维护版）
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
 Icon: file:///Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
@@ -36,6 +36,25 @@ Size: 6344654
 MD5sum: b6aeb2d268115e0833b20b7c8f6e24ba
 SHA1: eb70dc518e8405bda14fb2df90169f7107dab9d1
 SHA256: 149320f95c9f5c5685bc3884f8624eea50425380fd31fa692851fcf61b68c669
+
+Package: com.evgeniy558.controlcenter18
+Name: ControlCenter18 控制中心
+Description: 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，适用于 iPhone。
+Maintainer: Rrubb
+Author: evgeniy558（Rrubb维护版）
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
+Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
+SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
+Architecture: iphoneos-arm64
+Version: 3.0-beta+ccborderpower.v31
+Installed-Size: 17689
+Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
+Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v31_iphoneos-arm64.deb
+Size: 6236956
+MD5sum: 404da0f005d687bd74386a203d847247
+SHA1: 9dd60463705be231b5cb30635a435395ff1a33bd
+SHA256: 50aa2f29aac6334df17b25c23935417e3bdb2f87ca23a7101e34bd65be96bb69
 
 Package: com.local.faceidfast16
 Name: 面容窗口快速关闭 (RootHide)
