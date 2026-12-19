@@ -119,24 +119,6 @@ Author: Rrubb
 Section: Tweaks
 Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate | libellekit
 Architecture: iphoneos-arm64e
-Version: 0.3.28
-Installed-Size: 492
-Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.widget17.json
-SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.widget17.json
-Filename: pool/com.local.widget17_0.3.28_iphoneos-arm64e.deb
-Size: 105166
-MD5sum: 3546b5aceb1c396ec1698c079c46fb20
-SHA1: e065c55350290eab9ab3e7443c0f4df49781ecc1
-SHA256: 954432a2a18edf38d37c37941fd69be382cb01233c32485ac067108d76582c9e
-
-Package: com.local.widget17
-Name: Widget17 小组件刷新助手 (RootHide)
-Description: 面向 iOS 16 的桌面小组件原地刷新与诊断工具，支持小鹏刷新链路、只读宿主诊断、请求代次记录、宿主快照实验和视图指纹诊断。
-Maintainer: Rrubb
-Author: Rrubb
-Section: Tweaks
-Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate | libellekit
-Architecture: iphoneos-arm64e
 Version: 0.3.29
 Installed-Size: 492
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.widget17.json
