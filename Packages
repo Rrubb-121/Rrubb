@@ -65,14 +65,14 @@ Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceload
 Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18-v29-1.json
 Architecture: iphoneos-arm64
-Version: 3.0-beta+ccborderpower.v31
+Version: 3.0-beta+ccborderpower.v32-1
 Installed-Size: 17689
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18-v29-1.json
-Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v31_iphoneos-arm64.deb
-Size: 6236956
-MD5sum: f84067166aabc79b9270b60e228daf5f
-SHA1: f9fb5ea9d7b66a6c67945a033928e36bce3e68f1
-SHA256: 1f15c4ceebcacb813c18cba582c369b2ded96700e0cb67f6ee09dfd8097b1e6f
+Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v32-1_iphoneos-arm64.deb
+Size: 6238376
+MD5sum: 47eda0387899dd7c1731aa5ad4579b6a
+SHA1: a483d61871a629e7772717afa84ba1c6955af282
+SHA256: 371c5eff627af04f2ce63e71157601b39a884bae5cced3caf5ee923856d5309a
 
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心
@@ -90,15 +90,15 @@ Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceload
 Icon: file:///Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18-v29-1.json
 Architecture: iphoneos-arm64e
-Version: 3.0-beta+ccborderpower.v31
+Version: 3.0-beta+ccborderpower.v32-1
 Installed-Size: 35379
 Pre-Depends: rootless-compat (>= 0.9)
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18-v29-1.json
-Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v31_iphoneos-arm64e_roothide.deb
-Size: 6345184
-MD5sum: 2048a18d709580e1c8052884c76f8f44
-SHA1: 5b278b1af126f1635d141395c78e83e4cab3d008
-SHA256: 01bf5a4e54b32acd76e4414d12bf8dbc63354d7f0d885941ad5313a4a3dc4e13
+Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v32-1_iphoneos-arm64e_roothide.deb
+Size: 6347160
+MD5sum: 4c6ca6058f89998df6ab20c68a84fc5a
+SHA1: 4f84c82cc32a3154a208da4d6b243b8c68006a51
+SHA256: 8dc55fdd03f5e1c946fa447edac79f691080148ffd1a266bc43c76d75cec14ab
 
 Package: com.local.faceidfast16
 Name: 面容窗口快速关闭 (RootHide)
