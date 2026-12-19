@@ -2,36 +2,33 @@
 <html lang="zh-CN"><head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090b12">
+  <meta name="theme-color" content="#080a0f">
   <meta name="description" content="Rrubb 自用源，面向 Sileo 的个人 iOS 越狱软件源。">
   <title>Rrubb 自用源</title>
   <style>
     :root {
       color-scheme: dark;
-      --bg: #090b12;
-      --panel: rgba(18, 22, 33, .72);
-      --panel-solid: #121621;
-      --line: rgba(255,255,255,.10);
-      --text: #f5f7fb;
-      --muted: #929aae;
-      --soft: #c2c8d7;
-      --accent: #91f7c7;
-      --accent-strong: #55e9ac;
-      --blue: #8798ff;
-      --shadow: 0 26px 80px rgba(0,0,0,.42);
+      --bg: #080a0f;
+      --panel: rgba(20, 24, 34, .72);
+      --panel-strong: #151a26;
+      --line: rgba(255,255,255,.11);
+      --text: #f4f7fb;
+      --muted: #929aaa;
+      --soft: #c5cada;
+      --mint: #9bf4cb;
+      --violet: #a4a9ff;
     }
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    html, body { min-height: 100%; }
     body {
       margin: 0;
       min-width: 320px;
-      background:
-        radial-gradient(circle at 82% 4%, rgba(135,152,255,.16), transparent 30rem),
-        radial-gradient(circle at 15% 48%, rgba(85,233,172,.10), transparent 26rem),
-        var(--bg);
       color: var(--text);
+      background:
+        radial-gradient(ellipse at 76% 18%, rgba(164,169,255,.18), transparent 28rem),
+        radial-gradient(ellipse at 18% 80%, rgba(155,244,203,.10), transparent 24rem),
+        var(--bg);
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.5;
     }
     body::before {
       position: fixed;
@@ -39,154 +36,100 @@
       z-index: -1;
       pointer-events: none;
       content: "";
-      opacity: .28;
-      background-image: linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
-      background-size: 42px 42px;
-      mask-image: linear-gradient(to bottom, black, transparent 78%);
+      background-image: linear-gradient(rgba(255,255,255,.023) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.023) 1px, transparent 1px);
+      background-size: 44px 44px;
+      mask-image: linear-gradient(to bottom, black, transparent 86%);
     }
-    a { color: inherit; }
-    .shell { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
-    .nav { display: flex; align-items: center; justify-content: space-between; padding: 26px 0; }
-    .brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; font-weight: 760; letter-spacing: -.02em; }
-    .brand-mark { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid rgba(145,247,199,.5); border-radius: 11px; background: linear-gradient(145deg, rgba(145,247,199,.22), rgba(135,152,255,.18)); color: var(--accent); font-size: 15px; }
-    .brand small { display: block; margin-top: 1px; color: var(--muted); font-size: 10px; font-weight: 650; letter-spacing: .16em; text-transform: uppercase; }
-    .nav-link { color: var(--muted); font-size: 13px; text-decoration: none; transition: color .2s ease; }
-    .nav-link:hover { color: var(--text); }
-    .hero { display: grid; grid-template-columns: 1.12fr .88fr; gap: 58px; align-items: center; min-height: 620px; padding: 70px 0 92px; }
-    .eyebrow { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 22px; color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
-    .eyebrow::before { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 18px var(--accent); content: ""; }
-    h1 { max-width: 680px; margin: 0; font-size: clamp(3.4rem, 7vw, 6.7rem); line-height: .94; letter-spacing: -.075em; }
-    .lead { max-width: 540px; margin: 28px 0 0; color: var(--soft); font-size: clamp(1.08rem, 2vw, 1.28rem); line-height: 1.7; }
-    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
-    .button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 48px; padding: 0 18px; border: 1px solid transparent; border-radius: 13px; font-size: 14px; font-weight: 750; text-decoration: none; transition: transform .2s ease, border-color .2s ease, background .2s ease; }
+    .shell { width: min(1040px, calc(100% - 44px)); margin: 0 auto; }
+    .page { min-height: 100svh; display: flex; flex-direction: column; }
+    header { display: flex; align-items: center; justify-content: space-between; padding: 25px 0; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-size: 15px; font-weight: 760; letter-spacing: -.02em; }
+    .mark { display: grid; place-items: center; width: 33px; height: 33px; border: 1px solid rgba(155,244,203,.48); border-radius: 11px; background: linear-gradient(145deg, rgba(155,244,203,.22), rgba(164,169,255,.18)); color: var(--mint); }
+    .brand small { display: block; margin-top: 1px; color: var(--muted); font-size: 9px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    .header-note { color: var(--muted); font-size: 12px; }
+    .hero { flex: 1; display: grid; grid-template-columns: 1.05fr .95fr; gap: 70px; align-items: center; padding: 26px 0 48px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 19px; color: var(--mint); font-size: 11px; font-weight: 760; letter-spacing: .16em; text-transform: uppercase; }
+    .eyebrow::before { width: 6px; height: 6px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 15px var(--mint); content: ""; }
+    h1 { max-width: 590px; margin: 0; font-size: clamp(3.1rem, 6vw, 5.7rem); line-height: .94; letter-spacing: -.075em; }
+    h1 em { color: var(--mint); font-style: normal; }
+    .intro { max-width: 430px; margin: 23px 0 0; color: var(--soft); font-size: 16px; line-height: 1.7; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 29px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 0 16px; border-radius: 12px; font-size: 13px; font-weight: 760; text-decoration: none; transition: transform .2s ease, background .2s ease, border-color .2s ease; }
     .button:hover { transform: translateY(-2px); }
-    .button-primary { background: var(--accent); color: #07130e; box-shadow: 0 14px 34px rgba(85,233,172,.18); }
-    .button-primary:hover { background: #b0ffdc; }
-    .button-secondary { border-color: var(--line); background: rgba(255,255,255,.035); color: var(--text); }
-    .button-secondary:hover { border-color: rgba(255,255,255,.22); background: rgba(255,255,255,.07); }
-    .meta { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 30px; color: var(--muted); font-size: 12px; }
-    .meta span { display: inline-flex; align-items: center; gap: 7px; }
-    .meta i { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
-    .orbit { position: relative; min-height: 430px; }
-    .orbital-ring { position: absolute; inset: 8% 2%; border: 1px solid rgba(145,247,199,.15); border-radius: 50%; transform: rotate(-18deg) scaleY(.62); }
-    .orbital-ring::before, .orbital-ring::after { position: absolute; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 20px var(--accent); content: ""; }
-    .orbital-ring::before { top: 13%; right: 11%; }
-    .orbital-ring::after { bottom: 8%; left: 13%; width: 7px; height: 7px; background: var(--blue); box-shadow: 0 0 20px var(--blue); }
-    .source-card { position: absolute; inset: 13% 8% auto; padding: 28px; border: 1px solid rgba(255,255,255,.13); border-radius: 24px; background: linear-gradient(155deg, rgba(28,35,51,.92), rgba(14,18,28,.82)); box-shadow: var(--shadow); backdrop-filter: blur(18px); }
-    .source-card::after { position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(120deg, rgba(255,255,255,.10), transparent 34%); pointer-events: none; content: ""; }
-    .card-top { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-    .card-label { color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .15em; text-transform: uppercase; }
-    .status { display: inline-flex; align-items: center; gap: 7px; padding: 6px 9px; border: 1px solid rgba(145,247,199,.24); border-radius: 999px; color: var(--accent); background: rgba(145,247,199,.08); font-size: 11px; font-weight: 700; }
-    .status::before { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px var(--accent); content: ""; }
-    .card-title { position: relative; z-index: 1; margin: 52px 0 8px; font-size: 27px; letter-spacing: -.045em; }
-    .card-copy { position: relative; z-index: 1; margin: 0; color: var(--muted); font-size: 13px; }
-    .source-box { position: relative; z-index: 1; display: flex; align-items: center; gap: 8px; margin-top: 24px; padding: 6px; border: 1px solid var(--line); border-radius: 12px; background: rgba(4,7,12,.52); }
-    .source-box code { min-width: 0; flex: 1; padding: 8px 9px; overflow: hidden; color: #e5ebf6; font-family: "SFMono-Regular", Consolas, monospace; font-size: 11px; text-overflow: ellipsis; white-space: nowrap; }
-    .copy { flex: 0 0 auto; border: 0; border-radius: 8px; padding: 9px 11px; background: rgba(255,255,255,.10); color: var(--text); cursor: pointer; font: inherit; font-size: 11px; font-weight: 700; }
-    .copy:hover { background: rgba(255,255,255,.17); }
-    .section { padding: 0 0 100px; }
-    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
-    .section-kicker { margin: 0 0 8px; color: var(--accent); font-size: 11px; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; }
-    h2 { margin: 0; font-size: clamp(1.8rem, 4vw, 2.7rem); letter-spacing: -.055em; }
-    .section-intro { max-width: 420px; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.7; }
-    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-    .feature { min-height: 190px; padding: 22px; border: 1px solid var(--line); border-radius: 18px; background: linear-gradient(155deg, rgba(255,255,255,.055), rgba(255,255,255,.018)); }
-    .feature-number { display: block; color: var(--accent); font-family: "SFMono-Regular", Consolas, monospace; font-size: 12px; }
-    .feature h3 { margin: 36px 0 7px; font-size: 17px; letter-spacing: -.025em; }
-    .feature p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.65; }
-    .install { display: grid; grid-template-columns: .85fr 1.15fr; gap: 14px; align-items: stretch; }
-    .install-copy, .install-steps { padding: 28px; border: 1px solid var(--line); border-radius: 18px; background: rgba(255,255,255,.03); }
-    .install-copy p { margin: 16px 0 0; color: var(--muted); font-size: 14px; line-height: 1.75; }
-    .step { display: grid; grid-template-columns: 34px 1fr; gap: 14px; padding: 5px 0 22px; }
-    .step + .step { padding-top: 22px; border-top: 1px solid var(--line); }
-    .step-index { display: grid; place-items: center; width: 30px; height: 30px; border: 1px solid rgba(145,247,199,.35); border-radius: 9px; color: var(--accent); font-family: "SFMono-Regular", Consolas, monospace; font-size: 12px; }
-    .step h3 { margin: 2px 0 4px; font-size: 14px; }
-    .step p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
-    footer { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 25px 0 34px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+    .primary { background: var(--mint); color: #09120e; box-shadow: 0 15px 32px rgba(155,244,203,.14); }
+    .primary:hover { background: #b8ffdc; }
+    .secondary { border: 1px solid var(--line); background: rgba(255,255,255,.035); color: var(--text); }
+    .secondary:hover { border-color: rgba(255,255,255,.25); background: rgba(255,255,255,.08); }
+    .source-line { display: flex; align-items: center; gap: 12px; margin-top: 24px; color: var(--muted); font-family: "SFMono-Regular", Consolas, monospace; font-size: 11px; }
+    .source-line::before { width: 24px; height: 1px; background: var(--line); content: ""; }
+    .visual { position: relative; min-height: 420px; display: grid; place-items: center; }
+    .halo { position: absolute; width: min(420px, 92%); aspect-ratio: 1; border: 1px solid rgba(155,244,203,.18); border-radius: 50%; transform: rotate(-25deg) scaleY(.66); }
+    .halo::before, .halo::after { position: absolute; width: 9px; height: 9px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 22px var(--mint); content: ""; }
+    .halo::before { top: 7%; right: 17%; }
+    .halo::after { bottom: 8%; left: 15%; width: 7px; height: 7px; background: var(--violet); box-shadow: 0 0 19px var(--violet); }
+    .card { position: relative; width: min(390px, 100%); padding: 25px; border: 1px solid rgba(255,255,255,.14); border-radius: 22px; background: linear-gradient(145deg, rgba(32,38,54,.94), rgba(14,17,26,.88)); box-shadow: 0 30px 75px rgba(0,0,0,.45); backdrop-filter: blur(18px); }
+    .card::before { position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(120deg, rgba(255,255,255,.11), transparent 34%); pointer-events: none; content: ""; }
+    .card-head { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .label { color: var(--muted); font-size: 10px; font-weight: 760; letter-spacing: .16em; text-transform: uppercase; }
+    .online { display: inline-flex; align-items: center; gap: 6px; padding: 5px 8px; border: 1px solid rgba(155,244,203,.24); border-radius: 999px; color: var(--mint); background: rgba(155,244,203,.08); font-size: 10px; font-weight: 760; }
+    .online::before { width: 5px; height: 5px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 10px var(--mint); content: ""; }
+    .card-name { position: relative; margin: 58px 0 6px; font-size: 29px; letter-spacing: -.055em; }
+    .card-sub { position: relative; margin: 0; color: var(--muted); font-size: 12px; }
+    .metric-row { position: relative; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 25px; }
+    .metric { padding: 13px; border: 1px solid var(--line); border-radius: 12px; background: rgba(5,8,13,.38); }
+    .metric b { display: block; font-size: 18px; letter-spacing: -.04em; }
+    .metric span { display: block; margin-top: 4px; color: var(--muted); font-size: 10px; }
+    .address { position: relative; display: flex; align-items: center; gap: 7px; margin-top: 10px; padding: 5px; border: 1px solid var(--line); border-radius: 11px; background: rgba(5,8,13,.5); }
+    .address code { min-width: 0; flex: 1; overflow: hidden; padding: 7px 8px; color: #e4eaf5; font-family: "SFMono-Regular", Consolas, monospace; font-size: 10px; text-overflow: ellipsis; white-space: nowrap; }
+    .copy { flex: 0 0 auto; border: 0; border-radius: 8px; padding: 8px 10px; background: rgba(255,255,255,.10); color: var(--text); cursor: pointer; font: inherit; font-size: 10px; font-weight: 760; }
+    .copy:hover { background: rgba(255,255,255,.18); }
+    footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 0 24px; border-top: 1px solid var(--line); color: var(--muted); font-size: 11px; }
     footer a { color: var(--soft); text-decoration: none; }
     footer a:hover { color: var(--text); }
-    .toast { position: fixed; right: 20px; bottom: 20px; z-index: 5; padding: 11px 14px; border: 1px solid rgba(145,247,199,.24); border-radius: 11px; background: #12231d; color: var(--accent); font-size: 12px; opacity: 0; transform: translateY(8px); pointer-events: none; transition: opacity .2s ease, transform .2s ease; }
+    .toast { position: fixed; right: 18px; bottom: 18px; padding: 10px 13px; border: 1px solid rgba(155,244,203,.24); border-radius: 10px; background: #12251d; color: var(--mint); font-size: 11px; opacity: 0; transform: translateY(7px); pointer-events: none; transition: opacity .2s ease, transform .2s ease; }
     .toast.show { opacity: 1; transform: translateY(0); }
-    @media (max-width: 820px) { .hero { grid-template-columns: 1fr; gap: 28px; min-height: 0; padding-top: 54px; } .orbit { min-height: 370px; } .source-card { inset: 11% 5% auto; } .grid, .install { grid-template-columns: 1fr; } .section-head { display: block; } .section-intro { margin-top: 12px; } }
-    @media (max-width: 520px) { .shell { width: min(100% - 28px, 1120px); } .nav-link { display: none; } h1 { font-size: 3.7rem; } .hero { padding-bottom: 70px; } .source-card { padding: 20px; } .card-title { margin-top: 42px; } .source-box { align-items: stretch; flex-direction: column; } .copy { width: 100%; } footer { align-items: flex-start; flex-direction: column; } }
+    @media (max-width: 780px) { .hero { grid-template-columns: 1fr; gap: 30px; padding-top: 42px; } .visual { min-height: 350px; } .card { width: min(390px, 96%); } }
+    @media (max-width: 520px) { .shell { width: min(100% - 28px, 1040px); } .header-note { display: none; } header { padding: 18px 0; } h1 { font-size: 3.55rem; } .intro { font-size: 14px; } .visual { min-height: 320px; } .card { padding: 20px; } .card-name { margin-top: 42px; } footer { align-items: flex-start; flex-direction: column; gap: 7px; } }
   </style>
 </head>
 <body>
-  <header class="shell nav">
-    <a class="brand" href="#top" aria-label="Rrubb 自用源首页">
-      <span class="brand-mark">R</span>
-      <span>Rrubb<small>Personal repo</small></span>
-    </a>
-    <a class="nav-link" href="#install">如何添加到 Sileo&nbsp; ↘</a>
-  </header>
-
-  <main id="top">
-    <section class="shell hero">
-      <div>
+  <div class="page">
+    <header class="shell">
+      <a class="brand" href="#top" aria-label="Rrubb 自用源首页"><span class="mark">R</span><span>Rrubb<small>Personal repo</small></span></a>
+      <span class="header-note">PRIVATE IOS SOURCE&nbsp; / &nbsp;2026</span>
+    </header>
+    <main class="shell hero" id="top">
+      <section>
         <p class="eyebrow">Rrubb 自用源</p>
-        <h1>为自己的<br><em>iPhone</em> 留一块空间。</h1>
-        <p class="lead">一个简洁、轻量的个人越狱软件源。把真正会用到的插件放在这里，随时从 Sileo 取用。</p>
-        <div class="actions">
-          <a class="button button-primary" href="sileo://source/https://rrubb-121.github.io/Rrubb/">添加到 Sileo <span aria-hidden="true">↗</span></a>
-          <a class="button button-secondary" href="#install">查看添加方式</a>
-        </div>
-        <div class="meta" aria-label="源信息">
-          <span><i></i>HTTPS 已启用</span>
-          <span><i></i>当前 0 个插件包</span>
-          <span><i></i>仅供个人使用</span>
-        </div>
-      </div>
-
-      <div class="orbit" aria-label="源地址卡片">
-        <div class="orbital-ring" aria-hidden="true"></div>
-        <article class="source-card">
-          <div class="card-top"><span class="card-label">Repository status</span><span class="status">Online</span></div>
-          <h2 class="card-title">Rrubb / source</h2>
-          <p class="card-copy">Flat APT repository · Sileo ready</p>
-          <div class="source-box">
-            <code id="source-url">https://rrubb-121.github.io/Rrubb/</code>
-            <button class="copy" type="button" id="copy-button">复制地址</button>
-          </div>
+        <h1>只留下<br>你会用到的<br><em>插件。</em></h1>
+        <p class="intro">轻量、私用、随时可取。一个为自己的 iPhone 准备的 Sileo 软件源。</p>
+        <div class="actions"><a class="button primary" href="sileo://source/https://rrubb-121.github.io/Rrubb/">添加到 Sileo <span aria-hidden="true">↗</span></a><button class="button secondary" type="button" id="copy-inline">复制源地址</button></div>
+        <div class="source-line">https://rrubb-121.github.io/Rrubb/</div>
+      </section>
+      <section class="visual" aria-label="Rrubb 源状态">
+        <div class="halo" aria-hidden="true"></div>
+        <article class="card">
+          <div class="card-head"><span class="label">Repository status</span><span class="online">Online</span></div>
+          <h2 class="card-name">Rrubb / source</h2>
+          <p class="card-sub">Flat APT repository · Sileo ready</p>
+          <div class="metric-row"><div class="metric"><b>0</b><span>PACKAGES</span></div><div class="metric"><b>HTTPS</b><span>CONNECTION</span></div></div>
+          <div class="address"><code id="source-url">https://rrubb-121.github.io/Rrubb/</code><button class="copy" type="button" id="copy-button">复制</button></div>
         </article>
-      </div>
-    </section>
-
-    <section class="shell section" id="about">
-      <div class="section-head">
-        <div><p class="section-kicker">Designed for daily use</p><h2>少一点噪音，<br>多一点掌控。</h2></div>
-        <p class="section-intro">这是一个为个人设备维护的源。页面会保持轻量，插件会在准备好后陆续加入。</p>
-      </div>
-      <div class="grid">
-        <article class="feature"><span class="feature-number">01 / PRIVATE</span><h3>自用优先</h3><p>只保留你真正需要的插件，让源列表干净、明确。</p></article>
-        <article class="feature"><span class="feature-number">02 / APT</span><h3>标准源结构</h3><p>兼容 Sileo 的 APT 索引，后续上传 deb 后即可直接安装。</p></article>
-        <article class="feature"><span class="feature-number">03 / SIMPLE</span><h3>打开就能添加</h3><p>在 iPhone 上点击按钮，或复制地址到 Sileo 的 Sources。</p></article>
-      </div>
-    </section>
-
-    <section class="shell section" id="install">
-      <div class="section-head"><div><p class="section-kicker">Quick setup</p><h2>三步添加源</h2></div><p class="section-intro">整个过程只需要几十秒，添加后可以在 Sources 页面刷新索引。</p></div>
-      <div class="install">
-        <div class="install-copy"><p class="section-kicker">Sileo</p><h2>从这里开始。</h2><p>如果你正在 iPhone 上浏览，直接点击上方绿色按钮。Sileo 会接收源地址并打开添加确认。</p></div>
-        <div class="install-steps">
-          <div class="step"><span class="step-index">01</span><div><h3>点击“添加到 Sileo”</h3><p>系统会跳转到 Sileo 的添加源界面。</p></div></div>
-          <div class="step"><span class="step-index">02</span><div><h3>确认源地址</h3><p>检查地址为 rrubb-121.github.io/Rrubb/，然后确认添加。</p></div></div>
-          <div class="step"><span class="step-index">03</span><div><h3>刷新 Sources</h3><p>现在源是空的。插件包上传后，刷新即可看到新内容。</p></div></div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="shell"><span>© 2026 Rrubb 自用源</span><a href="https://github.com/Rrubb-121/Rrubb">View on GitHub&nbsp; ↗</a></footer>
+      </section>
+    </main>
+    <footer class="shell"><span>只为个人设备维护</span><a href="https://github.com/Rrubb-121/Rrubb">View on GitHub&nbsp; ↗</a></footer>
+  </div>
   <div class="toast" id="toast" role="status" aria-live="polite">源地址已复制</div>
   <script>
-    const copyButton = document.getElementById('copy-button');
-    const sourceUrl = document.getElementById('source-url').textContent;
+    const url = document.getElementById('source-url').textContent;
     const toast = document.getElementById('toast');
-    copyButton.addEventListener('click', async () => {
-      try { await navigator.clipboard.writeText(sourceUrl); } catch { return; }
+    async function copySource() {
+      try { await navigator.clipboard.writeText(url); } catch { return; }
       toast.classList.add('show');
-      setTimeout(() => toast.classList.remove('show'), 1800);
-    });
+      setTimeout(() => toast.classList.remove('show'), 1700);
+    }
+    document.getElementById('copy-button').addEventListener('click', copySource);
+    document.getElementById('copy-inline').addEventListener('click', copySource);
   </script>
 
-</body><div id="codex-browser-sidebar-comments-root" style="position: fixed; inset: 0px; pointer-events: none; z-index: 2147483647;"></div></html>
+</body></html>
