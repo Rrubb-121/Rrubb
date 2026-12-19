@@ -32,10 +32,10 @@ Installed-Size: 35331
 Pre-Depends: rootless-compat (>= 0.9)
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v29-1_iphoneos-arm64e_roothide.deb
-Size: 6344654
-MD5sum: b6aeb2d268115e0833b20b7c8f6e24ba
-SHA1: eb70dc518e8405bda14fb2df90169f7107dab9d1
-SHA256: 149320f95c9f5c5685bc3884f8624eea50425380fd31fa692851fcf61b68c669
+Size: 6342772
+MD5sum: e85985e16f6532e8d8d132c722cf20c2
+SHA1: 95ea5f7c806bbfc2ef6e05ac490b41a7e12ca799
+SHA256: a19578a133f1ae8d0e83c572b823e89e6fc99b94db1681cad82e0d0172c1fdc9
 
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心
