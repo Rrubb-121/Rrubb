@@ -12,11 +12,11 @@ Author: evgeniy558（Rrubb维护版）
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
 Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
-SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18-v29-1.json
+SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Architecture: iphoneos-arm64
 Version: 3.0-beta+ccborderpower.v29-1
 Installed-Size: 17663
-Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18-v29-1.json
+Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v29-1_iphoneos-arm64.deb
 Size: 6232060
 MD5sum: 9660eee4d70c0433e396ea2e9b70da90
@@ -37,12 +37,12 @@ Author: evgeniy558（Rrubb维护版）
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
 Icon: file:///Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
-SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18-v29-1.json
+SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Architecture: iphoneos-arm64e
 Version: 3.0-beta+ccborderpower.v29-1
 Installed-Size: 35331
 Pre-Depends: rootless-compat (>= 0.9)
-Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18-v29-1.json
+Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v29-1_iphoneos-arm64e_roothide.deb
 Size: 6342778
 MD5sum: 00971fdc4913d185c317a680d1208ff2
@@ -63,11 +63,11 @@ Author: evgeniy558（Rrubb维护版）
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
 Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
-SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18-v29-1.json
+SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Architecture: iphoneos-arm64
 Version: 3.0-beta+ccborderpower.v32-1
 Installed-Size: 17689
-Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18-v29-1.json
+Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v32-1_iphoneos-arm64.deb
 Size: 6238376
 MD5sum: 47eda0387899dd7c1731aa5ad4579b6a
@@ -88,12 +88,12 @@ Author: evgeniy558（Rrubb维护版）
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
 Icon: file:///Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
-SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18-v29-1.json
+SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Architecture: iphoneos-arm64e
 Version: 3.0-beta+ccborderpower.v32-1
 Installed-Size: 35379
 Pre-Depends: rootless-compat (>= 0.9)
-Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18-v29-1.json
+Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v32-1_iphoneos-arm64e_roothide.deb
 Size: 6347160
 MD5sum: 4c6ca6058f89998df6ab20c68a84fc5a
