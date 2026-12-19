@@ -1,3 +1,20 @@
+Package: com.local.faceidfast16
+Name: 面容窗口快速关闭 (RootHide)
+Description: iOS 16.3.1 面容验证窗口快速关闭与操作恢复。
+Maintainer: Rrubb
+Author: Rrubb
+Section: Tweaks
+Depends: firmware (>= 16.3.1), firmware (<< 16.4), mobilesubstrate | libellekit
+Conflicts: com.udevs.quickdismissfaceid
+Architecture: iphoneos-arm64e
+Version: 0.2.4
+Installed-Size: 92
+Filename: pool/com.local.faceidfast16_0.2.4_iphoneos-arm64e.deb
+Size: 8994
+MD5sum: 35f87dfa445cccf99049593403d68715
+SHA1: 5f6486bb9cd415b68588621e976467fa1eae3edc
+SHA256: ea7169a3c15ef857b5c1f7da07a2708e39e052b399dce1595fb3173d3d0b7ff7
+
 Package: com.local.instantbanners
 Name: 即时通知横幅
 Description: 调整 iOS 16.3 的通知横幅显示时机，并在系统设置中提供开关。
