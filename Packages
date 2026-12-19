@@ -56,6 +56,26 @@ MD5sum: 404da0f005d687bd74386a203d847247
 SHA1: 9dd60463705be231b5cb30635a435395ff1a33bd
 SHA256: 50aa2f29aac6334df17b25c23935417e3bdb2f87ca23a7101e34bd65be96bb69
 
+Package: com.evgeniy558.controlcenter18
+Name: ControlCenter18 控制中心
+Description: 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，适用于 iPhone。
+Maintainer: Rrubb
+Author: evgeniy558（Rrubb维护版）
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
+Icon: file:///Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
+SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
+Architecture: iphoneos-arm64e
+Version: 3.0-beta+ccborderpower.v31
+Installed-Size: 35379
+Pre-Depends: rootless-compat (>= 0.9)
+Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
+Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v31_iphoneos-arm64e_roothide.deb
+Size: 6349536
+MD5sum: e13783b19be70a5bccb0db2966a2b28a
+SHA1: ba2d015341f4f2b35a5b906f157b67dd9185004a
+SHA256: 224395bc2fe76c175941a7b292783821530ce85e821692a1dac6fd8d75694f91
+
 Package: com.local.faceidfast16
 Name: 面容窗口快速关闭 (RootHide)
 Description: iOS 16.3.1 面容验证窗口快速关闭与操作恢复。
