@@ -1,0 +1,145 @@
+#!/usr/bin/env python3
+"""Build Debian-style indexes for the Rrubb iOS package source."""
+
+from __future__ import annotations
+
+import bz2
+import gzip
+import hashlib
+import io
+import sys
+import tarfile
+from datetime import datetime, timezone
+from pathlib import Path
+
+
+def read_ar_members(data: bytes):
+    if not data.startswith(b"!<arch>\n"):
+        raise ValueError("not a Debian ar archive")
+    offset = 8
+    while offset + 60 <= len(data):
+        header = data[offset : offset + 60]
+        if header[58:60] != b"\x60\n":
+            raise ValueError("invalid ar member header")
+        name = header[:16].decode("ascii").strip().rstrip("/")
+        size = int(header[48:58].decode("ascii").strip())
+        start = offset + 60
+        end = start + size
+        if end > len(data):
+            raise ValueError("truncated ar member")
+        yield name, data[start:end]
+        offset = end + (size % 2)
+
+
+def read_control(package_path: Path) -> list[tuple[str, str]]:
+    control_archive = next(
+        (
+            payload
+            for name, payload in read_ar_members(package_path.read_bytes())
+            if name.startswith("control.tar")
+        ),
+        None,
+    )
+    if control_archive is None:
+        raise ValueError(f"{package_path}: control archive is missing")
+    with tarfile.open(fileobj=io.BytesIO(control_archive), mode="r:*") as archive:
+        control_member = next(
+            (
+                member
+                for member in archive.getmembers()
+                if member.name.lstrip("./") == "control"
+            ),
+            None,
+        )
+        if control_member is None:
+            raise ValueError(f"{package_path}: control file is missing")
+        raw_control = archive.extractfile(control_member).read()
+
+    fields: list[tuple[str, str]] = []
+    current_index: int | None = None
+    text = raw_control.decode("utf-8", errors="replace").replace("\r\n", "\n")
+    for line in text.splitlines():
+        if line.startswith((" ", "\t")) and current_index is not None:
+            key, value = fields[current_index]
+            fields[current_index] = (key, value + "\n" + line)
+            continue
+        if ":" not in line:
+            continue
+        key, value = line.split(":", 1)
+        fields.append((key, value.lstrip()))
+        current_index = len(fields) - 1
+
+    required = {key for key, _ in fields}
+    missing = [key for key in ("Package", "Version", "Architecture") if key not in required]
+    if missing:
+        raise ValueError(f"{package_path}: missing control fields {', '.join(missing)}")
+    return fields
+
+
+def format_field(key: str, value: str) -> list[str]:
+    lines = value.splitlines() or [""]
+    return [f"{key}: {lines[0]}", *lines[1:]]
+
+
+def package_stanza(root: Path, package_path: Path) -> str:
+    data = package_path.read_bytes()
+    original_fields = read_control(package_path)
+    skip = {"Filename", "Size", "MD5sum", "SHA1", "SHA256"}
+    lines: list[str] = []
+    for key, value in original_fields:
+        if key not in skip:
+            lines.extend(format_field(key, value))
+    relative = package_path.relative_to(root).as_posix()
+    lines.extend(
+        [
+            f"Filename: {relative}",
+            f"Size: {len(data)}",
+            f"MD5sum: {hashlib.md5(data).hexdigest()}",
+            f"SHA1: {hashlib.sha1(data).hexdigest()}",
+            f"SHA256: {hashlib.sha256(data).hexdigest()}",
+        ]
+    )
+    return "\n".join(lines)
+
+
+def write_release(root: Path, files: dict[str, bytes]) -> None:
+    lines = [
+        "Origin: Rrubb-121",
+        "Label: Rrubb自用源",
+        "Suite: stable",
+        "Codename: rrubb",
+        "Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e all",
+        "Components: main",
+        "Date: " + datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000"),
+        "Description: Rrubb自用源",
+    ]
+    for algorithm, title in (("md5", "MD5Sum"), ("sha1", "SHA1"), ("sha256", "SHA256"), ("sha512", "SHA512")):
+        lines.append(title + ":")
+        for name, data in files.items():
+            digest = hashlib.new(algorithm, data).hexdigest()
+            lines.append(f" {digest} {len(data):>10} {name}")
+    (root / "Release").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
+
+
+def main() -> None:
+    root = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
+    pool = root / "pool"
+    package_paths = sorted(pool.rglob("*.deb")) if pool.exists() else []
+    stanzas = [package_stanza(root, path) for path in package_paths]
+    stanzas.sort(key=lambda stanza: tuple(
+        next((line.split(": ", 1)[1] for line in stanza.splitlines() if line.startswith(prefix)), "")
+        for prefix in ("Package:", "Version:", "Filename:")
+    ))
+    packages = ("\n\n".join(stanzas) + ("\n" if stanzas else "")).encode("utf-8")
+    files = {
+        "Packages": packages,
+        "Packages.gz": gzip.compress(packages, compresslevel=9, mtime=0),
+        "Packages.bz2": bz2.compress(packages, compresslevel=9),
+    }
+    for name, data in files.items():
+        (root / name).write_bytes(data)
+    write_release(root, files)
+
+
+if __name__ == "__main__":
+    main()

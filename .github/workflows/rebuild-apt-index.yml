@@ -1,0 +1,32 @@
+name: Rebuild APT index
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "pool/**/*.deb"
+      - "pool/*.deb"
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Build package indexes
+        run: python3 tools/build-apt-index.py .
+
+      - name: Commit package indexes
+        run: |
+          if git diff --quiet -- Packages Packages.gz Packages.bz2 Release; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Packages Packages.gz Packages.bz2 Release
+          git commit -m "Rebuild APT package index"
+          git push
