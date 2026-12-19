@@ -1,0 +1,15 @@
+{
+  "minVersion": "1.0",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "# 即时通知横幅\n\n调整 iOS 16.3 的通知横幅显示时机，并在系统设置中提供开关。\n\n## 功能说明\n\n安装后，插件会调整通知横幅的显示逻辑。你可以在系统设置中使用开关控制插件。\n\n## 兼容环境\n\n- iOS 16.3.x\n- iphoneos-arm64e\n- 需要 PreferenceLoader\n- 需要 mobilesubstrate 或 libellekit\n\n## 当前版本\n\n1.0.0-test13"
+        }
+      ]
+    }
+  ]
+}

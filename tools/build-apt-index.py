@@ -7,10 +7,23 @@ import bz2
 import gzip
 import hashlib
 import io
+import json
 import sys
 import tarfile
 from datetime import datetime, timezone
 from pathlib import Path
+
+OVERRIDE_FIELDS = {
+    "Name",
+    "Description",
+    "Author",
+    "Maintainer",
+    "Section",
+    "Icon",
+    "Depiction",
+    "SileoDepiction",
+    "Native-Depiction",
+}
 
 
 def read_ar_members(data: bytes):
@@ -81,13 +94,35 @@ def format_field(key: str, value: str) -> list[str]:
     return [f"{key}: {lines[0]}", *lines[1:]]
 
 
+def read_overrides(root: Path, package_name: str) -> list[tuple[str, str]]:
+    path = root / "metadata" / f"{package_name}.json"
+    if not path.exists():
+        return []
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ValueError(f"{path}: metadata must be a JSON object")
+    unknown = set(data) - OVERRIDE_FIELDS
+    if unknown:
+        raise ValueError(f"{path}: unsupported fields {', '.join(sorted(unknown))}")
+    return [(str(key), str(value)) for key, value in data.items()]
+
+
 def package_stanza(root: Path, package_path: Path) -> str:
     data = package_path.read_bytes()
     original_fields = read_control(package_path)
+    package_name = next(value for key, value in original_fields if key == "Package")
+    overrides = read_overrides(root, package_name)
+    override_map = dict(overrides)
     skip = {"Filename", "Size", "MD5sum", "SHA1", "SHA256"}
     lines: list[str] = []
+    existing_keys = set()
     for key, value in original_fields:
         if key not in skip:
+            value = override_map.get(key, value)
+            lines.extend(format_field(key, value))
+            existing_keys.add(key)
+    for key, value in overrides:
+        if key not in existing_keys:
             lines.extend(format_field(key, value))
     relative = package_path.relative_to(root).as_posix()
     lines.extend(

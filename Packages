@@ -1,6 +1,6 @@
 Package: com.local.instantbanners
 Name: 即时通知横幅
-Description: iOS 16.3 notification banner timing tweak with a Settings switch.
+Description: 调整 iOS 16.3 的通知横幅显示时机，并在系统设置中提供开关。
 Maintainer: Local Build
 Author: Local Build
 Section: Tweaks
@@ -8,6 +8,8 @@ Depends: mobilesubstrate | libellekit, preferenceloader, firmware (>= 16.3), fir
 Architecture: iphoneos-arm64e
 Version: 1.0.0-test13
 Installed-Size: 188
+Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.instantbanners.json
+SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.instantbanners.json
 Filename: pool/com.local.instantbanners_1.0.0-test13_iphoneos-arm64e.deb
 Size: 8568
 MD5sum: e36676856296efbd6ab192036fc7d21d
