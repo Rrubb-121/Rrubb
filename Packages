@@ -52,9 +52,9 @@ Installed-Size: 17689
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v31_iphoneos-arm64.deb
 Size: 6236956
-MD5sum: 404da0f005d687bd74386a203d847247
-SHA1: 9dd60463705be231b5cb30635a435395ff1a33bd
-SHA256: 50aa2f29aac6334df17b25c23935417e3bdb2f87ca23a7101e34bd65be96bb69
+MD5sum: f84067166aabc79b9270b60e228daf5f
+SHA1: f9fb5ea9d7b66a6c67945a033928e36bce3e68f1
+SHA256: 1f15c4ceebcacb813c18cba582c369b2ded96700e0cb67f6ee09dfd8097b1e6f
 
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心
