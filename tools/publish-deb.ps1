@@ -6,6 +6,10 @@ param(
 
 $ErrorActionPreference = "Stop"
 $repo = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot "..")).Path
+git -C $repo pull --ff-only origin main
+if ($LASTEXITCODE -ne 0) {
+    throw "Unable to synchronize the Rrubb repository"
+}
 $deb = (Resolve-Path $DebPath).Path
 
 if ([IO.Path]::GetExtension($deb) -ne ".deb") {
