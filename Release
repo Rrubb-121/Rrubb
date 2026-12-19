@@ -1,11 +1,11 @@
 Origin: Rrubb-121
-Label: Rrubb 自用源
+Label: Rrubb自用源
 Suite: stable
 Codename: rrubb
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e all
 Components: main
-Date: Fri, 18 Dec 2026 22:15:54 +0000
-Description: Rrubb 的个人 iOS 越狱软件源
+Date: Sat, 19 Dec 2026 17:49:46 +0000
+Description: Rrubb自用源
 MD5Sum:
  d41d8cd98f00b204e9800998ecf8427e          0 Packages
  fa9ac5a217b5547bc7dd4e6e894fe135         20 Packages.gz
