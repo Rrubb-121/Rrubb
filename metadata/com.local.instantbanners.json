@@ -1,5 +1,5 @@
 {
-  "Name": "即时通知横幅",
+  "Name": "即时通知横幅(roothide)",
   "Description": "减少连续收到通知时横幅之间的等待，保留系统原有动画和自动关闭，并可在设置中开关。",
   "Author": "Rrubb",
   "Maintainer": "Rrubb",
