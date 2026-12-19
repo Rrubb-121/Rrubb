@@ -1,0 +1,9 @@
+{
+  "Name": "控制中心继续刷新(RootHide)",
+  "Description": "打开控制中心时尽量保持前台应用继续刷新，收起后恢复正常生命周期。适用于 iOS 16.3.x。",
+  "Author": "Rrubb",
+  "Maintainer": "Rrubb",
+  "Section": "Tweaks",
+  "Depiction": "https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json",
+  "SileoDepiction": "https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json"
+}

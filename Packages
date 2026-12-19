@@ -108,6 +108,24 @@ MD5sum: fcd9630c7d7ae2b66a5341e347199119
 SHA1: 7d8cb9e75299b5f1f8a37245e3a69677cd235b5b
 SHA256: a396b62ba982258977638f2e32456f3ff62878aa0f274506057d81fa1c341e07
 
+Package: com.rrubb.controlcenterkeeprefresh
+Name: 控制中心继续刷新(RootHide)
+Description: 打开控制中心时尽量保持前台应用继续刷新，收起后恢复正常生命周期。适用于 iOS 16.3.x。
+Author: Rrubb
+Maintainer: Rrubb
+Section: Tweaks
+Depends: firmware (>= 16.3), firmware (<< 16.4), mobilesubstrate | libellekit
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 92
+Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json
+SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json
+Filename: pool/com.rrubb.controlcenterkeeprefresh_1.0.0_iphoneos-arm64e.deb
+Size: 6282
+MD5sum: 8395ac02589abae8cce0c40c49803384
+SHA1: 660a3c0bcbde42400d90cf0a404ee58a67b858f9
+SHA256: 234993eb9e6619c666eb8cee3565c5efdb7feca4f87e2a447559c2f40e16ba28
+
 Package: com.xyzl.customnotisoundcn
 Name: 自定义通知声音
 Description: 自定义各应用及应用内联系人的通知声音和振动模式，支持设置振动时序与强度。
