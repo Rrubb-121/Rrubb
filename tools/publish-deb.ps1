@@ -1,0 +1,67 @@
+param(
+    [Parameter(Mandatory = $true)]
+    [string] $DebPath,
+    [string] $CommitMessage = "Publish Debian package"
+)
+
+$ErrorActionPreference = "Stop"
+$repo = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot "..")).Path
+$deb = (Resolve-Path $DebPath).Path
+
+if ([IO.Path]::GetExtension($deb) -ne ".deb") {
+    throw "The input file must have a .deb extension"
+}
+
+$pool = Join-Path $repo "pool"
+New-Item -ItemType Directory -Force -Path $pool | Out-Null
+$destination = Join-Path $pool ([IO.Path]::GetFileName($deb))
+if ([IO.Path]::GetFullPath($deb) -ne [IO.Path]::GetFullPath($destination)) {
+    Copy-Item -LiteralPath $deb -Destination $destination -Force
+}
+
+$builder = Join-Path $PSScriptRoot "build-apt-index.py"
+python $builder $repo
+if ($LASTEXITCODE -ne 0) {
+    throw "APT index generation failed"
+}
+
+git -C $repo add -- "pool" "Packages" "Packages.gz" "Packages.bz2" "Release"
+if ($LASTEXITCODE -ne 0) {
+    throw "git add failed"
+}
+git -C $repo diff --cached --check
+if ($LASTEXITCODE -ne 0) {
+    throw "The staged release contains whitespace errors"
+}
+git -C $repo diff --cached --quiet
+if ($LASTEXITCODE -eq 0) {
+    Write-Output "No repository changes were created"
+    exit 0
+}
+
+$identityName = git -C $repo config user.name
+$identityEmail = git -C $repo config user.email
+if ([string]::IsNullOrWhiteSpace($identityName)) {
+    git -C $repo config user.name "Codex"
+}
+if ([string]::IsNullOrWhiteSpace($identityEmail)) {
+    git -C $repo config user.email "codex@users.noreply.github.com"
+}
+
+git -C $repo commit -m $CommitMessage
+if ($LASTEXITCODE -ne 0) {
+    throw "git commit failed"
+}
+
+for ($attempt = 1; $attempt -le 6; $attempt++) {
+    git -C $repo push origin main
+    if ($LASTEXITCODE -eq 0) {
+        Write-Output "Published $destination"
+        Write-Output "Refresh https://rrubb-121.github.io/Rrubb/ in Sileo after Pages finishes"
+        exit 0
+    }
+    if ($attempt -eq 6) {
+        throw "git push failed after six attempts"
+    }
+    Start-Sleep -Seconds 4
+}

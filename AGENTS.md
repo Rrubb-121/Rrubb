@@ -1,0 +1,13 @@
+# Rrubb 源发布规则
+
+这个仓库是 Rrubb 自用源的公开 GitHub Pages 仓库，源地址是 https://rrubb-121.github.io/Rrubb/。
+
+当用户要求把当前会话生成的 deb 发布到 Rrubb 源时，构建完成后必须完成完整发布流程：
+
+1. 确认 deb 的 Package、Version、Architecture 和文件名。
+2. 使用 tools/publish-deb.ps1 -DebPath <deb 文件路径> 发布，不要只把 deb 文件单独上传到 GitHub。
+3. 脚本会把文件放进 pool/，生成 Packages、Packages.gz、Packages.bz2 和 Release，然后提交并推送到 main。
+4. 等待 GitHub Pages 部署完成，再验证 Packages 中有对应包、Filename 指向可下载的 deb。
+5. 告知用户刷新 Sileo 软件源。这个仓库是公开的，上传的 deb 和详情页任何能访问源地址的人都可以下载或查看。
+
+如果用户要求只保存在本地或只供私有设备使用，不得执行发布脚本。
