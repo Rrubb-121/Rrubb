@@ -29,7 +29,7 @@ if ($LASTEXITCODE -ne 0) {
     throw "APT index generation failed"
 }
 
-git -C $repo add -- "pool" "Packages" "Packages.gz" "Packages.bz2" "Release"
+git -C $repo add -- "pool" "metadata" "depictions" "Packages" "Packages.gz" "Packages.bz2" "Release"
 if ($LASTEXITCODE -ne 0) {
     throw "git add failed"
 }
