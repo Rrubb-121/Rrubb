@@ -1,6 +1,6 @@
 {
   "Name": "控制中心继续刷新(RootHide)",
-  "Description": "实验性地在控制中心显示期间保持当前前台应用继续刷新，目标应用可留在 RootHide 黑名单中。适用于 iOS 16.3.x。",
+  "Description": "打开控制中心时尝试让前台应用继续刷新，支持 RootHide 黑名单应用。适用于 iOS 16.3.x。",
   "Author": "Rrubb",
   "Maintainer": "Rrubb",
   "Section": "Tweaks",

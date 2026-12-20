@@ -7,7 +7,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "# 控制中心继续刷新(RootHide)\n\n实验性地在控制中心显示期间保持当前前台应用继续刷新，目标应用可以留在 RootHide 黑名单中。\n\n## 兼容环境\n\n- Dopamine RootHide\n- iOS 16.3.x\n- iPhone 14 Pro Max，arm64e\n- mobilesubstrate 或 libellekit\n\n## 真机验证\n\n系统侧原型会从控制中心展开时的 scene 更新中尝试识别停用原因。对应原因位尚未在 iOS 16.3.1 真机上确认。请重点检查控制中心开合、锁屏、来电和切换应用后的恢复情况。\n\n## 当前版本\n\n1.0.2"
+          "markdown": "# 控制中心继续刷新(RootHide)\n\n实验性地在控制中心显示期间尝试保持当前前台应用继续刷新，目标应用可以留在 RootHide 黑名单中。\n\n## 兼容环境\n\n- Dopamine RootHide\n- iOS 16.3.x\n- iPhone 14 Pro Max，arm64e\n- mobilesubstrate 或 libellekit\n\n## 运行日志\n\n1.0.3 会记录控制中心展示状态、当前 scene、更新方法、线程和停用原因掩码，用于确认目标设备实际经过的系统调用。可通过设备终端的 log show 筛选 SpringBoard 与 com.rrubb.controlcenterkeeprefresh 子系统查看。\n\n## 真机验证\n\n控制中心对应的 scene 停用原因位尚未在 iOS 16.3.1 真机上确认。请重点检查控制中心开合、锁屏、来电和切换应用后的恢复情况。\n\n## 当前版本\n\n1.0.3"
         }
       ]
     }

@@ -173,7 +173,7 @@ SHA256: 2da561fc8060de2f5f359324e3c567ca435ad94b5dcfe62bf3e72e054f84ba3f
 
 Package: com.rrubb.controlcenterkeeprefresh
 Name: 控制中心继续刷新(RootHide)
-Description: 实验性地在控制中心显示期间保持当前前台应用继续刷新，目标应用可留在 RootHide 黑名单中。适用于 iOS 16.3.x。
+Description: 打开控制中心时尝试让前台应用继续刷新，支持 RootHide 黑名单应用。适用于 iOS 16.3.x。
 Author: Rrubb
 Maintainer: Rrubb
 Section: Tweaks
@@ -191,7 +191,7 @@ SHA256: f5da09f91abb628abd743a0c41abcbaaf71306aa856b92c4568b95f788f7ded3
 
 Package: com.rrubb.controlcenterkeeprefresh
 Name: 控制中心继续刷新(RootHide)
-Description: 实验性地在控制中心显示期间保持当前前台应用继续刷新，目标应用可留在 RootHide 黑名单中。适用于 iOS 16.3.x。
+Description: 打开控制中心时尝试让前台应用继续刷新，支持 RootHide 黑名单应用。适用于 iOS 16.3.x。
 Author: Rrubb
 Maintainer: Rrubb
 Section: Tweaks
@@ -206,6 +206,24 @@ Size: 8130
 MD5sum: fcc5b9a6b5d2f68e84d19fe4486b5fc7
 SHA1: 77f907a971c9b4138cefe2c1394ba5615bd53c49
 SHA256: 0b1277f10cdaaf9cd8afdd8e21aaf35eddb337239bff548988c0ad38777f8de7
+
+Package: com.rrubb.controlcenterkeeprefresh
+Name: 控制中心继续刷新(RootHide)
+Description: 打开控制中心时尝试让前台应用继续刷新，支持 RootHide 黑名单应用。适用于 iOS 16.3.x。
+Author: Rrubb
+Maintainer: Rrubb
+Section: Tweaks
+Depends: firmware (>= 16.3), firmware (<< 16.4), mobilesubstrate | libellekit
+Architecture: iphoneos-arm64e
+Version: 1.0.3
+Installed-Size: 124
+Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json
+SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json
+Filename: pool/com.rrubb.controlcenterkeeprefresh_1.0.3_iphoneos-arm64e.deb
+Size: 11166
+MD5sum: 32fc28d2be7414cf03bafc447f6bb0bd
+SHA1: 07abb9e20314977b22347507beaffc6cce18e192
+SHA256: 4db0b05b8a1dceb06f22d1ba497cfe0de73407e27a36132fd8176f8c8176ca46
 
 Package: com.xyzl.customnotisoundcn
 Name: 自定义通知声音(roothide)
