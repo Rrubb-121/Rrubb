@@ -7,7 +7,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "# Widget17 小组件刷新助手 (RootHide)\n\n面向 iOS 16 的桌面小组件原地刷新与诊断工具。\n\n## 兼容环境\n\n- iPhone 14 Pro Max\n- iOS 16.3.1\n- RootHide Dopamine\n- iphoneos-arm64e\n- 需要 mobilesubstrate 或 libellekit\n\n## 当前版本\n\n0.3.37\n\n## 本次调整\n\n- 扩展发送字段差异状态前检查 Darwin 通知注册和状态写入\n- 使用同一通知令牌回读状态，区分注册、写入、回读和通知发送失败\n- 将发送端状态编码到主刷新回执通知名，并保留主 Changed、Unchanged 或 CannotCompare 回执\n- 组件数据回读仍独立显示 App Group 与组件缓存是否匹配\n\n## 最近真机证据\n\n0.3.36 的一次已接受按钮请求在 2.795 秒后返回 Changed，保存完成，App Group 和组件缓存均与回调一致。后续 15 秒和 30 秒 UIKit 视图渲染指纹发生变化，用户观察到约 22 秒时组件更新时间变化。这与插件触发刷新相符，但视图指纹不能证明最终屏幕合成结果。\n\n## 验证范围\n\n0.3.37 已完成 arm64 和 arm64e 构建、离线逻辑检查、注入协议检查、刷新路径检查及 RootHide 包结构和代码页校验，尚未在目标 iPhone 真机验证。蛋仔派对真实刷新入口和真实农场切换仍未实现为可用功能。\n"
+          "markdown": "# Widget17 小组件刷新助手 (RootHide)\n\n面向 iOS 16 的桌面小组件原地刷新与诊断工具。\n\n## 兼容环境\n\n- iPhone 14 Pro Max\n- iOS 16.3.1\n- RootHide Dopamine\n- iphoneos-arm64e\n- 需要 mobilesubstrate 或 libellekit\n\n## 当前版本\n\n0.3.38\n\n## 本次调整\n\n- SpringBoard 常驻订阅小鹏字段差异通知，并在通知到达时捕获状态\n- 主刷新回执到达前再次即时读取字段状态，按请求 nonce 匹配缓存\n- 分别报告字段状态未到达、nonce 不匹配、发送端通知写入失败和读取来源\n- 字段回执诊断失败时保留主 Changed、Unchanged 或 CannotCompare 回执\n\n## 最近真机证据\n\n0.3.37 的单次请求在 1.297 秒后返回 Changed，保存完成，App Group 和组件缓存均与回调一致。发送端报告字段状态已写入并校验，但 SpringBoard 没有读到匹配 nonce。0.3.38 针对接收端状态读取时机增加常驻通知捕获和主回执前快照。\n\n同轮 UIKit 采样在延迟 15 秒出现暂时占位状态，在延迟 30 秒恢复到请求前指纹。视图指纹不能确认最终屏幕合成结果或更新时间文本。\n\n## 验证范围\n\n0.3.38 已完成 arm64 和 arm64e 构建、离线逻辑检查、注入协议检查、刷新路径检查及 RootHide 包结构和代码页校验，尚未在目标 iPhone 真机验证。蛋仔派对真实刷新入口和真实农场切换仍未实现为可用功能。\n"
         }
       ]
     }
