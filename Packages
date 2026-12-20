@@ -22,6 +22,31 @@ MD5sum: 5034ede456ed0021204c623ca41410a1
 SHA1: 497ba7173d75b7d741ec1a05ff0671208bf51dd9
 SHA256: 7967448147385c4abfd47398a1e22709c46bdab59f2abf66feab59996dd1e99f
 
+Package: com.evgeniy558.controlcenter18
+Name: ControlCenter18 控制中心 (RootHide)
+Description: 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，适用于 iPhone。模块、页面和手势均按 iOS 18 的方式运行。
+ 可创建多个控制中心页面并滑动切换，也可调整模块尺寸；部分模块支持更灵活的尺寸。可直接在控制中心添加、移动或移除模块，无需进入设置。连接模块集中管理 Wi-Fi、蓝牙、隔空投送、蜂窝数据、个人热点、VPN 和飞行模式。
+ 音乐播放器显示专辑封面与匹配歌曲颜色的光效；还包括专注模式、手电筒、计时器、计算器、相机、扫码器、静音、听力、快捷指令和打开应用等模块。
+ 设置位于“设置 → ControlCenter18”。安装后默认关闭，请手动启用并注销 SpringBoard；设置中可保存和导入布局预设，也可提交崩溃日志（日志保留 3 天）。使用前请关闭其他会更改控制中心主题、模块样式或布局的插件，以免冲突。本插件仍为测试版；遇到问题时可从设置中提交崩溃日志。
+ 原作者：evgeniy558\
+ 后续维护：Rrubb
+Maintainer: Rrubb
+Author: evgeniy558（Rrubb维护版）
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
+Icon: file:///Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
+SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
+Architecture: iphoneos-arm64e
+Version: 3.0-beta+ccborderpower.v32-1
+Installed-Size: 35383
+Pre-Depends: rootless-compat (>= 0.9)
+Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
+Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v32-1_iphoneos-arm64e_roothide.deb
+Size: 6348234
+MD5sum: e6e3c04ab4d839694cbe4564b88805ff
+SHA1: b491448a58c78453f5ec98834f82612332fb0a10
+SHA256: e558175b5bd8f2659d6de4d4b790f1a0555e9cbc92e8a97f555578662da021b4
+
 Package: com.local.faceidfast16
 Name: 面容窗口快速关闭 (RootHide)
 Description: iOS 16.3.1 面容验证窗口快速关闭与操作恢复。
