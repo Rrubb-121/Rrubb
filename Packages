@@ -151,21 +151,21 @@ SHA256: df5b5203fa536d508660b7487c2b941ba4bbdebff7f4a3c428d19900f2f68ff4
 
 Package: com.nx.stheno
 Name: Stheno
-Description: Stheno 分屏工具，支持分屏、缩小窗口、悬浮图标切换和应用搜索，并提供系统快捷工具页面。
+Description: Stheno 分屏工具，支持分屏、缩小窗口、悬浮图标切换，并在系统应用列表中提供快捷工具和应用搜索。
 Maintainer: Crassna
 Author: Crassna（Rrubb自用版）
 Section: Tweaks
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 16.1)
 Architecture: iphoneos-arm64e
-Version: 0+iconoriginal.82main1
-Installed-Size: 5194
+Version: 0+iconoriginal.83main1
+Installed-Size: 5228
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.nx.stheno.json
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.nx.stheno.json
-Filename: pool/com.nx.stheno_0+iconoriginal.82main1_iphoneos-arm64e.deb
-Size: 1020136
-MD5sum: 8fa1b7516db49b3604701429f5514e97
-SHA1: 38fb32f37946bd6abfc16a913e92a8e65025148d
-SHA256: 53b36916a0103c9531bd23fcac2ec4a7ca8f9fefdfa0fff854d6e557912dd467
+Filename: pool/com.nx.stheno_0+iconoriginal.83main1_iphoneos-arm64e.deb
+Size: 1027992
+MD5sum: 91d4b181b0bb5dc920d5f87c68ed6aa1
+SHA1: 265006dd673e919d292c8f0d2b434b00ab1ad64f
+SHA256: ababc73f3543b7e9cff7f7dd3863cd1af2a8380a991fb503d0c6944acd8a9878
 
 Package: com.rrubb.controlcenterkeeprefresh
 Name: 控制中心继续刷新(RootHide)
