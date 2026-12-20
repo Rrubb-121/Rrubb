@@ -193,15 +193,15 @@ Maintainer: Rrubb
 Section: Tweaks
 Depends: firmware (>= 16.3), firmware (<< 16.4), mobilesubstrate | libellekit
 Architecture: iphoneos-arm64e
-Version: 1.0.7
+Version: 1.0.8
 Installed-Size: 124
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json
-Filename: pool/com.rrubb.controlcenterkeeprefresh_1.0.7_iphoneos-arm64e.deb
-Size: 16812
-MD5sum: fe47e47473c9e6ab2f2023fb8281437c
-SHA1: 3fef0137f5832406f204ae1ef92efd9498db1c8b
-SHA256: 97a945b133ac59a15bdf4a2c3ea6d704b5e0fc3d190ecfd12ccf883fec0e586e
+Filename: pool/com.rrubb.controlcenterkeeprefresh_1.0.8_iphoneos-arm64e.deb
+Size: 17456
+MD5sum: 1ab47c9a862c68813dbd3f526e6e95fc
+SHA1: 90c3e813d4b5647922c6e9ef62c1f1f38402478f
+SHA256: 8254ecd5b366b131c189f1123024259cab7ca7dd4e29411f1d6cd9e18a9b51f0
 
 Package: com.xyzl.customnotisoundcn
 Name: 自定义通知声音(roothide)
