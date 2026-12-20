@@ -2,6 +2,7 @@ param(
     [Parameter(Mandatory = $true)]
     [string] $DebPath,
     [string] $CommitMessage = "Publish Debian package",
+    [string[]] $KeepVersions = @(),
     [switch] $KeepPreviousVersions
 )
 
@@ -31,12 +32,13 @@ if ($fileName -notmatch '^([a-z0-9][a-z0-9+.-]*)_.+\.deb$') {
 $packageName = $Matches[1]
 if (-not $KeepPreviousVersions) {
     $packagePattern = '^' + [regex]::Escape($packageName) + '_.*\.deb$'
-    $preservedVersionPrefix = $packageName + "_1.0.1_"
+    $preservedVersionPrefixes = @($KeepVersions | ForEach-Object { $packageName + "_" + $_ + "_" })
     Get-ChildItem -LiteralPath $pool -File |
         Where-Object {
-            $_.Name -match $packagePattern -and
-            -not $_.Name.StartsWith($preservedVersionPrefix, [System.StringComparison]::Ordinal) -and
-            [IO.Path]::GetFullPath($_.FullName) -ne [IO.Path]::GetFullPath($destination)
+            $candidate = $_
+            $candidate.Name -match $packagePattern -and
+            -not ($preservedVersionPrefixes | Where-Object { $candidate.Name.StartsWith($_, [System.StringComparison]::Ordinal) }) -and
+            [IO.Path]::GetFullPath($candidate.FullName) -ne [IO.Path]::GetFullPath($destination)
         } |
         ForEach-Object {
             Remove-Item -LiteralPath $_.FullName
@@ -50,7 +52,7 @@ if ($LASTEXITCODE -ne 0) {
     throw "APT index generation failed"
 }
 
-git -C $repo add -- "pool" "metadata" "depictions" "Packages" "Packages.gz" "Packages.bz2" "Release" "tools/publish-deb.ps1"
+git -C $repo add -- "pool" "metadata" "depictions" "Packages" "Packages.gz" "Packages.bz2" "Release" "tools/publish-deb.ps1" "AGENTS.md"
 if ($LASTEXITCODE -ne 0) {
     throw "git add failed"
 }

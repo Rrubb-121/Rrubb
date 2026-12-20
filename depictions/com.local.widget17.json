@@ -7,7 +7,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "# Widget17 小组件刷新助手 (RootHide)\r\n\r\n面向 iOS 16 的桌面小组件原地刷新与诊断工具。当前版本重点修正小鹏字段基线缺失时的结果分类，并记录真实请求前宿主表面与刷新按钮触控链路。\r\n\r\n## 兼容环境\r\n\r\n- iPhone 14 Pro Max\r\n- iOS 16.3.1\r\n- RootHide Dopamine\r\n- iphoneos-arm64e\r\n- 需要 mobilesubstrate 或 libellekit\r\n\r\n## 当前版本\r\n\r\n0.3.35\r\n\r\n## 诊断内容\r\n\r\n- 有效基线才报告 Changed 或 Unchanged，无法比较时单独报告 CannotCompare\r\n- 请求系统唤醒前采样已加载的栈、宿主和容器视图\r\n- 记录刷新按钮命中、按下、发送动作、入口尝试、拒绝原因和受理代次\r\n- 继续记录小鹏数据缓存回读、时间线请求及宿主图像更新调用\r\n\r\n## 当前限制\r\n\r\n视图指纹和宿主方法回调不等价于卡片内容或更新时间已变化。蛋仔派对真实刷新入口和农场切换尚未作为可用功能发布，0.3.35 尚未在 iPhone 14 Pro Max、iOS 16.3.1 真机验证。"
+          "markdown": "# Widget17 小组件刷新助手 (RootHide)\n\n面向 iOS 16 的桌面小组件原地刷新与诊断工具。\n\n## 兼容环境\n\n- iPhone 14 Pro Max\n- iOS 16.3.1\n- RootHide Dopamine\n- iphoneos-arm64e\n- 需要 mobilesubstrate 或 libellekit\n\n## 当前版本\n\n0.3.36\n\n## 本次调整\n\n- 区分字段差异回执缺失或 nonce 不匹配与刷新前基线状态缺失\n- 保留最近 8 条 SBIconView 命中测试摘要，包含图标坐标、刷新区域候选、返回视图类别及覆盖层状态\n- 将宿主绘制摘要标记为 UIKit 视图渲染指纹\n\n## 验证边界\n\n本版完成 arm64 和 arm64e 构建、离线逻辑检查和安装包结构校验，尚未在 iPhone 14 Pro Max、iOS 16.3.1 真机验证。视图渲染指纹不能确认屏幕合成器最终显示的像素或卡片更新时间。蛋仔派对真实刷新入口和真实农场切换尚未实现为可用功能。"
         }
       ]
     }
