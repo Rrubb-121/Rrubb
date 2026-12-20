@@ -31,11 +31,9 @@ if ($fileName -notmatch '^([a-z0-9][a-z0-9+.-]*)_.+\.deb$') {
 $packageName = $Matches[1]
 if (-not $KeepPreviousVersions) {
     $packagePattern = '^' + [regex]::Escape($packageName) + '_.*\.deb$'
-    $preservedVersionPrefix = $packageName + "_1.0.1_"
     Get-ChildItem -LiteralPath $pool -File |
         Where-Object {
             $_.Name -match $packagePattern -and
-            -not $_.Name.StartsWith($preservedVersionPrefix, [System.StringComparison]::Ordinal) -and
             [IO.Path]::GetFullPath($_.FullName) -ne [IO.Path]::GetFullPath($destination)
         } |
         ForEach-Object {
@@ -50,7 +48,7 @@ if ($LASTEXITCODE -ne 0) {
     throw "APT index generation failed"
 }
 
-git -C $repo add -- "AGENTS.md" "pool" "metadata" "depictions" "Packages" "Packages.gz" "Packages.bz2" "Release" "tools/publish-deb.ps1"
+git -C $repo add -- "pool" "metadata" "depictions" "Packages" "Packages.gz" "Packages.bz2" "Release" "tools/publish-deb.ps1"
 if ($LASTEXITCODE -ne 0) {
     throw "git add failed"
 }
