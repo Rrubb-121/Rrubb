@@ -7,6 +7,7 @@ on:
       - "pool/**/*.deb"
       - "pool/*.deb"
       - "tools/build-apt-index.py"
+      - "tools/publish-apt-index-api.py"
       - ".github/workflows/rebuild-apt-index.yml"
 
 permissions:
@@ -16,24 +17,31 @@ jobs:
   rebuild:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out source
-        uses: actions/checkout@v4
-        with:
-          ref: main
+      - name: Download triggering source snapshot
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          archive="$RUNNER_TEMP/rrubb-source.tar.gz"
+          source="$RUNNER_TEMP/rrubb-source"
+          curl --fail --silent --show-error --location \
+            -H "Authorization: Bearer $GITHUB_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/$GITHUB_REPOSITORY/tarball/$GITHUB_SHA" \
+            -o "$archive"
+          mkdir -p "$source"
+          tar -xzf "$archive" --strip-components=1 -C "$source"
+          echo "SOURCE_DIR=$source" >> "$GITHUB_ENV"
 
       - name: Install Zstandard support
         run: python3 -m pip install zstandard
 
       - name: Build package indexes
-        run: python3 tools/build-apt-index.py .
+        run: python3 "$SOURCE_DIR/tools/build-apt-index.py" "$SOURCE_DIR"
 
-      - name: Commit package indexes
-        run: |
-          if git diff --quiet -- Packages Packages.gz Packages.bz2 Release; then
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add Packages Packages.gz Packages.bz2 Release
-          git commit -m "Rebuild APT package index"
-          git push
+      - name: Publish package indexes through GitHub API
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_SHA: ${{ github.sha }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 "$SOURCE_DIR/tools/publish-apt-index-api.py" "$SOURCE_DIR"
