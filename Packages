@@ -131,15 +131,15 @@ Author: Rrubb
 Section: Tweaks
 Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate | libellekit
 Architecture: iphoneos-arm64e
-Version: 0.3.32
+Version: 0.3.33
 Installed-Size: 508
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.widget17.json
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.widget17.json
-Filename: pool/com.local.widget17_0.3.32_iphoneos-arm64e.deb
-Size: 112692
-MD5sum: c031bdc81a7ad4e8a1671e12726b697c
-SHA1: 74a5912d1684cd8485f51051b9c05b020d194486
-SHA256: 51fd86ffafc5c521605d21d77f747c96dba8814bfe16fdc267929979027f87ce
+Filename: pool/com.local.widget17_0.3.33_iphoneos-arm64e.deb
+Size: 114486
+MD5sum: bbbc0778fb658121081d075ac01695e6
+SHA1: 92c3dadd726f7b3ecd406d58b32827a964b33aff
+SHA256: 4fc43fd85d842954db912b4abb07bb771bc3fae65ed1725f57d3cb4809ba2fa1
 
 Package: com.nx.stheno
 Name: Stheno
