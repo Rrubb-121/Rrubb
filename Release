@@ -4,7 +4,7 @@ Suite: stable
 Codename: rrubb
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e all
 Components: main
-Date: Sun, 20 Dec 2026 20:57:08 +0000
+Date: Sun, 20 Dec 2026 21:00:14 +0000
 Description: Rrubb自用源
 MD5Sum:
  df5d23c56b1e4330d7b4d34f7401d520      17497 Packages
