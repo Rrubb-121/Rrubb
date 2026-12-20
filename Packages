@@ -259,3 +259,23 @@ Size: 11238
 MD5sum: 6f3ce8e7df706a72cdf3cd6e682ba13c
 SHA1: 66e8398202aeac207811567e766fb51d9af4878e
 SHA256: 63de0ceebe75927673e8c2f223865ac874e8bce08484385fadbe551912e273f1
+
+Package: me.luki.arizona
+Name: Arizona
+Description: Move the stock clock, date and lock glyph on the fly
+Maintainer: Luki
+Author: Luki
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal
+icon: https://huayuarc.github.io/icon/Arizona.png
+Depiction: https://luki120.github.io/depictions/web/?p=me.luki.arizona
+SileoDepiction: https://luki120.github.io/depictions/native/me.luki.arizona/depiction.json
+Architecture: iphoneos-arm64e
+Version: 0.9.4
+Installed-Size: 796
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: pool/me.luki.arizona_0.9.4_iphoneos-arm64e_roothide-safe-binary-fix.deb
+Size: 427192
+MD5sum: e9ac000f4a753a03104a540d0a5c99a5
+SHA1: 3aaa5a1f118c893a1e52df48802e4945168ed740
+SHA256: 57fe384ac202114d4c87076155d4b96f0b7b00c0842aeddc3a6ea45215208e45
