@@ -7,7 +7,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "# Stheno（Rrubb自用版）\n\nV84main1 继续在原有分屏、小窗和悬浮图标基础上，把快捷工具和 App 搜索放入 Stheno 原有的 System／系统应用列表。工具区和系统 App 列表一起滚动；嵌入状态栏与独立状态栏使用相同的 Container 列表识别、工具操作和分屏请求流程。\n\n## 应用搜索\n\n可浏览最近使用或全部 App，并按名称或标识搜索。选择 App 后沿 Stheno 现有的分屏启动流程提交。\n\n## 快捷工具\n\n提供 VPN、手电筒、录屏、截屏、深色模式、方向锁定和打开控制中心。列表识别优先复用原 System 列表的 ListCoordinator／CompositionalLayout 线索，并兼容 SwiftUI 应用开关行。录屏可按系统状态开始倒计时、取消倒计时或请求停止；显示录屏结束只表示系统确认停止，视频是否保存仍需在照片中检查。录音和通用控制中心模块操作尚未开放。\n\n## 兼容环境\n\n- Dopamine RootHide\n- iOS 16.1 或更新版本\n- arm64e\n\n## 验证说明\n\n本地 arm64／arm64e 构建和安装包回读已通过，38 个安装载荷中只有主库与设置库更新。本版尚未在目标设备上安装验收；需分别检查两种状态栏模式下的 System 列表显示、滚动、快捷工具状态切换和 App 搜索分屏提交。\n\n版本：0+iconoriginal.84main1\n\n作者：Crassna（Rrubb自用版）"
+          "markdown": "# Stheno（Rrubb自用版）\n\nV85main1 以已验收的 V73-1 为运行基线，将快捷工具接入 Stheno 原生系统应用列表的数据路径。工具与真实 App 共用原生枚举、图标、收藏和圆弧选择；嵌入状态栏与独立状态栏共用同一逻辑。\n\n## 应用搜索\n\n可查看最近使用或全部 App，并按名称或标识搜索。选择 App 后继续使用 Stheno 原有分屏请求流程。\n\n## 快捷工具\n\n提供 VPN、手电筒、录屏、截屏、深色模式、方向锁定和控制中心入口。录屏沿系统 Control Center 的 ReplayKit 模块路径执行，含授权、进程断言、倒计时、取消和停止状态确认；系统确认停止不代表视频已保存。录音与通用控制中心模块操作尚无可用后端，会显示为不可用。\n\n## 兼容环境\n\n- Dopamine RootHide\n- iOS 16.1 或更新版本\n- arm64e\n\n## 验证说明\n\nV85main1 主库与设置库的 arm64／arm64e 本地构建及安装包回读已通过。38 个载荷中只有这两个库更新，V73 AppBounds helper 与其他载荷保持不变。本版还未在目标设备安装验收；请分别检查两种状态栏模式下的列表显示、快捷工具和 App 搜索分屏提交。\n\n版本：0+iconoriginal.85main1\n\n作者：Crassna（Rrubb自用版）"
         }
       ]
     }
