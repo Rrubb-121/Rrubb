@@ -168,6 +168,26 @@ SHA1: be024a43d01fef8669387b4d93aafeecf0b54395
 SHA256: dfca0aaafbcd17f997fbbe7480961547b862eb218c46f97f0abc774e1f189dda
 
 Package: com.rrubb.controlcenterkeeprefresh
+Name: 控制中心不中断
+Description: 打开控制中心时保持应用画面继续刷新，可在设置中即时控制插件和日志。支持 iOS 16.3.x 的 RootHide 和 rootless 越狱。
+Author: Rrubb
+Maintainer: Rrubb
+Section: Tweaks
+Depends: firmware (>= 16.3), firmware (<< 16.4), mobilesubstrate | libellekit, preferenceloader
+Conflicts: com.rrubb.controlcenterkeeprefresh.rootless
+Replaces: com.rrubb.controlcenterkeeprefresh.rootless
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Installed-Size: 240
+Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json
+SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json
+Filename: pool/com.rrubb.controlcenterkeeprefresh_1.1.1_iphoneos-arm64.deb
+Size: 21296
+MD5sum: a21c52bae60e905e8bf864d44dad687a
+SHA1: 34c362c2617831d558e550a522c95e0cab83f26b
+SHA256: 0c6f45f7dc74aea412ef70d23713b26036d9a3f39506b71dc9b4ee8f85286c9d
+
+Package: com.rrubb.controlcenterkeeprefresh
 Name: 控制中心不中断(RootHide)
 Description: 打开控制中心时保持应用画面继续刷新，可在设置中即时控制插件和日志。支持 iOS 16.3.x 的 RootHide 和 rootless 越狱。
 Author: Rrubb
