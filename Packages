@@ -69,10 +69,10 @@ Version: 3.0-beta+ccborderpower.v32-1
 Installed-Size: 17689
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v32-1_iphoneos-arm64.deb
-Size: 6237512
-MD5sum: 35dc6214682bb90ab036db7f2f679de9
-SHA1: 28617f0d4581bad04178afce3e489a4942d0c9b3
-SHA256: f2619778bca9b3f5f985a594bbd320a52299312f93260f1e1474e6c81ffcc0ec
+Size: 6237450
+MD5sum: 5a4f2c6771cf8834e6a003851e4d4a3f
+SHA1: 96f4fa2003903d9f2f6b6c20c2caccc2fb59267f
+SHA256: af4057fd64d6dc20dd67d0d4c15ce91bfae0f9a59f2f563728e3f22c357648ff
 
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心 (RootHide)
