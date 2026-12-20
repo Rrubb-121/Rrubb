@@ -1,0 +1,15 @@
+{
+  "minVersion": "1.0",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "# 控制中心不中断\n\n打开控制中心时保持应用画面继续刷新。设置中提供插件开关、诊断日志开关和注销 SpringBoard 按钮，开关即时生效。\n\n## 兼容环境\n\n- Rootless 越狱\n- iOS 16.3.x\n- arm64e 设备\n\n日志默认保存在 /var/mobile/Library/Logs/ControlCenterKeepRefresh.log，超过 512 KB 后会轮转到 ControlCenterKeepRefresh.log.1。关闭设置中的日志开关后停止写入。"
+        }
+      ]
+    }
+  ]
+}

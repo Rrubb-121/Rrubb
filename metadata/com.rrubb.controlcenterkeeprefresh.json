@@ -1,6 +1,6 @@
 {
-  "Name": "控制中心继续刷新(RootHide)",
-  "Description": "打开控制中心时尝试维持当前应用场景的前台状态，并自动记录诊断日志，帮助排查画面暂停刷新问题。适用于 iOS 16.3.x。",
+  "Name": "控制中心不中断(RootHide)",
+  "Description": "打开控制中心时保持应用画面继续刷新，可在设置中控制插件、日志和注销 SpringBoard。适用于 iOS 16.3.x。",
   "Author": "Rrubb",
   "Maintainer": "Rrubb",
   "Section": "Tweaks",

@@ -1,0 +1,9 @@
+{
+  "Name": "控制中心不中断",
+  "Description": "打开控制中心时保持应用画面继续刷新，可在设置中控制插件、日志和注销 SpringBoard。适用于 iOS 16.3.x rootless 越狱。",
+  "Author": "Rrubb",
+  "Maintainer": "Rrubb",
+  "Section": "Tweaks",
+  "Depiction": "https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.rootless.json",
+  "SileoDepiction": "https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.rootless.json"
+}
