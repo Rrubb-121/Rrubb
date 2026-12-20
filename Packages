@@ -120,7 +120,7 @@ SHA256: 53b36916a0103c9531bd23fcac2ec4a7ca8f9fefdfa0fff854d6e557912dd467
 
 Package: com.rrubb.controlcenterkeeprefresh
 Name: 控制中心继续刷新(RootHide)
-Description: 记录控制中心和前台应用的场景状态，用于排查画面刷新暂停问题。适用于 iOS 16.3.x。
+Description: 减少打开控制中心时前台应用画面暂停刷新的情况。适用于 iOS 16.3.x。
 Author: Rrubb
 Maintainer: Rrubb
 Section: Tweaks
@@ -138,7 +138,7 @@ SHA256: f5da09f91abb628abd743a0c41abcbaaf71306aa856b92c4568b95f788f7ded3
 
 Package: com.rrubb.controlcenterkeeprefresh
 Name: 控制中心继续刷新(RootHide)
-Description: 记录控制中心和前台应用的场景状态，用于排查画面刷新暂停问题。适用于 iOS 16.3.x。
+Description: 减少打开控制中心时前台应用画面暂停刷新的情况。适用于 iOS 16.3.x。
 Author: Rrubb
 Maintainer: Rrubb
 Section: Tweaks
