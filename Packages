@@ -8,7 +8,7 @@ Description: 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，�
  后续维护：Rrubb
 Maintainer: Rrubb
 Author: evgeniy558（Rrubb维护版）
-Section: Tweaks
+Section: 自用
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
 Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
@@ -32,7 +32,7 @@ Description: 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，�
  后续维护：Rrubb
 Maintainer: Rrubb
 Author: evgeniy558（Rrubb维护版）
-Section: Tweaks
+Section: 自用
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
 Icon: file:///Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
@@ -57,7 +57,7 @@ Description: 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，�
  后续维护：Rrubb
 Maintainer: Rrubb
 Author: evgeniy558（Rrubb维护版）
-Section: Tweaks
+Section: 自用
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
 Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
@@ -81,7 +81,7 @@ Description: 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，�
  后续维护：Rrubb
 Maintainer: Rrubb
 Author: evgeniy558（Rrubb维护版）
-Section: Tweaks
+Section: 自用
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
 Icon: file:///Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
@@ -101,7 +101,7 @@ Name: 面容窗口快速关闭 (RootHide)
 Description: iOS 16.3.1 面容验证窗口快速关闭与操作恢复。
 Maintainer: Rrubb
 Author: Rrubb
-Section: Tweaks
+Section: 自用
 Depends: firmware (>= 16.3.1), firmware (<< 16.4), mobilesubstrate | libellekit
 Conflicts: com.udevs.quickdismissfaceid
 Architecture: iphoneos-arm64e
@@ -118,7 +118,7 @@ Name: 即时通知横幅(roothide)
 Description: 减少连续收到通知时横幅之间的等待，保留系统原有动画和自动关闭，并可在设置中开关。
 Maintainer: Rrubb
 Author: Rrubb
-Section: Tweaks
+Section: 自用
 Depends: mobilesubstrate | libellekit, preferenceloader, firmware (>= 16.3), firmware (<< 16.4)
 Architecture: iphoneos-arm64e
 Version: 1.0.0-test14
@@ -136,7 +136,7 @@ Name: Widget17 小组件刷新助手 (RootHide)
 Description: 面向 iOS 16 的桌面小组件原地刷新与诊断工具，支持小鹏刷新链路、字段回执状态诊断、持久触点记录和宿主视图采样。
 Maintainer: Rrubb
 Author: Rrubb
-Section: Tweaks
+Section: 自用
 Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate | libellekit
 Architecture: iphoneos-arm64e
 Version: 0.3.37
@@ -154,7 +154,7 @@ Name: Stheno
 Description: Stheno 分屏工具，支持分屏、缩小窗口、悬浮图标切换，并在系统应用列表中提供快捷工具和应用搜索。
 Maintainer: Crassna
 Author: Crassna（Rrubb自用版）
-Section: Tweaks
+Section: 自用
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 16.1)
 Architecture: iphoneos-arm64e
 Version: 0+iconoriginal.84main1
@@ -172,7 +172,7 @@ Name: 控制中心继续刷新(RootHide)
 Description: 打开控制中心时保持应用画面继续刷新，可在设置中即时控制插件和日志。支持 iOS 16.3.x 的 RootHide 和 rootless 越狱。
 Author: Rrubb
 Maintainer: Rrubb
-Section: Tweaks
+Section: 自用
 Depends: firmware (>= 16.3), firmware (<< 16.4), mobilesubstrate | libellekit
 Architecture: iphoneos-arm64e
 Version: 1.0.1
@@ -190,7 +190,7 @@ Name: 控制中心不中断
 Description: 打开控制中心时保持应用画面继续刷新，可在设置中即时控制插件和日志。支持 iOS 16.3.x 的 RootHide 和 rootless 越狱。
 Author: Rrubb
 Maintainer: Rrubb
-Section: Tweaks
+Section: 自用
 Depends: firmware (>= 16.3), firmware (<< 16.4), mobilesubstrate | libellekit, preferenceloader
 Conflicts: com.rrubb.controlcenterkeeprefresh.rootless
 Replaces: com.rrubb.controlcenterkeeprefresh.rootless
@@ -210,7 +210,7 @@ Name: 控制中心不中断(RootHide)
 Description: 打开控制中心时保持应用画面继续刷新，可在设置中即时控制插件和日志。支持 iOS 16.3.x 的 RootHide 和 rootless 越狱。
 Author: Rrubb
 Maintainer: Rrubb
-Section: Tweaks
+Section: 自用
 Depends: firmware (>= 16.3), firmware (<< 16.4), mobilesubstrate | libellekit, preferenceloader
 Conflicts: com.rrubb.controlcenterkeeprefresh.rootless
 Replaces: com.rrubb.controlcenterkeeprefresh.rootless
@@ -230,7 +230,7 @@ Name: 自定义通知声音(roothide)
 Description: 自定义各应用及应用内联系人的通知声音和振动模式，支持设置振动时序与强度。
 Maintainer: xyzl
 Author: xyzl（Rrubb维护版）
-Section: Tweaks
+Section: 自用
 Depends: mobilesubstrate | libellekit, preferenceloader, com.opa334.altlist, firmware (>= 14.0)
 Architecture: iphoneos-arm64e
 Version: 1.7-3-1+haptics.32
@@ -249,7 +249,7 @@ Name: 睡眠专注不变暗
 Description: 关闭睡眠专注对锁屏和通知中心的自动变暗，支持设置开关和桌面注销。适用于 iOS 16.3.1。
 Author: Rrubb
 Maintainer: Rrubb
-Section: Tweaks
+Section: 自用
 Depends: firmware (>= 16.3.1), firmware (<< 16.4), mobilesubstrate | libellekit, preferenceloader
 Architecture: iphoneos-arm64
 Version: 1.0.1
@@ -267,7 +267,7 @@ Name: 睡眠专注不变暗(RootHide)
 Description: 关闭睡眠专注对锁屏和通知中心的自动变暗，支持设置开关和桌面注销。适用于 iOS 16.3.1。
 Author: Rrubb
 Maintainer: Rrubb
-Section: Tweaks
+Section: 自用
 Depends: firmware (>= 16.3.1), firmware (<< 16.4), mobilesubstrate | libellekit, preferenceloader
 Architecture: iphoneos-arm64e
 Version: 1.0.1
@@ -285,7 +285,7 @@ Name: Arizona
 Description: Move the stock clock, date and lock glyph on the fly
 Maintainer: Luki
 Author: Luki
-Section: Tweaks
+Section: 自用
 Depends: mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal
 icon: https://huayuarc.github.io/icon/Arizona.png
 Depiction: https://luki120.github.io/depictions/web/?p=me.luki.arizona

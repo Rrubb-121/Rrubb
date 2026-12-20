@@ -2,7 +2,7 @@
   "Description": "关闭睡眠专注对锁屏和通知中心的自动变暗，支持设置开关和桌面注销。适用于 iOS 16.3.1。",
   "Author": "Rrubb",
   "Maintainer": "Rrubb",
-  "Section": "Tweaks",
+  "Section": "自用",
   "Depiction": "https://rrubb-121.github.io/Rrubb/depictions/io.github.local.sleepfocusnodim.json",
   "SileoDepiction": "https://rrubb-121.github.io/Rrubb/depictions/io.github.local.sleepfocusnodim.json"
 }

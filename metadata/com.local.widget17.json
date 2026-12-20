@@ -3,7 +3,7 @@
   "Description": "面向 iOS 16 的桌面小组件原地刷新与诊断工具，支持小鹏刷新链路、字段回执状态诊断、持久触点记录和宿主视图采样。",
   "Author": "Rrubb",
   "Maintainer": "Rrubb",
-  "Section": "Tweaks",
+  "Section": "自用",
   "Depiction": "https://rrubb-121.github.io/Rrubb/depictions/com.local.widget17.json",
   "SileoDepiction": "https://rrubb-121.github.io/Rrubb/depictions/com.local.widget17.json"
 }

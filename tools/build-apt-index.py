@@ -25,6 +25,15 @@ OVERRIDE_FIELDS = {
     "Native-Depiction",
 }
 
+PATH_SECTIONS = {
+    "self-use": "自用",
+    "self": "自用",
+    "自用": "自用",
+    "plugins": "Tweaks",
+    "plugin": "Tweaks",
+    "插件": "Tweaks",
+}
+
 
 def read_ar_members(data: bytes):
     if not data.startswith(b"!<arch>\n"):
@@ -116,6 +125,13 @@ def read_overrides(root: Path, package_name: str) -> list[tuple[str, str]]:
     return [(str(key), str(value)) for key, value in data.items()]
 
 
+def section_from_path(root: Path, package_path: Path) -> str | None:
+    parts = package_path.relative_to(root).parts
+    if len(parts) >= 3 and parts[0] == "pool":
+        return PATH_SECTIONS.get(parts[1])
+    return None
+
+
 def package_stanza(root: Path, package_path: Path) -> str:
     data = package_path.read_bytes()
     original_fields = read_control(package_path)
@@ -123,6 +139,9 @@ def package_stanza(root: Path, package_path: Path) -> str:
     architecture = next(value for key, value in original_fields if key == "Architecture")
     overrides = read_overrides(root, package_name)
     override_map = dict(overrides)
+    path_section = section_from_path(root, package_path)
+    if path_section is not None:
+        override_map["Section"] = path_section
     skip = {"Filename", "Size", "MD5sum", "SHA1", "SHA256"}
     lines: list[str] = []
     existing_keys = set()
@@ -142,6 +161,9 @@ def package_stanza(root: Path, package_path: Path) -> str:
     for key, value in overrides:
         if key not in existing_keys:
             lines.extend(format_field(key, value))
+            existing_keys.add(key)
+    if "Section" in override_map and "Section" not in existing_keys:
+        lines.extend(format_field("Section", override_map["Section"]))
     relative = package_path.relative_to(root).as_posix()
     lines.extend(
         [

@@ -5,11 +5,21 @@
 当用户要求把当前会话生成的 deb 发布到 Rrubb 源时，构建完成后必须完成完整发布流程：
 
 1. 确认 deb 的 Package、Version、Architecture 和文件名。
-2. 使用 tools/publish-deb.ps1 -DebPath <deb 文件路径> 发布，不要只把 deb 文件单独上传到 GitHub。
-   如果用户给了本次包的名称、中文简介、分类或 Sileo 详情内容，先更新 metadata/<Package>.json 和 depictions/<Package>.json。
-3. 默认情况下，脚本会把文件放进 pool/，删除同一 Package 的所有旧版本，然后生成 Packages、Packages.gz、Packages.bz2 和 Release，并提交推送到 main。只有明确指定 -KeepVersions <版本号> 时才保留列出的版本。
-4. 等待 GitHub Pages 部署完成，再验证 Packages 中有对应包、Filename 指向可下载的 deb。
-5. 告知用户刷新 Sileo 软件源。这个仓库是公开的，上传的 deb 和详情页任何能访问源地址的人都可以下载或查看。
+2. 默认使用 tools/publish-deb.ps1 -DebPath <deb 文件路径> -Category 自用。脚本会把包放入 pool/self-use/，并在 Sileo 中归类到“自用”。
+3. 如果用户明确要求归类到“插件”，使用 -Category 插件。脚本会把包放入 pool/plugins/，并写入 Section: Tweaks，Sileo 中文界面显示为“插件”。
+4. 如果用户给了本次包的名称、中文简介、分类或 Sileo 详情内容，先更新 metadata/<Package>.json 和 depictions/<Package>.json。
+5. 脚本会生成 Packages、Packages.gz、Packages.bz2 和 Release，提交并推送到 main。
+6. 等待 GitHub Pages 部署完成，再验证 Packages 中有对应包，Filename 指向可下载的 deb，Section 是用户指定的分类。
+7. 告知用户刷新 Sileo 软件源。这个仓库是公开的，上传的 deb 和详情页任何能访问源地址的人都可以下载或查看。
+
+## 快捷指令分类
+
+快捷指令上传时让用户选择“自用”或“插件”，然后把 GitHub Contents API 的 path 设置为：
+
+- 自用：pool/self-use/<文件名>.deb
+- 插件：pool/plugins/<文件名>.deb
+
+索引脚本会按这两个目录自动写入 Section: 自用 或 Section: Tweaks。直接上传到 pool/<文件名>.deb 时，默认沿用 deb control 或 metadata 中的分类。
 
 如果用户要求只保存在本地或只供私有设备使用，不得执行发布脚本。
 

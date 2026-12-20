@@ -3,7 +3,7 @@
   "Description": "减少连续收到通知时横幅之间的等待，保留系统原有动画和自动关闭，并可在设置中开关。",
   "Author": "Rrubb",
   "Maintainer": "Rrubb",
-  "Section": "Tweaks",
+  "Section": "自用",
   "Depiction": "https://rrubb-121.github.io/Rrubb/depictions/com.local.instantbanners.json",
   "SileoDepiction": "https://rrubb-121.github.io/Rrubb/depictions/com.local.instantbanners.json"
 }

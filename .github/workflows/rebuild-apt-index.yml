@@ -6,6 +6,7 @@ on:
     paths:
       - "pool/**/*.deb"
       - "pool/*.deb"
+      - "metadata/**/*.json"
       - "tools/build-apt-index.py"
       - "tools/publish-apt-index-api.py"
       - ".github/workflows/rebuild-apt-index.yml"

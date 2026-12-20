@@ -3,7 +3,7 @@
   "Description": "自定义各应用及应用内联系人的通知声音和振动模式，支持设置振动时序与强度。",
   "Author": "xyzl（Rrubb维护版）",
   "Maintainer": "xyzl",
-  "Section": "Tweaks",
+  "Section": "自用",
   "Depiction": "https://rrubb-121.github.io/Rrubb/depictions/com.xyzl.customnotisoundcn.json",
   "SileoDepiction": "https://rrubb-121.github.io/Rrubb/depictions/com.xyzl.customnotisoundcn.json"
 }
