@@ -7,7 +7,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "# Widget17 小组件刷新助手 (RootHide)\n\n面向 iOS 16 的桌面小组件原地刷新与诊断工具。\n\n## 兼容环境\n\n- iPhone 14 Pro Max\n- iOS 16.3.1\n- RootHide Dopamine\n- iphoneos-arm64e\n- 需要 mobilesubstrate 或 libellekit\n\n## 当前版本\n\n0.3.36\n\n## 本次调整\n\n- 区分字段差异回执缺失或 nonce 不匹配与刷新前基线状态缺失\n- 保留最近 8 条 SBIconView 命中测试摘要，包含图标坐标、刷新区域候选、返回视图类别及覆盖层状态\n- 将宿主绘制摘要标记为 UIKit 视图渲染指纹\n\n## 验证边界\n\n本版完成 arm64 和 arm64e 构建、离线逻辑检查和安装包结构校验，尚未在 iPhone 14 Pro Max、iOS 16.3.1 真机验证。视图渲染指纹不能确认屏幕合成器最终显示的像素或卡片更新时间。蛋仔派对真实刷新入口和真实农场切换尚未实现为可用功能。"
+          "markdown": "# Widget17 小组件刷新助手 (RootHide)\n\n面向 iOS 16 的桌面小组件原地刷新与诊断工具。\n\n## 兼容环境\n\n- iPhone 14 Pro Max\n- iOS 16.3.1\n- RootHide Dopamine\n- iphoneos-arm64e\n- 需要 mobilesubstrate 或 libellekit\n\n## 当前版本\n\n0.3.37\n\n## 本次调整\n\n- 扩展发送字段差异状态前检查 Darwin 通知注册和状态写入\n- 使用同一通知令牌回读状态，区分注册、写入、回读和通知发送失败\n- 将发送端状态编码到主刷新回执通知名，并保留主 Changed、Unchanged 或 CannotCompare 回执\n- 组件数据回读仍独立显示 App Group 与组件缓存是否匹配\n\n## 最近真机证据\n\n0.3.36 的一次已接受按钮请求在 2.795 秒后返回 Changed，保存完成，App Group 和组件缓存均与回调一致。后续 15 秒和 30 秒 UIKit 视图渲染指纹发生变化，用户观察到约 22 秒时组件更新时间变化。这与插件触发刷新相符，但视图指纹不能证明最终屏幕合成结果。\n\n## 验证范围\n\n0.3.37 已完成 arm64 和 arm64e 构建、离线逻辑检查、注入协议检查、刷新路径检查及 RootHide 包结构和代码页校验，尚未在目标 iPhone 真机验证。蛋仔派对真实刷新入口和真实农场切换仍未实现为可用功能。\n"
         }
       ]
     }
