@@ -120,6 +120,7 @@ def package_stanza(root: Path, package_path: Path) -> str:
     data = package_path.read_bytes()
     original_fields = read_control(package_path)
     package_name = next(value for key, value in original_fields if key == "Package")
+    architecture = next(value for key, value in original_fields if key == "Architecture")
     overrides = read_overrides(root, package_name)
     override_map = dict(overrides)
     skip = {"Filename", "Size", "MD5sum", "SHA1", "SHA256"}
@@ -128,6 +129,14 @@ def package_stanza(root: Path, package_path: Path) -> str:
     for key, value in original_fields:
         if key not in skip:
             value = override_map.get(key, value)
+            if (
+                key == "Name"
+                and package_name == "com.evgeniy558.controlcenter18"
+                and architecture == "iphoneos-arm64e"
+                and package_path.name.endswith("_roothide.deb")
+                and not value.endswith(" (RootHide)")
+            ):
+                value += " (RootHide)"
             lines.extend(format_field(key, value))
             existing_keys.add(key)
     for key, value in overrides:

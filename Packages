@@ -8,7 +8,7 @@ Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（
  设置位于“设置 → ControlCenter18”。安装后默认关闭，请手动启用并注销 SpringBoard；设置中可保存和导入布局预设，也可提交崩溃日志（日志保留 3 天）。
  使用前请关闭其他会更改控制中心主题、模块样式或布局的插件，以免冲突。本插件仍为测试版；遇到问题时可从设置中提交崩溃日志。
 Maintainer: Rrubb
-Author: evgeniy558
+Author: evgeniy558（Rrubb维护版）
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
 Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
@@ -18,13 +18,13 @@ Version: 3.0-beta+ccborderpower.v29-1
 Installed-Size: 17663
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v29-1_iphoneos-arm64.deb
-Size: 6230268
-MD5sum: 94c5add183d7e08aa877527af6e187a1
-SHA1: 1f81e116102c4be03f03bbadf53e4a6fe7bb6dcb
-SHA256: 44a8e8b82649f5f67b86ab897eb73b830ea14492028e76b35466acf665a5f46c
+Size: 6230232
+MD5sum: 4051c5ad2ba51bb4927a500ec90c89c0
+SHA1: aaf5e007ab0f812a9a26bb93121671e64c765d4d
+SHA256: e805b667a6520b06565d73e852767847eed636d8f3f99ab9697e209d26dee59d
 
 Package: com.evgeniy558.controlcenter18
-Name: ControlCenter18 控制中心
+Name: ControlCenter18 控制中心 (RootHide)
 Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（仅限 iPhone）。
  ControlCenter18 将 iOS 18 控制中心带到 iOS 16 和 iOS 17；模块、页面和手势均按 iOS 18 的方式运行，不是主题或简单换肤。
  仅支持 iPhone，不支持 iPad。可创建多个页面并滑动切换，也可调整模块尺寸；部分模块支持更灵活的尺寸。
@@ -33,7 +33,7 @@ Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（
  设置位于“设置 → ControlCenter18”。安装后默认关闭，请手动启用并注销 SpringBoard；设置中可保存和导入布局预设，也可提交崩溃日志（日志保留 3 天）。
  使用前请关闭其他会更改控制中心主题、模块样式或布局的插件，以免冲突。本插件仍为测试版；遇到问题时可从设置中提交崩溃日志。
 Maintainer: Rrubb
-Author: evgeniy558
+Author: evgeniy558（Rrubb维护版）
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
 Icon: file:///Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
@@ -59,7 +59,7 @@ Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（
  设置位于“设置 → ControlCenter18”。安装后默认关闭，请手动启用并注销 SpringBoard；设置中可保存和导入布局预设，也可提交崩溃日志（日志保留 3 天）。
  使用前请关闭其他会更改控制中心主题、模块样式或布局的插件，以免冲突。本插件仍为测试版；遇到问题时可从设置中提交崩溃日志。
 Maintainer: Rrubb
-Author: evgeniy558
+Author: evgeniy558（Rrubb维护版）
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
 Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
@@ -75,7 +75,7 @@ SHA1: 28617f0d4581bad04178afce3e489a4942d0c9b3
 SHA256: f2619778bca9b3f5f985a594bbd320a52299312f93260f1e1474e6c81ffcc0ec
 
 Package: com.evgeniy558.controlcenter18
-Name: ControlCenter18 控制中心
+Name: ControlCenter18 控制中心 (RootHide)
 Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（仅限 iPhone）。
  ControlCenter18 将 iOS 18 控制中心带到 iOS 16 和 iOS 17；模块、页面和手势均按 iOS 18 的方式运行，不是主题或简单换肤。
  仅支持 iPhone，不支持 iPad。可创建多个页面并滑动切换，也可调整模块尺寸；部分模块支持更灵活的尺寸。
@@ -84,7 +84,7 @@ Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（
  设置位于“设置 → ControlCenter18”。安装后默认关闭，请手动启用并注销 SpringBoard；设置中可保存和导入布局预设，也可提交崩溃日志（日志保留 3 天）。
  使用前请关闭其他会更改控制中心主题、模块样式或布局的插件，以免冲突。本插件仍为测试版；遇到问题时可从设置中提交崩溃日志。
 Maintainer: Rrubb
-Author: evgeniy558
+Author: evgeniy558（Rrubb维护版）
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
 Icon: file:///Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png

@@ -1,5 +1,5 @@
 {
-  "minVersion": "1.0",
+  "minVersion": "0.1",
   "class": "DepictionTabView",
   "tabs": [
     {
@@ -7,7 +7,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "# ControlCenter18\n\n将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，适用于 iPhone。模块、页面和手势均按 iOS 18 的方式运行。\n\n可创建多个控制中心页面并滑动切换，也可直接添加、移动、移除模块并调整模块尺寸。连接模块集中管理 Wi-Fi、蓝牙、隔空投送、蜂窝数据、个人热点、VPN 和飞行模式。\n\n包括音乐播放、专注模式、手电筒、计时器、计算器、相机、扫码器、静音、听力、快捷指令和打开应用等系统模块。长按右上角电源按钮可打开注销、重启桌面、安全模式、关机和取消等菜单。\n\n设置位置：设置 → ControlCenter18。安装后请手动启用插件并注销 SpringBoard。建议关闭其他会修改控制中心主题、模块样式或布局的插件。\n\n原作者：evgeniy558\n后续维护：Rrubb。\n\n当前发布版本：3.0-beta+ccborderpower.v32-1"
+          "markdown": "# ControlCenter18\n\n将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，适用于 iPhone。模块、页面和手势均按 iOS 18 的方式运行。\n\n可创建多个控制中心页面并滑动切换，也可直接添加、移动、移除模块并调整模块尺寸。连接模块集中管理 Wi-Fi、蓝牙、隔空投送、蜂窝数据、个人热点、VPN 和飞行模式。\n\n包括音乐播放、专注模式、手电筒、计时器、计算器、相机、扫码器、静音、听力、快捷指令和打开应用等系统模块。长按右上角电源按钮可打开注销、重启桌面、安全模式、关机和取消等菜单。\n\n设置位置：设置 → ControlCenter18。安装后请手动启用插件并注销 SpringBoard。建议关闭其他会修改控制中心主题、模块样式或布局的插件。\n\n原作者：evgeniy558\n后续维护：Rrubb\n\n当前发布版本：3.0-beta+ccborderpower.v32-1"
         }
       ],
       "class": "DepictionStackView"
