@@ -1,6 +1,5 @@
 {
-  "Name": "控制中心不中断(RootHide)",
-  "Description": "打开控制中心时保持应用画面继续刷新，可在设置中控制插件、日志和注销 SpringBoard。适用于 iOS 16.3.x。",
+  "Description": "打开控制中心时保持应用画面继续刷新，可在设置中即时控制插件和日志。支持 iOS 16.3.x 的 RootHide 和 rootless 越狱。",
   "Author": "Rrubb",
   "Maintainer": "Rrubb",
   "Section": "Tweaks",
