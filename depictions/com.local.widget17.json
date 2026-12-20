@@ -7,7 +7,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "# Widget17 小组件刷新助手 (RootHide)\n\n面向 iOS 16 的桌面小组件原地刷新与诊断工具。当前版本优先支持小鹏小组件刷新链路、扩展回调读回、App Group 与组件缓存一致性检查、桌面宿主枚举、请求代次记录和宿主快照面指纹诊断。\n\n## 兼容环境\n\n- iPhone 14 Pro Max\n- iOS 16.3.1\n- RootHide Dopamine\n- iphoneos-arm64e\n- 需要 mobilesubstrate 或 libellekit\n\n## 当前版本\n\n0.3.30\n\n## 已知限制\n\n视图指纹只描述 SpringBoard 当前视图的内存渲染结果，不能读取卡片更新时间，也不能证明物理屏幕像素变化。宿主快照回调和图像更新调用仍需结合桌面画面和更新时间验证。蛋仔真实刷新入口和农场切换仍未作为可用功能发布。"
+          "markdown": "# Widget17 小组件刷新助手 (RootHide)\n\n面向 iOS 16 的桌面小组件原地刷新与诊断工具。当前版本优先支持小鹏小组件刷新链路、App Group 与组件缓存一致性检查、字段差异、容器状态和延迟快照指纹诊断。\n\n## 兼容环境\n\n- iPhone 14 Pro Max\n- iOS 16.3.1\n- RootHide Dopamine\n- iphoneos-arm64e\n- 需要 mobilesubstrate 或 libellekit\n\n## 当前版本\n\n0.3.34\n\n## 已知限制\n\n视图指纹只描述 SpringBoard 当前视图的内存渲染结果，不能读取卡片更新时间，也不能证明物理屏幕像素变化。宿主快照回调和图像更新调用仍需结合桌面画面和更新时间验证。蛋仔真实刷新入口和农场切换仍未作为可用功能发布。"
         }
       ]
     }

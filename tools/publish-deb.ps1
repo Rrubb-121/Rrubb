@@ -1,7 +1,8 @@
 param(
     [Parameter(Mandatory = $true)]
     [string] $DebPath,
-    [string] $CommitMessage = "Publish Debian package"
+    [string] $CommitMessage = "Publish Debian package",
+    [switch] $KeepPreviousVersions
 )
 
 $ErrorActionPreference = "Stop"
@@ -23,13 +24,31 @@ if ([IO.Path]::GetFullPath($deb) -ne [IO.Path]::GetFullPath($destination)) {
     Copy-Item -LiteralPath $deb -Destination $destination -Force
 }
 
+$fileName = [IO.Path]::GetFileName($deb)
+if ($fileName -notmatch '^([a-z0-9][a-z0-9+.-]*)_.+\.deb$') {
+    throw "The .deb filename must begin with its Debian package identifier"
+}
+$packageName = $Matches[1]
+if (-not $KeepPreviousVersions) {
+    $packagePattern = '^' + [regex]::Escape($packageName) + '_.*\.deb$'
+    Get-ChildItem -LiteralPath $pool -File |
+        Where-Object {
+            $_.Name -match $packagePattern -and
+            [IO.Path]::GetFullPath($_.FullName) -ne [IO.Path]::GetFullPath($destination)
+        } |
+        ForEach-Object {
+            Remove-Item -LiteralPath $_.FullName
+            Write-Output "Removed previous $packageName package $($_.Name)"
+        }
+}
+
 $builder = Join-Path $PSScriptRoot "build-apt-index.py"
 python $builder $repo
 if ($LASTEXITCODE -ne 0) {
     throw "APT index generation failed"
 }
 
-git -C $repo add -- "pool" "metadata" "depictions" "Packages" "Packages.gz" "Packages.bz2" "Release"
+git -C $repo add -- "pool" "metadata" "depictions" "Packages" "Packages.gz" "Packages.bz2" "Release" "tools/publish-deb.ps1"
 if ($LASTEXITCODE -ne 0) {
     throw "git add failed"
 }
