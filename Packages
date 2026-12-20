@@ -95,10 +95,10 @@ Installed-Size: 35379
 Pre-Depends: rootless-compat (>= 0.9)
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v32-1_iphoneos-arm64e_roothide.deb
-Size: 6347160
-MD5sum: 4c6ca6058f89998df6ab20c68a84fc5a
-SHA1: 4f84c82cc32a3154a208da4d6b243b8c68006a51
-SHA256: 8dc55fdd03f5e1c946fa447edac79f691080148ffd1a266bc43c76d75cec14ab
+Size: 6348580
+MD5sum: 818b72f4968a89cd6a1477ce9a571b0b
+SHA1: 05c7838c4c1355459dca626ba6a97146a40ca8be
+SHA256: b085ce621c32056aaa21b41c2f868c847b818861275a987d408cc0241a321349
 
 Package: com.local.faceidfast16
 Name: 面容窗口快速关闭 (RootHide)
