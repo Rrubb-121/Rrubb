@@ -7,7 +7,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "# 控制中心继续刷新(RootHide)\n\n1.0.5 是实验版本，尝试减少打开控制中心时前台应用画面暂停刷新的情况。目标应用可继续留在 RootHide 黑名单中。\n\n## 兼容环境\n\n- Dopamine RootHide\n- iOS 16.3.x\n- iPhone 14 Pro Max，arm64e\n\n安装后注销或重启 SpringBoard，再测试控制中心展开和收起。"
+          "markdown": "# 控制中心继续刷新(RootHide)\n\n1.0.6 会在打开控制中心时尝试维持当前应用场景的前台状态，并自动生成诊断日志。目标应用可继续留在 RootHide 黑名单中。\n\n## 兼容环境\n\n- Dopamine RootHide\n- iOS 16.3.x\n- iPhone 14 Pro Max，arm64e\n\n日志文件位于 /var/mobile/Library/Logs/ControlCenterKeepRefresh.log。超过 512 KB 后会轮转到 ControlCenterKeepRefresh.log.1。展开并收起控制中心后等待数秒，在 Filza 中前往该目录并通过分享菜单导出日志文件。"
         }
       ]
     }
