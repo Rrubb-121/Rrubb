@@ -1,12 +1,9 @@
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心
-Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（仅限 iPhone）。
- ControlCenter18 将 iOS 18 控制中心带到 iOS 16 和 iOS 17；模块、页面和手势均按 iOS 18 的方式运行，不是主题或简单换肤。
- 仅支持 iPhone，不支持 iPad。可创建多个页面并滑动切换，也可调整模块尺寸；部分模块支持更灵活的尺寸。
- 可直接在控制中心添加、移动或移除模块，无需进入设置。连接模块集中管理 Wi-Fi、蓝牙、隔空投送、蜂窝数据、个人热点、VPN 和飞行模式。
- 音乐播放器显示专辑封面与匹配歌曲颜色的光效；还包括专注模式、手电筒、计时器、计算器、相机、扫码器、静音、听力、快捷指令和打开应用等模块。
- 设置位于“设置 → ControlCenter18”。安装后默认关闭，请手动启用并注销 SpringBoard；设置中可保存和导入布局预设，也可提交崩溃日志（日志保留 3 天）。
- 使用前请关闭其他会更改控制中心主题、模块样式或布局的插件，以免冲突。本插件仍为测试版；遇到问题时可从设置中提交崩溃日志。
+Description: 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，适用于 iPhone。模块、页面和手势均按 iOS 18 的方式运行。
+可创建多个控制中心页面并滑动切换，也可调整模块尺寸；部分模块支持更灵活的尺寸。可直接在控制中心添加、移动或移除模块，无需进入设置。连接模块集中管理 Wi-Fi、蓝牙、隔空投送、蜂窝数据、个人热点、VPN 和飞行模式。
+音乐播放器显示专辑封面与匹配歌曲颜色的光效；还包括专注模式、手电筒、计时器、计算器、相机、扫码器、静音、听力、快捷指令和打开应用等模块。
+设置位于“设置 → ControlCenter18”。安装后默认关闭，请手动启用并注销 SpringBoard；设置中可保存和导入布局预设，也可提交崩溃日志（日志保留 3 天）。使用前请关闭其他会更改控制中心主题、模块样式或布局的插件，以免冲突。本插件仍为测试版；遇到问题时可从设置中提交崩溃日志。
 Maintainer: Rrubb
 Author: evgeniy558（Rrubb维护版）
 Section: Tweaks
@@ -15,23 +12,20 @@ Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/heade
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Architecture: iphoneos-arm64
 Version: 3.0-beta+ccborderpower.v29-1
-Installed-Size: 17663
+Installed-Size: 17658
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v29-1_iphoneos-arm64.deb
-Size: 6230232
-MD5sum: 4051c5ad2ba51bb4927a500ec90c89c0
-SHA1: aaf5e007ab0f812a9a26bb93121671e64c765d4d
-SHA256: e805b667a6520b06565d73e852767847eed636d8f3f99ab9697e209d26dee59d
+Size: 6230824
+MD5sum: 2df48a7f27ca14c1834cbe9fb5dffcc9
+SHA1: fad0d6ace5c90571d9bb0b5d696a403f91f1e671
+SHA256: d36060fb6a06de74ad2232fbd0e5fc0ba4a58576f463e17b0e89d86c99ae25a7
 
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心 (RootHide)
-Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（仅限 iPhone）。
- ControlCenter18 将 iOS 18 控制中心带到 iOS 16 和 iOS 17；模块、页面和手势均按 iOS 18 的方式运行，不是主题或简单换肤。
- 仅支持 iPhone，不支持 iPad。可创建多个页面并滑动切换，也可调整模块尺寸；部分模块支持更灵活的尺寸。
- 可直接在控制中心添加、移动或移除模块，无需进入设置。连接模块集中管理 Wi-Fi、蓝牙、隔空投送、蜂窝数据、个人热点、VPN 和飞行模式。
- 音乐播放器显示专辑封面与匹配歌曲颜色的光效；还包括专注模式、手电筒、计时器、计算器、相机、扫码器、静音、听力、快捷指令和打开应用等模块。
- 设置位于“设置 → ControlCenter18”。安装后默认关闭，请手动启用并注销 SpringBoard；设置中可保存和导入布局预设，也可提交崩溃日志（日志保留 3 天）。
- 使用前请关闭其他会更改控制中心主题、模块样式或布局的插件，以免冲突。本插件仍为测试版；遇到问题时可从设置中提交崩溃日志。
+Description: 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，适用于 iPhone。模块、页面和手势均按 iOS 18 的方式运行。
+可创建多个控制中心页面并滑动切换，也可调整模块尺寸；部分模块支持更灵活的尺寸。可直接在控制中心添加、移动或移除模块，无需进入设置。连接模块集中管理 Wi-Fi、蓝牙、隔空投送、蜂窝数据、个人热点、VPN 和飞行模式。
+音乐播放器显示专辑封面与匹配歌曲颜色的光效；还包括专注模式、手电筒、计时器、计算器、相机、扫码器、静音、听力、快捷指令和打开应用等模块。
+设置位于“设置 → ControlCenter18”。安装后默认关闭，请手动启用并注销 SpringBoard；设置中可保存和导入布局预设，也可提交崩溃日志（日志保留 3 天）。使用前请关闭其他会更改控制中心主题、模块样式或布局的插件，以免冲突。本插件仍为测试版；遇到问题时可从设置中提交崩溃日志。
 Maintainer: Rrubb
 Author: evgeniy558（Rrubb维护版）
 Section: Tweaks
@@ -40,24 +34,21 @@ Icon: file:///Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Architecture: iphoneos-arm64e
 Version: 3.0-beta+ccborderpower.v29-1
-Installed-Size: 35331
+Installed-Size: 35321
 Pre-Depends: rootless-compat (>= 0.9)
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v29-1_iphoneos-arm64e_roothide.deb
-Size: 6340644
-MD5sum: 1b24924d7b5bceecdbbedeab0051e243
-SHA1: 8f84f886c2533cb8c03c7eeb020573dcf55e5706
-SHA256: 0ae5755c301b7ca1c474ec045a8c610c1e516a0712e02102914552ced2b04769
+Size: 6341242
+MD5sum: 907910e8c6228c309878b397cd066d0d
+SHA1: b25bbbef528db63b18252c0cc4ce2437089bcfc5
+SHA256: 6c4a9978c6a139d42832a8e3940f655fa5b638da7032d8d82d4675e776a58043
 
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心
-Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（仅限 iPhone）。
- ControlCenter18 将 iOS 18 控制中心带到 iOS 16 和 iOS 17；模块、页面和手势均按 iOS 18 的方式运行，不是主题或简单换肤。
- 仅支持 iPhone，不支持 iPad。可创建多个页面并滑动切换，也可调整模块尺寸；部分模块支持更灵活的尺寸。
- 可直接在控制中心添加、移动或移除模块，无需进入设置。连接模块集中管理 Wi-Fi、蓝牙、隔空投送、蜂窝数据、个人热点、VPN 和飞行模式。
- 音乐播放器显示专辑封面与匹配歌曲颜色的光效；还包括专注模式、手电筒、计时器、计算器、相机、扫码器、静音、听力、快捷指令和打开应用等模块。
- 设置位于“设置 → ControlCenter18”。安装后默认关闭，请手动启用并注销 SpringBoard；设置中可保存和导入布局预设，也可提交崩溃日志（日志保留 3 天）。
- 使用前请关闭其他会更改控制中心主题、模块样式或布局的插件，以免冲突。本插件仍为测试版；遇到问题时可从设置中提交崩溃日志。
+Description: 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，适用于 iPhone。模块、页面和手势均按 iOS 18 的方式运行。
+可创建多个控制中心页面并滑动切换，也可调整模块尺寸；部分模块支持更灵活的尺寸。可直接在控制中心添加、移动或移除模块，无需进入设置。连接模块集中管理 Wi-Fi、蓝牙、隔空投送、蜂窝数据、个人热点、VPN 和飞行模式。
+音乐播放器显示专辑封面与匹配歌曲颜色的光效；还包括专注模式、手电筒、计时器、计算器、相机、扫码器、静音、听力、快捷指令和打开应用等模块。
+设置位于“设置 → ControlCenter18”。安装后默认关闭，请手动启用并注销 SpringBoard；设置中可保存和导入布局预设，也可提交崩溃日志（日志保留 3 天）。使用前请关闭其他会更改控制中心主题、模块样式或布局的插件，以免冲突。本插件仍为测试版；遇到问题时可从设置中提交崩溃日志。
 Maintainer: Rrubb
 Author: evgeniy558（Rrubb维护版）
 Section: Tweaks
@@ -66,23 +57,20 @@ Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/heade
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Architecture: iphoneos-arm64
 Version: 3.0-beta+ccborderpower.v32-1
-Installed-Size: 17689
+Installed-Size: 17691
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v32-1_iphoneos-arm64.deb
-Size: 6237450
-MD5sum: 5a4f2c6771cf8834e6a003851e4d4a3f
-SHA1: 96f4fa2003903d9f2f6b6c20c2caccc2fb59267f
-SHA256: af4057fd64d6dc20dd67d0d4c15ce91bfae0f9a59f2f563728e3f22c357648ff
+Size: 6238030
+MD5sum: c7dd1f868ec5352acc9a03fdc694014c
+SHA1: 62b080e6488e95be01f0e340b4e35baa62b90f75
+SHA256: 3d11eed6f2c297e25567a1bd936cd1104cdd5e7877cc3c0177fc30f8a0ef0d17
 
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心 (RootHide)
-Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（仅限 iPhone）。
- ControlCenter18 将 iOS 18 控制中心带到 iOS 16 和 iOS 17；模块、页面和手势均按 iOS 18 的方式运行，不是主题或简单换肤。
- 仅支持 iPhone，不支持 iPad。可创建多个页面并滑动切换，也可调整模块尺寸；部分模块支持更灵活的尺寸。
- 可直接在控制中心添加、移动或移除模块，无需进入设置。连接模块集中管理 Wi-Fi、蓝牙、隔空投送、蜂窝数据、个人热点、VPN 和飞行模式。
- 音乐播放器显示专辑封面与匹配歌曲颜色的光效；还包括专注模式、手电筒、计时器、计算器、相机、扫码器、静音、听力、快捷指令和打开应用等模块。
- 设置位于“设置 → ControlCenter18”。安装后默认关闭，请手动启用并注销 SpringBoard；设置中可保存和导入布局预设，也可提交崩溃日志（日志保留 3 天）。
- 使用前请关闭其他会更改控制中心主题、模块样式或布局的插件，以免冲突。本插件仍为测试版；遇到问题时可从设置中提交崩溃日志。
+Description: 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，适用于 iPhone。模块、页面和手势均按 iOS 18 的方式运行。
+可创建多个控制中心页面并滑动切换，也可调整模块尺寸；部分模块支持更灵活的尺寸。可直接在控制中心添加、移动或移除模块，无需进入设置。连接模块集中管理 Wi-Fi、蓝牙、隔空投送、蜂窝数据、个人热点、VPN 和飞行模式。
+音乐播放器显示专辑封面与匹配歌曲颜色的光效；还包括专注模式、手电筒、计时器、计算器、相机、扫码器、静音、听力、快捷指令和打开应用等模块。
+设置位于“设置 → ControlCenter18”。安装后默认关闭，请手动启用并注销 SpringBoard；设置中可保存和导入布局预设，也可提交崩溃日志（日志保留 3 天）。使用前请关闭其他会更改控制中心主题、模块样式或布局的插件，以免冲突。本插件仍为测试版；遇到问题时可从设置中提交崩溃日志。
 Maintainer: Rrubb
 Author: evgeniy558（Rrubb维护版）
 Section: Tweaks
@@ -91,14 +79,14 @@ Icon: file:///Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Architecture: iphoneos-arm64e
 Version: 3.0-beta+ccborderpower.v32-1
-Installed-Size: 35379
+Installed-Size: 35383
 Pre-Depends: rootless-compat (>= 0.9)
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v32-1_iphoneos-arm64e_roothide.deb
-Size: 6347574
-MD5sum: 4e7f25c17e21213c006999004dcb7859
-SHA1: 20b9534b2f12db0421b00b3d38615b0b23b5f933
-SHA256: 307eea477d04c8674efb8274679fae984f0b7661e1ac3e44c9e1c875b5b3c948
+Size: 6348008
+MD5sum: b9661b407ea41e5499369e9caf5d6cc7
+SHA1: 130871e9cc8e2b86b1b7ae486cf370298456d8a7
+SHA256: f162b51ad0d1f916279e6bb1272a797de603152cc7b3aef720048787f8b0a496
 
 Package: com.local.faceidfast16
 Name: 面容窗口快速关闭 (RootHide)
