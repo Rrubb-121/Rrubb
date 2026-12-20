@@ -8,7 +8,7 @@ Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（
  设置位于“设置 → ControlCenter18”。安装后默认关闭，请手动启用并注销 SpringBoard；设置中可保存和导入布局预设，也可提交崩溃日志（日志保留 3 天）。
  使用前请关闭其他会更改控制中心主题、模块样式或布局的插件，以免冲突。本插件仍为测试版；遇到问题时可从设置中提交崩溃日志。
 Maintainer: Rrubb
-Author: evgeniy558（Rrubb维护版）
+Author: evgeniy558
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
 Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
@@ -18,13 +18,13 @@ Version: 3.0-beta+ccborderpower.v29-1
 Installed-Size: 17663
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v29-1_iphoneos-arm64.deb
-Size: 6230232
-MD5sum: 4051c5ad2ba51bb4927a500ec90c89c0
-SHA1: aaf5e007ab0f812a9a26bb93121671e64c765d4d
-SHA256: e805b667a6520b06565d73e852767847eed636d8f3f99ab9697e209d26dee59d
+Size: 6230268
+MD5sum: 94c5add183d7e08aa877527af6e187a1
+SHA1: 1f81e116102c4be03f03bbadf53e4a6fe7bb6dcb
+SHA256: 44a8e8b82649f5f67b86ab897eb73b830ea14492028e76b35466acf665a5f46c
 
 Package: com.evgeniy558.controlcenter18
-Name: ControlCenter18 控制中心 (RootHide)
+Name: ControlCenter18 控制中心
 Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（仅限 iPhone）。
  ControlCenter18 将 iOS 18 控制中心带到 iOS 16 和 iOS 17；模块、页面和手势均按 iOS 18 的方式运行，不是主题或简单换肤。
  仅支持 iPhone，不支持 iPad。可创建多个页面并滑动切换，也可调整模块尺寸；部分模块支持更灵活的尺寸。
@@ -33,7 +33,7 @@ Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（
  设置位于“设置 → ControlCenter18”。安装后默认关闭，请手动启用并注销 SpringBoard；设置中可保存和导入布局预设，也可提交崩溃日志（日志保留 3 天）。
  使用前请关闭其他会更改控制中心主题、模块样式或布局的插件，以免冲突。本插件仍为测试版；遇到问题时可从设置中提交崩溃日志。
 Maintainer: Rrubb
-Author: evgeniy558（Rrubb维护版）
+Author: evgeniy558
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
 Icon: file:///Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
@@ -59,7 +59,7 @@ Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（
  设置位于“设置 → ControlCenter18”。安装后默认关闭，请手动启用并注销 SpringBoard；设置中可保存和导入布局预设，也可提交崩溃日志（日志保留 3 天）。
  使用前请关闭其他会更改控制中心主题、模块样式或布局的插件，以免冲突。本插件仍为测试版；遇到问题时可从设置中提交崩溃日志。
 Maintainer: Rrubb
-Author: evgeniy558（Rrubb维护版）
+Author: evgeniy558
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
 Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
@@ -75,7 +75,7 @@ SHA1: 28617f0d4581bad04178afce3e489a4942d0c9b3
 SHA256: f2619778bca9b3f5f985a594bbd320a52299312f93260f1e1474e6c81ffcc0ec
 
 Package: com.evgeniy558.controlcenter18
-Name: ControlCenter18 控制中心 (RootHide)
+Name: ControlCenter18 控制中心
 Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（仅限 iPhone）。
  ControlCenter18 将 iOS 18 控制中心带到 iOS 16 和 iOS 17；模块、页面和手势均按 iOS 18 的方式运行，不是主题或简单换肤。
  仅支持 iPhone，不支持 iPad。可创建多个页面并滑动切换，也可调整模块尺寸；部分模块支持更灵活的尺寸。
@@ -84,7 +84,7 @@ Description: iOS 18 风格的完整控制中心，适用于 iOS 16 和 iOS 17（
  设置位于“设置 → ControlCenter18”。安装后默认关闭，请手动启用并注销 SpringBoard；设置中可保存和导入布局预设，也可提交崩溃日志（日志保留 3 天）。
  使用前请关闭其他会更改控制中心主题、模块样式或布局的插件，以免冲突。本插件仍为测试版；遇到问题时可从设置中提交崩溃日志。
 Maintainer: Rrubb
-Author: evgeniy558（Rrubb维护版）
+Author: evgeniy558
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
 Icon: file:///Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
@@ -137,21 +137,21 @@ SHA256: 60524d9ed2f0522202737f036db0e41063b0fc620ccde77d4781c40d81b4487e
 
 Package: com.local.widget17
 Name: Widget17 小组件刷新助手 (RootHide)
-Description: 面向 iOS 16 的桌面小组件原地刷新与诊断工具，支持小鹏刷新链路、请求代次记录、宿主快照与视图指纹诊断。
+Description: 面向 iOS 16 的桌面小组件原地刷新与诊断工具，支持小鹏刷新链路、车况字段差异、宿主状态和延迟快照指纹诊断。
 Maintainer: Rrubb
 Author: Rrubb
 Section: Tweaks
 Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate | libellekit
 Architecture: iphoneos-arm64e
-Version: 0.3.30
+Version: 0.3.31
 Installed-Size: 508
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.widget17.json
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.widget17.json
-Filename: pool/com.local.widget17_0.3.30_iphoneos-arm64e.deb
-Size: 108760
-MD5sum: 64bfcccf2ea33c1b8c45f778ca705a36
-SHA1: 47dd1112ddd9373df157cd10e3f9a01a3f24b03e
-SHA256: 34149343a8048ccf506187d82755d901f4ad827b9bb2b511aafdf737932d5ec9
+Filename: pool/com.local.widget17_0.3.31_iphoneos-arm64e.deb
+Size: 112444
+MD5sum: 489415d69dc4ab4bb48b897090b0b19f
+SHA1: 6276e9c854246ac49358b60b5c93581fa200f7f6
+SHA256: 32bf64e94b85a4dfeaf05232367fe63075a37cea7ce7cc206143bd1a1c611018
 
 Package: com.nx.stheno
 Name: Stheno
