@@ -1,0 +1,15 @@
+{
+  "minVersion": "1.0",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "# Stheno（Rrubb自用版）\n\n在原有分屏、小窗和悬浮图标操作上增加工具入口、App 搜索和系统快捷工具。工具入口复用 Stheno 原有布局；嵌入与独立状态栏提供相同的工具页面和操作路径。\n\n## 应用搜索\n\n可浏览最近使用或全部 App，并按名称或标识搜索。选择 App 后沿 Stheno 原有分屏启动流程提交。\n\n## 快捷工具\n\n当前按系统状态提供 VPN、手电筒、截屏、深色模式、方向锁定和打开控制中心。系统录屏、录音和控制中心模块操作尚不可用。\n\n## 兼容环境\n\n- Dopamine RootHide\n- iOS 16.1 或更新版本\n- arm64e\n\n## 验证说明\n\n本地双架构构建和安装包回读已通过。此候选尚未在 iOS 16.3.1 真机上验收；嵌入／独立状态栏入口、搜索启动及快捷工具操作仍需设备测试。\n\n版本：0+iconoriginal.80main1\n\n作者：Crassna（Rrubb自用版）"
+        }
+      ]
+    }
+  ]
+}

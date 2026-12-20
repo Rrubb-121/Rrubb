@@ -1,0 +1,9 @@
+{
+  "Name": "Stheno",
+  "Description": "Stheno 分屏工具，支持分屏、缩小窗口、悬浮图标切换和应用搜索，并提供系统快捷工具页面。",
+  "Author": "Crassna（Rrubb自用版）",
+  "Maintainer": "Crassna",
+  "Section": "Tweaks",
+  "Depiction": "https://rrubb-121.github.io/Rrubb/depictions/com.nx.stheno.json",
+  "SileoDepiction": "https://rrubb-121.github.io/Rrubb/depictions/com.nx.stheno.json"
+}

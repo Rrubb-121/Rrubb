@@ -153,6 +153,24 @@ MD5sum: 7f9dcd1c9ebe8cc1ef4a7a532f343b78
 SHA1: 5ab5bf0669c0bc9f934240237f2cbdb66839c004
 SHA256: bec7082292c10c9a8c53a88eed3e5af8bc5c6b79cbd111f040d47f8e93281d29
 
+Package: com.nx.stheno
+Name: Stheno
+Description: Stheno 分屏工具，支持分屏、缩小窗口、悬浮图标切换和应用搜索，并提供系统快捷工具页面。
+Maintainer: Crassna
+Author: Crassna（Rrubb自用版）
+Section: Tweaks
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 16.1)
+Architecture: iphoneos-arm64e
+Version: 0+iconoriginal.80main1
+Installed-Size: 5082
+Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.nx.stheno.json
+SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.nx.stheno.json
+Filename: pool/c_stheno-arm64e_iconoriginal.80main1.deb
+Size: 1009300
+MD5sum: e78f23d3198ea109d306f560ed16eede
+SHA1: 81a9874509e97582e0dff535b822cbfd522afe11
+SHA256: 2da561fc8060de2f5f359324e3c567ca435ad94b5dcfe62bf3e72e054f84ba3f
+
 Package: com.rrubb.controlcenterkeeprefresh
 Name: 控制中心继续刷新(RootHide)
 Description: 实验性地在控制中心显示期间保持当前前台应用继续刷新，目标应用可留在 RootHide 黑名单中。适用于 iOS 16.3.x。
