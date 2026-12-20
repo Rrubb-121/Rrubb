@@ -186,6 +186,25 @@ MD5sum: fbf8f10b13ddc6ed9fa69f44e6a9a8e4
 SHA1: 9bb98ee3aab64d08cb12d57d998cdf5a95eeb022
 SHA256: 57ce3fc1f9bfe104a97d84eef5d561dbcaa74be5bbe698c8a2f6681e4413dd6a
 
+Package: com.rrubb.controlcenterkeeprefresh.rootless
+Name: 控制中心不中断
+Description: 打开控制中心时保持应用画面继续刷新，可在设置中控制插件、日志和注销 SpringBoard。适用于 iOS 16.3.x rootless 越狱。
+Author: Rrubb
+Maintainer: Rrubb
+Section: Tweaks
+Depends: firmware (>= 16.3), firmware (<< 16.4), mobilesubstrate | libellekit, preferenceloader
+Conflicts: com.rrubb.controlcenterkeeprefresh
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Installed-Size: 228
+Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.rootless.json
+SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.rootless.json
+Filename: pool/com.rrubb.controlcenterkeeprefresh.rootless_1.1.0_iphoneos-arm64.deb
+Size: 22652
+MD5sum: d0f0e620d6a7dec2c87cddf64183ea1e
+SHA1: 9d561bdb0969abd35cc37991e8951173d1063eb5
+SHA256: ec0716e1d3a990d942eb06ee8cfd3878120f87231e748bbf08278f10f44f7c0c
+
 Package: com.xyzl.customnotisoundcn
 Name: 自定义通知声音(roothide)
 Description: 自定义各应用及应用内联系人的通知声音和振动模式，支持设置振动时序与强度。
