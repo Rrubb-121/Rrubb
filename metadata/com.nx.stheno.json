@@ -1,6 +1,6 @@
 {
   "Name": "Stheno",
-  "Description": "Stheno 分屏工具，支持分屏、缩小窗口、悬浮图标切换，并在系统应用列表中提供快捷工具和应用搜索。",
+  "Description": "Stheno 分屏工具，支持分屏、缩小窗口、悬浮图标切换，并在系统应用列表中提供 Wi-Fi、蓝牙、低电量模式等系统快捷操作和应用搜索。",
   "Author": "Crassna（Rrubb自用版）",
   "Maintainer": "Crassna",
   "Section": "自用",
