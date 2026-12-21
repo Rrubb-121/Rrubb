@@ -1,6 +1,6 @@
 {
   "Name": "Widget17 小组件刷新助手 (RootHide)",
-  "Description": "面向 iOS 16 的桌面小组件原地刷新与诊断工具，支持小鹏刷新链路、阶段耗时、字段回执收发状态诊断和宿主视图采样。",
+  "Description": "适用于 iOS 16 的小鹏桌面组件刷新与诊断工具，提供刷新阶段耗时、桥接 ACK 和宿主视图生命周期采样。",
   "Author": "Rrubb",
   "Maintainer": "Rrubb",
   "Section": "自用",
