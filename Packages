@@ -1,3 +1,25 @@
+Package: cn.zqbb.fix120hz
+Name: Hello 120Hz
+Description: 
+ - Unlock dynamic refresh rate from 80hz to 120hz
+ - .
+ - 解锁动态刷新率80hz到120hz.
+Maintainer: zqbb
+Author: zqbb
+Section: Tweaks
+Conflicts: cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
+Architecture: iphoneos-arm64e
+Version: 3.3.3-8
+Installed-Size: 5556
+Filename: pool/plugins/cn.zqbb.fix120hz_3.3.3-8_iphoneos-arm64e.deb
+Size: 1561236
+MD5sum: badaece0d66d7e674a8a727350c108b4
+SHA1: c24b5beda210da86c46ff490d6f9b0f57e158e0e
+SHA256: 78b1693431eb611eba916a0821bd172b9f4c6d4195e2319a139fd355dd60c834
+
 Package: cn.zqbb.holdcpu
 Name: Hello CPU
 Description: (解除温控) (锁定低电量CPU频率)
