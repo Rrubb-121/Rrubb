@@ -1,3 +1,20 @@
+Package: com.airuru1.cctalkcontrolshider
+Name: 隐藏控制中心模块
+Description: 隐藏在iOS16中语音/视频通话时，控制中心上方的“视频效果”和“麦克风模式”模块
+Maintainer: airuru1
+Author: airuru1
+Section: 自用
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 72
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: pool/self-use/com.airuru1.cctalkcontrolshider_1.0.0_iphoneos-arm64e.deb
+Size: 6986
+MD5sum: 6e996e27184ec61a0d2ecb0257b58906
+SHA1: 886d9c74b6c4313b267d4d33d1e6daaca3e46c50
+SHA256: b5c9a7434a52da78fb40962a473ceb332de143fbd9d969fbb14eaa7b3f52a08a
+
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心
 Description: 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，适用于 iPhone。模块、页面和手势均按 iOS 18 的方式运行。
