@@ -1,3 +1,61 @@
+Package: cn.zqbb.holdcpu
+Name: Hello CPU
+Description: (解除温控) (锁定低电量CPU频率)
+Maintainer: zqbb
+Author: zqbb
+Section: Tweaks
+Conflicts: com.yourepo.0xash.powercuff, byg.iosios.net.powercuff, com.dao.powercuff, com.rpetrich.powercuff, com.yourepo.0xash.devicemonitor, com.yourepo.0xash.fuckthermal, com.shadow.fuckthermal, com.dao.fuckthermal, byg.iosios.net.monitor, byg.iosios.net.disablethermalmonitord, com.nan.disablethermalmonitord
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist, com.opa334.ccsupport
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.holdcpu
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.holdcpu
+Architecture: iphoneos-arm64
+Version: 2.0.0-23
+Installed-Size: 2304
+Filename: pool/plugins/cn.zqbb.holdcpu_2.0.0-23_iphoneos-arm64+(1).deb
+Size: 577530
+MD5sum: 012f1cd2578068d77fc7b2f4cda58048
+SHA1: 163cc3a8f479973aa4e0c78ad0063c8540bfcbce
+SHA256: 8e4aa633fe920b27e519039f8b62fad434180847f242c6dbc45042c7e4433113
+
+Package: cn.zqbb.holdcpu
+Name: Hello CPU
+Description: (解除温控) (锁定低电量CPU频率)
+Maintainer: zqbb
+Author: zqbb
+Section: Tweaks
+Conflicts: com.yourepo.0xash.powercuff, byg.iosios.net.powercuff, com.dao.powercuff, com.rpetrich.powercuff, com.yourepo.0xash.devicemonitor, com.yourepo.0xash.fuckthermal, com.shadow.fuckthermal, com.dao.fuckthermal, byg.iosios.net.monitor, byg.iosios.net.disablethermalmonitord, com.nan.disablethermalmonitord
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.ccsupport
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.holdcpu
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.holdcpu
+Architecture: iphoneos-arm64
+Version: 2.3.4-5
+Installed-Size: 3384
+Filename: pool/plugins/cn.zqbb.holdcpu_2.3.4-5_138140.deb
+Size: 1219846
+MD5sum: f7db044912bd18bc3f22ac7e90dd7a08
+SHA1: f60dd73b6ce690ad579742123cd453c3968e58e9
+SHA256: 5650add44d13874c243573e2c97cdd9dfabc7cbfe4dbc9071d3e34013830dee1
+
+Package: cn.zqbb.holdcpu
+Name: Hello CPU
+Description: (解除温控) (锁定低电量CPU频率)
+Maintainer: zqbb
+Author: zqbb
+Section: Tweaks
+Conflicts: com.yourepo.0xash.powercuff, byg.iosios.net.powercuff, com.dao.powercuff, com.rpetrich.powercuff, com.yourepo.0xash.devicemonitor, com.yourepo.0xash.fuckthermal, com.shadow.fuckthermal, com.dao.fuckthermal, byg.iosios.net.monitor, byg.iosios.net.disablethermalmonitord, com.nan.disablethermalmonitord
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.ccsupport
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.holdcpu
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.holdcpu
+Architecture: iphoneos-arm64e
+Version: 2.3.4-5
+Installed-Size: 3384
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: pool/plugins/cn.zqbb.holdcpu_2.3.4-5_iphoneos-arm64e-2.deb
+Size: 3121748
+MD5sum: f8db330e5a6b75c865a6805bf7d59acb
+SHA1: e0b645a5c07f81c98774d4297188a46675ee6031
+SHA256: 28ccd06bb781deefa84d9855487135c402bc8d5d225127dea17be58374cfbd63
+
 Package: com.airuru1.cctalkcontrolshider
 Name: 隐藏控制中心模块
 Description: 隐藏在iOS16中语音/视频通话时，控制中心上方的“视频效果”和“麦克风模式”模块
