@@ -157,15 +157,15 @@ Author: Crassna（Rrubb自用版）
 Section: 自用
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 16.1)
 Architecture: iphoneos-arm64e
-Version: 0+iconoriginal.87main1
-Installed-Size: 5230
+Version: 0+iconoriginal.88main1
+Installed-Size: 5231
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.nx.stheno.json
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.nx.stheno.json
-Filename: pool/self-use/com.nx.stheno_0+iconoriginal.87main1_iphoneos-arm64e.deb
-Size: 1034740
-MD5sum: cc069796209f8197ded324182bda2920
-SHA1: 29eaf148ad4953e4ec19d7ed9694dc558f5d189b
-SHA256: 85ea22230caaada8b4b89b13b81ccd611ef13ba9c292228dbfd42ddc06f1674b
+Filename: pool/self-use/com.nx.stheno_0+iconoriginal.88main1_iphoneos-arm64e.deb
+Size: 1034344
+MD5sum: 472461e3ceaa152ba13c2255e9bb2f0c
+SHA1: 8b4e40fe569304b6f20d5f310ef4b95c0523e20f
+SHA256: 02db9b41ebf8f3e7a20f7e7475b717e6e97f03cf8224f48fae218cc01de838d8
 
 Package: com.rrubb.controlcenterkeeprefresh
 Name: 控制中心继续刷新(RootHide)
