@@ -90,23 +90,6 @@ SHA1: 886d9c74b6c4313b267d4d33d1e6daaca3e46c50
 SHA256: b5c9a7434a52da78fb40962a473ceb332de143fbd9d969fbb14eaa7b3f52a08a
 
 Package: com.airuru1.landscapeccfourrows
-Name: LandscapeCCFourRows
-Description: Based on 1.2.7; only fixes kLCCFRStatusTargetTop vertical status alignment.
-Maintainer: airuru1
-Author: airuru1
-Section: 自用
-Depends: mobilesubstrate (>= 0.9.5000)
-Architecture: iphoneos-arm64e
-Version: 1.3.2
-Installed-Size: 88
-Pre-Depends: rootless-compat(>= 0.9)
-Filename: pool/self-use/com.airuru1.landscapeccfourrows_1.3.2_iphoneos-arm64e.deb
-Size: 13884
-MD5sum: 72113e8348c0548749422c5bc3c9b4ef
-SHA1: 0137a57462d0c0dab3d3032e86d0f1bedd8454e0
-SHA256: f171692356b4783db77631669592759f021c9aaa9241464d45d427001056d009
-
-Package: com.airuru1.landscapeccfourrows
 Name: 横屏控制中心四排
 Description: 模拟iOS18的横屏控制中心四排与排序，并提供横竖屏控制中心位置缩放、运营商与电量位置设置。
 Maintainer: airuru1
