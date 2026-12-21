@@ -1,6 +1,6 @@
 {
   "Name": "Widget17 小组件刷新助手 (RootHide)",
-  "Description": "适用于 iOS 16 的小鹏桌面组件刷新与诊断工具，增加宿主恢复后的栈图像更新，并采样请求后46秒、68秒视图。",
+  "Description": "适用于 iOS 16 的小鹏桌面组件刷新诊断工具，记录初始时间线、内容 API、首次图像更新和快照阶段的栈指纹。",
   "Author": "Rrubb",
   "Maintainer": "Rrubb",
   "Section": "自用",
