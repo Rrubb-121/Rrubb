@@ -311,21 +311,21 @@ SHA256: 60524d9ed2f0522202737f036db0e41063b0fc620ccde77d4781c40d81b4487e
 
 Package: com.local.widget17
 Name: Widget17 小组件刷新助手 (RootHide)
-Description: 适用于 iOS 16 的小鹏桌面组件刷新诊断工具，记录初始时间线、内容 API、首次图像更新和快照阶段的栈指纹。
+Description: iOS 16 桌面小组件原地刷新与诊断工具，记录小鹏取数回执、App Group/组件缓存回读及宿主渲染采样。
 Maintainer: Rrubb
 Author: Rrubb
 Section: 自用
 Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate | libellekit
 Architecture: iphoneos-arm64e
-Version: 0.3.43
-Installed-Size: 576
+Version: 0.3.44
+Installed-Size: 560
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.widget17.json
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.widget17.json
-Filename: pool/self-use/com.local.widget17_0.3.43_iphoneos-arm64e.deb
-Size: 127386
-MD5sum: 2b058c989248c079857cc26b9e3021a4
-SHA1: 798e3ecaa4b086a5e5e451d9a2193dce3c8610a0
-SHA256: ca95539704630f7bb5ce443ac2b82ac08dcdba4dcfee16cfd90611d0a96b3f93
+Filename: pool/self-use/com.local.widget17_0.3.44_iphoneos-arm64e.deb
+Size: 126998
+MD5sum: 22aaace06f71a7aff224d386682cf154
+SHA1: e8004145cf4e5792e7832a40b5810906c8b552a7
+SHA256: 8661145e379400d0a29d80d99a475f93eaa3e1a5ee1d0d4f21a8ada43ca13840
 
 Package: com.nx.stheno
 Name: Stheno
