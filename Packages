@@ -16,7 +16,7 @@ Architecture: iphoneos-arm64
 Version: 3.0-beta+ccborderpower.v29-1
 Installed-Size: 17658
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
-Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v29-1_iphoneos-arm64.deb
+Filename: pool/self-use/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v29-1_iphoneos-arm64.deb
 Size: 6230796
 MD5sum: 151d08e588190c885c7d51aa0ae6755b
 SHA1: 67563144162a0953ce0da4ab622f0fa7f20e891d
@@ -41,7 +41,7 @@ Version: 3.0-beta+ccborderpower.v29-1
 Installed-Size: 35321
 Pre-Depends: rootless-compat (>= 0.9)
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
-Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v29-1_iphoneos-arm64e_roothide.deb
+Filename: pool/self-use/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v29-1_iphoneos-arm64e_roothide.deb
 Size: 6341206
 MD5sum: 6769cb1a55e8e21e802e02c737911440
 SHA1: fa4d87e9aadab9a6f51297e46a72994607bbfe82
@@ -65,7 +65,7 @@ Architecture: iphoneos-arm64
 Version: 3.0-beta+ccborderpower.v32-1
 Installed-Size: 17691
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
-Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v32-1_iphoneos-arm64.deb
+Filename: pool/self-use/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v32-1_iphoneos-arm64.deb
 Size: 6238098
 MD5sum: 712f5a24a03a176fbc2e730d84f214eb
 SHA1: 48977a2a214cb0787a396194c16824e8a8f4f392
@@ -90,7 +90,7 @@ Version: 3.0-beta+ccborderpower.v32-1
 Installed-Size: 35383
 Pre-Depends: rootless-compat (>= 0.9)
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
-Filename: pool/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v32-1_iphoneos-arm64e_roothide.deb
+Filename: pool/self-use/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v32-1_iphoneos-arm64e_roothide.deb
 Size: 6348214
 MD5sum: 8da201773b6c950e1ff390b6d55ad55c
 SHA1: b56872233cde1d1ae012e925f37c9aa9a7589be4
@@ -107,7 +107,7 @@ Conflicts: com.udevs.quickdismissfaceid
 Architecture: iphoneos-arm64e
 Version: 0.2.4
 Installed-Size: 92
-Filename: pool/com.local.faceidfast16_0.2.4_iphoneos-arm64e.deb
+Filename: pool/self-use/com.local.faceidfast16_0.2.4_iphoneos-arm64e.deb
 Size: 8994
 MD5sum: 35f87dfa445cccf99049593403d68715
 SHA1: 5f6486bb9cd415b68588621e976467fa1eae3edc
@@ -125,7 +125,7 @@ Version: 1.0.0-test14
 Installed-Size: 188
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.instantbanners.json
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.instantbanners.json
-Filename: pool/com.local.instantbanners_1.0.0-test14_iphoneos-arm64e.deb
+Filename: pool/self-use/com.local.instantbanners_1.0.0-test14_iphoneos-arm64e.deb
 Size: 8654
 MD5sum: 63bc73975a3a3e9555ad9594d9ce3527
 SHA1: f1cbd98c26ca6921c733755f5b5f1c5644cb8232
@@ -179,7 +179,7 @@ Version: 1.0.1
 Installed-Size: 92
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json
-Filename: pool/com.rrubb.controlcenterkeeprefresh_1.0.1_iphoneos-arm64e.deb
+Filename: pool/self-use/com.rrubb.controlcenterkeeprefresh_1.0.1_iphoneos-arm64e.deb
 Size: 6580
 MD5sum: cac72be94599162de6e2de7eb28ef96d
 SHA1: cedf55e2b7c70a7cefc1099d6ed12e09fff2a0b6
@@ -199,7 +199,7 @@ Version: 1.1.1
 Installed-Size: 240
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json
-Filename: pool/com.rrubb.controlcenterkeeprefresh_1.1.1_iphoneos-arm64.deb
+Filename: pool/self-use/com.rrubb.controlcenterkeeprefresh_1.1.1_iphoneos-arm64.deb
 Size: 21296
 MD5sum: a21c52bae60e905e8bf864d44dad687a
 SHA1: 34c362c2617831d558e550a522c95e0cab83f26b
@@ -219,7 +219,7 @@ Version: 1.1.1
 Installed-Size: 240
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json
-Filename: pool/com.rrubb.controlcenterkeeprefresh_1.1.1_iphoneos-arm64e.deb
+Filename: pool/self-use/com.rrubb.controlcenterkeeprefresh_1.1.1_iphoneos-arm64e.deb
 Size: 21272
 MD5sum: 41526638ad0208b6de3ccb84108ed557
 SHA1: f20488f5eede8bd5f7fb91a458ed2e2e3088ba04
@@ -238,7 +238,7 @@ Installed-Size: 1180
 Pre-Depends: rootless-compat(>= 0.9)
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.xyzl.customnotisoundcn.json
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.xyzl.customnotisoundcn.json
-Filename: pool/com.xyzl.customnotisoundcn_1.7-3-1+haptics.32_iphoneos-arm64e.deb
+Filename: pool/self-use/com.xyzl.customnotisoundcn_1.7-3-1+haptics.32_iphoneos-arm64e.deb
 Size: 192036
 MD5sum: 055873450643a33753ab3a93e6648fb2
 SHA1: 1e8195a6f336d764da3349ca708e35d727f0628e
@@ -256,7 +256,7 @@ Version: 1.0.1
 Installed-Size: 288
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/io.github.local.sleepfocusnodim.json
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/io.github.local.sleepfocusnodim.json
-Filename: pool/io.github.local.sleepfocusnodim_1.0.1_iphoneos-arm64.deb
+Filename: pool/self-use/io.github.local.sleepfocusnodim_1.0.1_iphoneos-arm64.deb
 Size: 11246
 MD5sum: e4caf7575adc9b5f79594328a15e6457
 SHA1: 6f5d5f276c9a48b78cb4a2a9ebadf963c584560d
@@ -274,7 +274,7 @@ Version: 1.0.1
 Installed-Size: 292
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/io.github.local.sleepfocusnodim.json
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/io.github.local.sleepfocusnodim.json
-Filename: pool/io.github.local.sleepfocusnodim_1.0.1_iphoneos-arm64e.deb
+Filename: pool/self-use/io.github.local.sleepfocusnodim_1.0.1_iphoneos-arm64e.deb
 Size: 11238
 MD5sum: 6f3ce8e7df706a72cdf3cd6e682ba13c
 SHA1: 66e8398202aeac207811567e766fb51d9af4878e
@@ -294,7 +294,7 @@ Architecture: iphoneos-arm64e
 Version: 0.9.4
 Installed-Size: 796
 Pre-Depends: rootless-compat(>= 0.9)
-Filename: pool/me.luki.arizona_0.9.4_iphoneos-arm64e_roothide-safe-binary-fix.deb
+Filename: pool/self-use/me.luki.arizona_0.9.4_iphoneos-arm64e_roothide-safe-binary-fix.deb
 Size: 427192
 MD5sum: e9ac000f4a753a03104a540d0a5c99a5
 SHA1: 3aaa5a1f118c893a1e52df48802e4945168ed740
