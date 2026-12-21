@@ -63,6 +63,22 @@ Maintainer: airuru1
 Author: airuru1
 Section: 自用
 Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 72
+Filename: pool/self-use/com.airuru1.cctalkcontrolshider_1.0.0_iphoneos-arm64.deb
+Size: 5112
+MD5sum: 304b36a1afbc4c3d8ba946ff5b2dd998
+SHA1: 8871d1bce3716289753682575828e01cd9505cee
+SHA256: a92087a7778343a61b05ca76e3c9e1bed91c9977da740d11fb42f4c2c120d496
+
+Package: com.airuru1.cctalkcontrolshider
+Name: 隐藏控制中心模块
+Description: 隐藏在iOS16中语音/视频通话时，控制中心上方的“视频效果”和“麦克风模式”模块
+Maintainer: airuru1
+Author: airuru1
+Section: 自用
+Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Installed-Size: 72
