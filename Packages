@@ -90,6 +90,39 @@ MD5sum: 72113e8348c0548749422c5bc3c9b4ef
 SHA1: 0137a57462d0c0dab3d3032e86d0f1bedd8454e0
 SHA256: f171692356b4783db77631669592759f021c9aaa9241464d45d427001056d009
 
+Package: com.airuru1.landscapeccfourrows
+Name: 横屏控制中心四排
+Description: 模拟iOS18的横屏控制中心四排与排序，并提供横竖屏控制中心位置缩放、运营商与电量位置设置。
+Maintainer: airuru1
+Author: airuru1
+Section: 自用
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64
+Version: 2.0.0
+Installed-Size: 124
+Filename: pool/self-use/com.airuru1.landscapeccfourrows_2.0.0_iphoneos-arm64.deb
+Size: 14734
+MD5sum: 3a5ca3b47c298ac31abcf874e9269bf0
+SHA1: c4e75ae5eb73abe24cde9c36d400e3d9b6454ce5
+SHA256: 633b379b71aa31ab5d66d427676bb088596160ad845736db513b7b4130d3af8b
+
+Package: com.airuru1.landscapeccfourrows
+Name: 横屏控制中心四排
+Description: 模拟iOS18的横屏控制中心四排与排序，并提供横竖屏控制中心位置缩放、运营商与电量位置设置。
+Maintainer: airuru1
+Author: airuru1
+Section: 自用
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 2.0.0
+Installed-Size: 124
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: pool/self-use/com.airuru1.landscapeccfourrows_2.0.0_iphoneos-arm64e.deb
+Size: 20032
+MD5sum: 04af8ca4684bed26d2da9cacb96fcb96
+SHA1: 8e775cc5146fd551a077cae9c2384dd8254f586c
+SHA256: 698fc748ad9adf0d832d2b1395dad888ded2836b3a1ed7f4e3bf0d6d110c3173
+
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心
 Description: 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，适用于 iPhone。模块、页面和手势均按 iOS 18 的方式运行。
