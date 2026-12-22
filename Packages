@@ -191,7 +191,7 @@ Description: ControlCenter18
  原作者：evgeniy558\
  后续维护：Rrubb
  .
- 当前发布版本：3.0-beta+ccborderpower.v33-1
+ 当前发布版本：3.0-beta+ccborderpower.v34-1
 Maintainer: Rrubb
 Author: evgeniy558（Rrubb维护版）
 Section: 自用
@@ -223,7 +223,7 @@ Description: ControlCenter18
  原作者：evgeniy558\
  后续维护：Rrubb
  .
- 当前发布版本：3.0-beta+ccborderpower.v33-1
+ 当前发布版本：3.0-beta+ccborderpower.v34-1
 Maintainer: Rrubb
 Author: evgeniy558（Rrubb维护版）
 Section: 自用
@@ -256,7 +256,7 @@ Description: ControlCenter18
  原作者：evgeniy558\
  后续维护：Rrubb
  .
- 当前发布版本：3.0-beta+ccborderpower.v33-1
+ 当前发布版本：3.0-beta+ccborderpower.v34-1
 Maintainer: Rrubb
 Author: evgeniy558（Rrubb维护版）
 Section: 自用
@@ -288,7 +288,7 @@ Description: ControlCenter18
  原作者：evgeniy558\
  后续维护：Rrubb
  .
- 当前发布版本：3.0-beta+ccborderpower.v33-1
+ 当前发布版本：3.0-beta+ccborderpower.v34-1
 Maintainer: Rrubb
 Author: evgeniy558（Rrubb维护版）
 Section: 自用
@@ -321,7 +321,7 @@ Description: ControlCenter18
  原作者：evgeniy558\
  后续维护：Rrubb
  .
- 当前发布版本：3.0-beta+ccborderpower.v33-1
+ 当前发布版本：3.0-beta+ccborderpower.v34-1
 Maintainer: Rrubb
 Author: evgeniy558（Rrubb维护版）
 Section: 自用
@@ -353,7 +353,7 @@ Description: ControlCenter18
  原作者：evgeniy558\
  后续维护：Rrubb
  .
- 当前发布版本：3.0-beta+ccborderpower.v33-1
+ 当前发布版本：3.0-beta+ccborderpower.v34-1
 Maintainer: Rrubb
 Author: evgeniy558（Rrubb维护版）
 Section: 自用
@@ -370,6 +370,38 @@ Size: 6348392
 MD5sum: 36f7b14e6692dc2cf14fccb84a3c777c
 SHA1: 75efdfd707c0e5bf99b4d905c75fcc9fa9a83d47
 SHA256: 159c8e813c6ec8c1fd67f347148e733be6dae30386550346a36d14500234154f
+
+Package: com.evgeniy558.controlcenter18
+Name: ControlCenter18 控制中心
+Description: ControlCenter18
+ .
+ 将 iOS 18 风格的完整控制中心带到 iOS 16 和 iOS 17，适用于 iPhone。模块、页面和手势均按 iOS 18 的方式运行。
+ .
+ 可创建多个控制中心页面并滑动切换，也可调整模块尺寸；部分模块支持更灵活的尺寸。可直接在控制中心添加、移动或移除模块，无需进入设置。连接模块集中管理 Wi-Fi、蓝牙、隔空投送、蜂窝数据、个人热点、VPN 和飞行模式。
+ .
+ 音乐播放器显示专辑封面与匹配歌曲颜色的光效；还包括专注模式、手电筒、计时器、计算器、相机、扫码器、静音、听力、快捷指令和打开应用等模块。
+ .
+ 设置位于“设置 → ControlCenter18”。安装后默认关闭，请手动启用并注销 SpringBoard；设置中可保存和导入布局预设，也可提交崩溃日志（日志保留 3 天）。使用前请关闭其他会更改控制中心主题、模块样式或布局的插件，以免冲突。本插件仍为测试版；遇到问题时可从设置中提交崩溃日志。
+ .
+ 原作者：evgeniy558\
+ 后续维护：Rrubb
+ .
+ 当前发布版本：3.0-beta+ccborderpower.v34-1
+Maintainer: Rrubb
+Author: evgeniy558（Rrubb维护版）
+Section: 自用
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
+Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
+SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
+Architecture: iphoneos-arm64
+Version: 3.0-beta+ccborderpower.v34-1
+Installed-Size: 17689
+Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
+Filename: pool/self-use/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v34-1_iphoneos-arm64.deb
+Size: 6239252
+MD5sum: e9a519d1d23f13131c85d93e93059a02
+SHA1: f27a2dcfdc00f3d394b4ed1a543068a952009ca7
+SHA256: c1f9071995569721cf7c9c0e7864bd3244fe8afb0fda8ce18f7bd8a3fb5c8f8a
 
 Package: com.local.faceidfast16
 Name: 面容窗口快速关闭 (RootHide)
