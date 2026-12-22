@@ -146,19 +146,19 @@ SHA256: 698fc748ad9adf0d832d2b1395dad888ded2836b3a1ed7f4e3bf0d6d110c3173
 
 Package: com.charlieleung.watchpairingcompat
 Name: Watch Pairing Compat
-Description: 仅在 iOS 17 上测试，并成功与watch OS 26.2、26.7和 27.2.1配对。安装插件后需要重启用户空间！
+Description: 采用 PIN 配对法，扫码配对暂不支持。安装后需要重启用户空间，仅在 iOS 17.0和 watchOS 26.6 上测试成功。
 Maintainer: Charlie Leung
 Author: Charlie Leung
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 15.0)
-Architecture: iphoneos-arm64
-Version: 0.1.0
+Architecture: iphoneos-arm64e
+Version: 0.0.4
 Installed-Size: 3976
 Filename: pool/plugins/com.charlieleung.watchpairingcompat_0.0.4_iphoneos-arm64e.deb
-Size: 774620
-MD5sum: fb06039338110635332925b38030270f
-SHA1: 1c8e606d91e8565cf4d7067ed2a291b92e9b33de
-SHA256: 1dbd9910d34bf20a887dd9eccbae4db20d6ae8abf31da2048ab0335e1d22df8d
+Size: 770430
+MD5sum: 16f5146375a807f0fe8c9924e0afb0d3
+SHA1: 47df6559bac95a548e40377746a5bb1c12290dd9
+SHA256: 15bcba7757ed77bfb281199239480ef64feb10c271bda80d33c703cf45c2c57a
 
 Package: com.charlieleung.watchpairingcompat
 Name: Watch Pairing Compat
