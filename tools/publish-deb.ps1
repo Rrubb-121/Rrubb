@@ -48,7 +48,8 @@ if ($metadata.PSObject.Properties.Name -contains "Section") {
     $metadata | Add-Member -NotePropertyName Section -NotePropertyValue $categoryInfo.Section
 }
 $metadataJson = $metadata | ConvertTo-Json -Depth 20
-[IO.File]::WriteAllText($metadataPath, $metadataJson + [Environment]::NewLine, [Text.UTF8Encoding]::new($false))
+$metadataJson = $metadataJson -replace "`r`n", "`n"
+[IO.File]::WriteAllText($metadataPath, $metadataJson + "`n", [Text.UTF8Encoding]::new($false))
 
 if (-not $KeepPreviousVersions) {
     $packagePattern = '^' + [regex]::Escape($packageName) + '_.*\.deb$'
