@@ -1,6 +1,6 @@
 {
   "Name": "Widget17 小组件刷新助手 (RootHide)",
-  "Description": "iOS 16 桌面小组件原地刷新与诊断工具，记录小鹏取数回执、App Group/组件缓存回读及宿主渲染采样。",
+  "Description": "iOS 16 桌面小组件原地刷新与诊断工具，记录小鹏取数回执、App Group/组件缓存回读、宿主渲染采样和延迟采样时的前台状态。",
   "Author": "Rrubb",
   "Maintainer": "Rrubb",
   "Section": "自用",
