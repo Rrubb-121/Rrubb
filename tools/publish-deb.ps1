@@ -51,7 +51,8 @@ $metadataJson = $metadata | ConvertTo-Json -Depth 20
 $metadataJson = $metadataJson -replace "`r`n", "`n"
 [IO.File]::WriteAllText($metadataPath, $metadataJson + "`n", [Text.UTF8Encoding]::new($false))
 
-if (-not $KeepPreviousVersions) {
+# ControlCenter18 ships parallel builds and maintains its full rollback history.
+if (-not $KeepPreviousVersions -and $packageName -ne "com.evgeniy558.controlcenter18") {
     $packagePattern = '^' + [regex]::Escape($packageName) + '_.*\.deb$'
     $preservedVersionPrefixes = @($KeepVersions | ForEach-Object { $packageName + "_" + $_ + "_" })
     Get-ChildItem -LiteralPath $pool -File -Recurse |

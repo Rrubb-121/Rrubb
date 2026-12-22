@@ -163,6 +163,12 @@ def synchronize_depiction_versions(root: Path, latest_versions: dict[str, str]) 
         rendered = json.dumps(updated, ensure_ascii=False, indent=2) + "\n"
         if rendered != original:
             path.write_text(rendered, encoding="utf-8", newline="\n")
+        # Imported debs must keep their own footer when a newer build is published.
+        if package_name == "com.evgeniy558.controlcenter18":
+            tag = current_version.rsplit(".", 1)[-1]
+            if re.fullmatch(r"v\d+-\d+", tag):
+                snapshot = path.with_name(f"{package_name}-{tag}.json")
+                snapshot.write_text(rendered, encoding="utf-8", newline="\n")
 
 
 def read_overrides(root: Path, package_name: str) -> list[tuple[str, str]]:

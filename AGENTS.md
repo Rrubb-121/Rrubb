@@ -33,3 +33,5 @@
 - ControlCenter18 安装包的 Debian Description 与 Sileo 详情页使用相同的功能说明、作者维护署名和段落顺序；仅在纯文本格式不支持粗体时保留标题文字和换行。
 - Sileo 详情页底部显示当前发布版本。发布索引时从该 Package 的最新 Debian Version 自动替换“自动对应版本号”，并生成 Packages 索引。
 - 更新 ControlCenter18 详情时，不改动历史版本的运行文件；只需同步更新 Debian Description、源 metadata、详情页和版本索引。
+- 发布 ControlCenter18 使用 -KeepPreviousVersions，保留两种架构的全部旧包。仅在用户明确指定时移除指定版本。
+- 用户确认后才补充更新日志。各版本按版本号降序排列，沿用 v29-1 的标题和数字列表样式：标题后空一行，每条使用“1. 内容”连续编号，条目之间不留空行，版本之间空一行。
