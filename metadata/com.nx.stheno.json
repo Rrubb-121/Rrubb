@@ -1,6 +1,6 @@
 {
   "Name": "Stheno",
-  "Description": "Stheno 支持应用分屏、缩小窗口、悬浮图标和横屏尺寸设置，并在系统应用列表提供应用搜索、手电筒、录屏、录音及控制中心模块入口。",
+  "Description": "Stheno 支持分屏、缩小窗口、悬浮图标和横屏尺寸设置。可从屏幕边缘搜索应用、使用手电筒、截屏、录屏和控制中心模块，也可在设置中开关诊断日志。",
   "Author": "Crassna（Rrubb自用版）",
   "Maintainer": "Crassna",
   "Section": "自用",
