@@ -1,6 +1,6 @@
 {
   "Name": "Widget17 小组件刷新助手 (RootHide)",
-  "Description": "iOS 16 桌面小组件刷新与诊断工具，请求后约 2 秒记录栈指纹、匹配宿主及窗口场景状态。",
+  "Description": "iOS 16 桌面小组件刷新与诊断工具，区分数据改变与早期 UIKit 栈渲染状态。",
   "Author": "Rrubb",
   "Maintainer": "Rrubb",
   "Section": "自用",
