@@ -204,9 +204,9 @@ Installed-Size: 17663
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/self-use/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v29-1_iphoneos-arm64.deb
 Size: 6230230
-MD5sum: 29f8fbbbb21c0be7217bacd36fe823cb
-SHA1: 098c8dceac14d3eadd5f3a5cafbc7b98c1f5aaa2
-SHA256: 55eaa75ca4a2469e9a5486723721c304787431209082394b7490009b466965c9
+MD5sum: 34b4faa7a6a6a5928d644e56ab797a5a
+SHA1: 6a8000ec9cf0c81405b18b50f2e2518f9e21f101
+SHA256: a9df7ff66a711c4c775ce6e50e70533ef770c104d37d10af78a6f03ad3ca549e
 
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心 (RootHide)
@@ -236,10 +236,10 @@ Installed-Size: 35331
 Pre-Depends: rootless-compat (>= 0.9)
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/self-use/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v29-1_iphoneos-arm64e_roothide.deb
-Size: 6340642
-MD5sum: 9d2c5d5698faa92d001f68681c48e00b
-SHA1: 2ff0cb7a57e1d69d9ea81179337743f0686f479c
-SHA256: 05bdac91a1370912bd2afb1865cc4198a7b2bf4122c0fe83e8a2b1b6661a76ac
+Size: 6339352
+MD5sum: 9b1fc5f28b6d6196b2128876c91ade74
+SHA1: b5dc207bc620f2ec4d42aeac54e7228b3744b6d7
+SHA256: 0bf98e7338302be93950cb34b535b57b2c79ea4058e6f9915dc79f3df806e587
 
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心
@@ -269,9 +269,9 @@ Installed-Size: 17689
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/self-use/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v32-1_iphoneos-arm64.deb
 Size: 6237450
-MD5sum: c58bea0001d76b1be38348b58e6c3b5d
-SHA1: 1facb0a9e059153cad1365a565560ca5ffbad160
-SHA256: f85d0f0d588d69b3d88abd59d002a80cad9ac197fc7abf7785267af17abb59f9
+MD5sum: 0bd0e86569649bf485d4926ecbd9aff6
+SHA1: 4d991b9b5ffd58b1c321fec41d8c80ebbdf6ad2b
+SHA256: ee1c2b8c64168d60c7f74716d11b1208a63aaf899e2bad73e032bb113e9b0c20
 
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心 (RootHide)
@@ -301,10 +301,10 @@ Installed-Size: 35379
 Pre-Depends: rootless-compat (>= 0.9)
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/self-use/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v32-1_iphoneos-arm64e_roothide.deb
-Size: 6347572
-MD5sum: 94f80fb8b02eaabe3c87ca28ec4148bd
-SHA1: 1736258dc2265213dcb278dfb0f3c16a8ef52244
-SHA256: b5ffd6d124a668fa3982a931412d204baa2aff77dd34f784d2c86b0f7c60df0b
+Size: 6348610
+MD5sum: 238c3c30fc4ed73b0127477aa1e87401
+SHA1: 1d82f69c671449608d50f3c5b2b8e1d965e62995
+SHA256: b2c45468bd12fa1d3c1ddc5f64a6a587ca61c6ab2959c718eb957f3368f3f83a
 
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心
@@ -334,9 +334,9 @@ Installed-Size: 17689
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/self-use/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v33-1_iphoneos-arm64.deb
 Size: 6238790
-MD5sum: 0369e2fa9683432ed349fadd3f38bfbe
-SHA1: e458a6444a005278a752cc7df19dbbe4ddb916d0
-SHA256: 8e7c483f939f6883b7747a6b9d400bad72dfd0ddf872b802bd80ae172862bd61
+MD5sum: 3334df81feb57f60b01beb24e5ede9ff
+SHA1: f7faa6af94ea71dd27a68278e2d56fcf4601674e
+SHA256: 7101a4bf2817d3e3a8f4980e056a6b3925ce204098c58141c510af4e595db952
 
 Package: com.evgeniy558.controlcenter18
 Name: ControlCenter18 控制中心 (RootHide)
@@ -366,10 +366,10 @@ Installed-Size: 35379
 Pre-Depends: rootless-compat (>= 0.9)
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.evgeniy558.controlcenter18.json
 Filename: pool/self-use/com.evgeniy558.controlcenter18_3.0-beta+ccborderpower.v33-1_iphoneos-arm64e_roothide.deb
-Size: 6349358
-MD5sum: e9fca239579c3ef8537efb29a69847df
-SHA1: 81a9a13e734c9c1dd8510812821d44e16e972cd4
-SHA256: 8a627cba75d108ac70841e3247c8db0f7663a39dfb90c6838bcf2925ae274697
+Size: 6348392
+MD5sum: 36f7b14e6692dc2cf14fccb84a3c777c
+SHA1: 75efdfd707c0e5bf99b4d905c75fcc9fa9a83d47
+SHA256: 159c8e813c6ec8c1fd67f347148e733be6dae30386550346a36d14500234154f
 
 Package: com.local.faceidfast16
 Name: 面容窗口快速关闭 (RootHide)
