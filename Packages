@@ -614,7 +614,7 @@ SHA256: 267856b494e9601758c4bce50e8b8bef517d2796fbed4f15f8ea35331e8b8bad
 
 Package: com.rrubb.controlcenterkeeprefresh
 Name: 通知/控制中心不中断
-Description: 下拉通知中心或控制中心时，让当前 App 继续刷新画面。默认全局启用，可分别开关两个中心，也可只对选中的 App 启用或禁用。设置即时生效，适用于 iOS 16.3.x。
+Description: 下拉通知中心或控制中心时，让当前 App 继续刷新画面。默认全局启用，可分别开关两个中心，或为指定 App 启用或禁用。应用列表会显示每个 App 实际生效的中心，修改设置无需注销。适用于 iOS 16.3.x。
 Author: Rrubb
 Maintainer: Rrubb
 Section: 自用
@@ -622,19 +622,19 @@ Depends: firmware (>= 16.3), firmware (<< 16.4), mobilesubstrate | libellekit, p
 Conflicts: com.rrubb.controlcenterkeeprefresh.rootless
 Replaces: com.rrubb.controlcenterkeeprefresh.rootless
 Architecture: iphoneos-arm64
-Version: 1.2.1-1
+Version: 1.2.2
 Installed-Size: 260
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json
-Filename: pool/self-use/com.rrubb.controlcenterkeeprefresh_1.2.1-1_iphoneos-arm64.deb
-Size: 34246
-MD5sum: 5414ba120fe07e712b4fa145aa9a8dab
-SHA1: 87b499dd7eb74344439063ef963a6c618f9fe190
-SHA256: 15eda69b290bf9ea2261343b4a108eceadd2523c7ae18080d0239ae444a0c2a6
+Filename: pool/self-use/com.rrubb.controlcenterkeeprefresh_1.2.2_iphoneos-arm64.deb
+Size: 35424
+MD5sum: 8717970d17606bd3da4a26cc09f15a29
+SHA1: d8f6b105f8ef99dcf3d621f0ed3144a460da6821
+SHA256: 2c42535d4909ff1d95e8d48a58435033fa67459ab438c75a700e0abcd9b69dcf
 
 Package: com.rrubb.controlcenterkeeprefresh
 Name: 通知/控制中心不中断(RootHide)
-Description: 下拉通知中心或控制中心时，让当前 App 继续刷新画面。默认全局启用，可分别开关两个中心，也可只对选中的 App 启用或禁用。设置即时生效，适用于 iOS 16.3.x。
+Description: 下拉通知中心或控制中心时，让当前 App 继续刷新画面。默认全局启用，可分别开关两个中心，或为指定 App 启用或禁用。应用列表会显示每个 App 实际生效的中心，修改设置无需注销。适用于 iOS 16.3.x。
 Author: Rrubb
 Maintainer: Rrubb
 Section: 自用
@@ -642,15 +642,15 @@ Depends: firmware (>= 16.3), firmware (<< 16.4), mobilesubstrate | libellekit, p
 Conflicts: com.rrubb.controlcenterkeeprefresh.rootless
 Replaces: com.rrubb.controlcenterkeeprefresh.rootless
 Architecture: iphoneos-arm64e
-Version: 1.2.1-1
+Version: 1.2.2
 Installed-Size: 260
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json
-Filename: pool/self-use/com.rrubb.controlcenterkeeprefresh_1.2.1-1_iphoneos-arm64e.deb
-Size: 34158
-MD5sum: 9b372456b5d80a9bc7d4750f57549816
-SHA1: ce572db0a1aec410daa5d24ba0216bcfd4575d58
-SHA256: d47218cc1876b56aaee123fb6ad96c94587636188b7296b923143275ae09e7eb
+Filename: pool/self-use/com.rrubb.controlcenterkeeprefresh_1.2.2_iphoneos-arm64e.deb
+Size: 35348
+MD5sum: d6c9e5aa4251d5a169a92296ef85ca03
+SHA1: 79af66a0bf2b6fbe7ad140b0b127bca26db5cc34
+SHA256: 4e43092c52fb8c7d3b18c74886682c8ab59612dc1efcfd6ed43eaef933f1727f
 
 Package: com.xyzl.customnotisoundcn
 Name: 自定义通知声音(roothide)
