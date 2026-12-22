@@ -1,6 +1,6 @@
 {
   "Name": "Stheno",
-  "Description": "Stheno 分屏工具，支持分屏、缩小窗口、悬浮图标切换，并在系统应用列表中提供 Wi-Fi、蓝牙、低电量模式、录屏、截屏、系统控制中心模块展开、独立录音工具入口和应用搜索。",
+  "Description": "Stheno 支持应用分屏、缩小窗口、悬浮图标和横屏尺寸设置，并在系统应用列表提供应用搜索、手电筒、录屏、录音及控制中心模块入口。",
   "Author": "Crassna（Rrubb自用版）",
   "Maintainer": "Crassna",
   "Section": "自用",
