@@ -1,6 +1,6 @@
 {
   "Name": "Widget17 小组件刷新助手 (RootHide)",
-  "Description": "在 iOS 16 桌面请求刷新小鹏汽车和蛋仔派对小组件，改进小鹏刷新按钮的显示和触控，支持自动记录画面变化与切换农场叠放页。",
+  "Description": "在 iOS 16 桌面请求刷新小鹏汽车和蛋仔派对小组件。缩小并右移小鹏刷新图标，给更新时间留出空间。支持记录画面变化和切换农场叠放页。",
   "Author": "Rrubb",
   "Maintainer": "Rrubb",
   "Section": "自用",
