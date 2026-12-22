@@ -1,6 +1,6 @@
 {
   "Name": "Widget17 小组件刷新助手 (RootHide)",
-  "Description": "iOS 16 桌面小组件刷新与诊断工具，区分数据改变与早期 UIKit 栈渲染状态。",
+  "Description": "iOS 16 桌面小组件刷新与只读诊断工具，小鹏数据保存后请求系统重排时间线。",
   "Author": "Rrubb",
   "Maintainer": "Rrubb",
   "Section": "自用",
