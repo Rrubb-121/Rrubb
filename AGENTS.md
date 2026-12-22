@@ -27,3 +27,9 @@
 
 - 即时通知横幅和自定义通知声音构建为 RootHide 包时，用户可见的 Debian Name（Sileo 包名）紧接追加“(roothide)”。
 - 同步更新项目 control 或打包生成逻辑、发布源 metadata 和详情页标题；不要修改 Debian Package 标识符或插件设置页名称。
+
+## ControlCenter18 详情
+
+- ControlCenter18 安装包的 Debian Description 与 Sileo 详情页使用相同的功能说明、作者维护署名和段落顺序；仅在纯文本格式不支持粗体时保留标题文字和换行。
+- Sileo 详情页底部显示当前发布版本。发布索引时从该 Package 的最新 Debian Version 自动替换“自动对应版本号”，并生成 Packages 索引。
+- 更新 ControlCenter18 详情时，不改动历史版本的运行文件；只需同步更新 Debian Description、源 metadata、详情页和版本索引。

@@ -8,6 +8,7 @@ import gzip
 import hashlib
 import io
 import json
+import re
 import sys
 import tarfile
 from datetime import datetime, timezone
@@ -109,7 +110,59 @@ def read_control(package_path: Path) -> list[tuple[str, str]]:
 
 def format_field(key: str, value: str) -> list[str]:
     lines = value.splitlines() or [""]
-    return [f"{key}: {lines[0]}", *lines[1:]]
+    continuation = [
+        " ." if not line else line if line.startswith((" ", "\t")) else " " + line
+        for line in lines[1:]
+    ]
+    return [f"{key}: {lines[0]}", *continuation]
+
+
+def version_sort_key(version: str) -> tuple[tuple[int, object], ...]:
+    parts = re.findall(r"\d+|\D+", version)
+    return tuple((1, int(part)) if part.isdigit() else (0, part.lower()) for part in parts)
+
+
+def latest_package_versions(package_paths: list[Path]) -> dict[str, str]:
+    latest: dict[str, str] = {}
+    for path in package_paths:
+        fields = dict(read_control(path))
+        package_name = fields["Package"]
+        version = fields["Version"]
+        if package_name not in latest or version_sort_key(version) > version_sort_key(latest[package_name]):
+            latest[package_name] = version
+    return latest
+
+
+def replace_version_placeholder(value: object, current_version: str) -> object:
+    if isinstance(value, str):
+        replaced = value.replace("自动对应版本号", current_version)
+        return re.sub(
+            r"(?m)(当前发布版本：)[^\r\n]+",
+            lambda match: match.group(1) + current_version,
+            replaced,
+        )
+    if isinstance(value, list):
+        return [replace_version_placeholder(item, current_version) for item in value]
+    if isinstance(value, dict):
+        return {key: replace_version_placeholder(item, current_version) for key, item in value.items()}
+    return value
+
+
+def synchronize_depiction_versions(root: Path, latest_versions: dict[str, str]) -> None:
+    directory = root / "depictions"
+    if not directory.exists():
+        return
+    for path in directory.glob("*.json"):
+        package_name = path.stem
+        current_version = latest_versions.get(package_name)
+        if not current_version:
+            continue
+        original = path.read_text(encoding="utf-8")
+        data = json.loads(original)
+        updated = replace_version_placeholder(data, current_version)
+        rendered = json.dumps(updated, ensure_ascii=False, indent=2) + "\n"
+        if rendered != original:
+            path.write_text(rendered, encoding="utf-8", newline="\n")
 
 
 def read_overrides(root: Path, package_name: str) -> list[tuple[str, str]]:
@@ -132,13 +185,19 @@ def section_from_path(root: Path, package_path: Path) -> str | None:
     return None
 
 
-def package_stanza(root: Path, package_path: Path) -> str:
+def package_stanza(root: Path, package_path: Path, latest_versions: dict[str, str]) -> str:
     data = package_path.read_bytes()
     original_fields = read_control(package_path)
     package_name = next(value for key, value in original_fields if key == "Package")
     architecture = next(value for key, value in original_fields if key == "Architecture")
+    version = next(value for key, value in original_fields if key == "Version")
     overrides = read_overrides(root, package_name)
     override_map = dict(overrides)
+    current_version = latest_versions.get(package_name, version)
+    if "Description" in override_map:
+        override_map["Description"] = override_map["Description"].replace(
+            "自动对应版本号", current_version
+        )
     path_section = section_from_path(root, package_path)
     if path_section is not None:
         override_map["Section"] = path_section
@@ -200,7 +259,9 @@ def main() -> None:
     root = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
     pool = root / "pool"
     package_paths = sorted(pool.rglob("*.deb")) if pool.exists() else []
-    stanzas = [package_stanza(root, path) for path in package_paths]
+    latest_versions = latest_package_versions(package_paths)
+    synchronize_depiction_versions(root, latest_versions)
+    stanzas = [package_stanza(root, path, latest_versions) for path in package_paths]
     stanzas.sort(key=lambda stanza: tuple(
         next((line.split(": ", 1)[1] for line in stanza.splitlines() if line.startswith(prefix)), "")
         for prefix in ("Package:", "Version:", "Filename:")
