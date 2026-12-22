@@ -7,7 +7,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "# 控制中心不中断\n\n1.2.0 新增通知中心支持。打开控制中心，或从屏幕左上方下拉通知中心时，让当前应用画面继续刷新。目标应用可继续留在 Dopamine RootHide 黑名单中。\n\n设置中提供插件总开关和诊断日志开关，切换后即时生效。\n\n## 兼容环境\n\n- Dopamine RootHide 和 rootless 越狱\n- iOS 16.3.x\n\nRootHide 版显示为“控制中心不中断(RootHide)”，rootless 版显示为“控制中心不中断”。两种安装包使用相同的 Debian 包标识，软件源按架构提供对应文件。\n\n诊断日志默认保存在 /var/mobile/Library/Logs/ControlCenterKeepRefresh.log，超过 512 KB 后轮转到 ControlCenterKeepRefresh.log.1。日志会记录通知中心的展开和收起事件，关闭日志开关后停止写入。"
+          "markdown": "# 控制中心不中断\n\n打开控制中心或从屏幕左上方下拉通知中心时，让当前应用继续刷新画面。锁屏或熄屏后恢复系统默认行为。应用可继续留在 Dopamine RootHide 黑名单中。\n\n## 版本说明\n\n- 1.2.1 修正通知中心完全展开时被误判为锁屏的问题。\n- 1.1.1 仅支持控制中心，可在版本列表中选用。\n\n## 设置与兼容性\n\n适用于 iOS 16.3.x。RootHide 版显示为“控制中心不中断(RootHide)”，rootless 版显示为“控制中心不中断”。\n\n在系统设置中可开关插件和诊断日志，切换后即时生效。日志保存在 /var/mobile/Library/Logs/ControlCenterKeepRefresh.log，超过 512 KB 后轮转到同目录的 ControlCenterKeepRefresh.log.1。"
         }
       ]
     }
