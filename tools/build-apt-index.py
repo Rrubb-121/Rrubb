@@ -55,10 +55,14 @@ def read_ar_members(data: bytes):
 
 
 def read_control(package_path: Path) -> list[tuple[str, str]]:
+    return read_control_bytes(package_path.read_bytes(), package_path.name)
+
+
+def read_control_bytes(data: bytes, package_path: str) -> list[tuple[str, str]]:
     control_member = next(
         (
             (name, payload)
-            for name, payload in read_ar_members(package_path.read_bytes())
+            for name, payload in read_ar_members(data)
             if name.startswith("control.tar")
         ),
         None,
@@ -160,8 +164,9 @@ def synchronize_depiction_versions(root: Path, latest_versions: dict[str, str]) 
         original = path.read_text(encoding="utf-8")
         data = json.loads(original)
         updated = replace_version_placeholder(data, current_version)
-        rendered = json.dumps(updated, ensure_ascii=False, indent=2) + "\n"
-        if rendered != original:
+        rendered = original
+        if updated != data:
+            rendered = json.dumps(updated, ensure_ascii=False, indent=2) + "\n"
             path.write_text(rendered, encoding="utf-8", newline="\n")
         # Imported debs must keep their own footer when a newer build is published.
         if package_name == "com.evgeniy558.controlcenter18":
@@ -193,7 +198,7 @@ def section_from_path(root: Path, package_path: Path) -> str | None:
 
 def package_stanza(root: Path, package_path: Path, latest_versions: dict[str, str]) -> str:
     data = package_path.read_bytes()
-    original_fields = read_control(package_path)
+    original_fields = read_control_bytes(data, package_path.name)
     package_name = next(value for key, value in original_fields if key == "Package")
     architecture = next(value for key, value in original_fields if key == "Architecture")
     version = next(value for key, value in original_fields if key == "Version")
@@ -223,12 +228,10 @@ def package_stanza(root: Path, package_path: Path, latest_versions: dict[str, st
                 value += " (RootHide)"
             lines.extend(format_field(key, value))
             existing_keys.add(key)
-    for key, value in overrides:
+    for key, value in override_map.items():
         if key not in existing_keys:
             lines.extend(format_field(key, value))
             existing_keys.add(key)
-    if "Section" in override_map and "Section" not in existing_keys:
-        lines.extend(format_field("Section", override_map["Section"]))
     relative = package_path.relative_to(root).as_posix()
     lines.extend(
         [

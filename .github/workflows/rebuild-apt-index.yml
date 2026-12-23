@@ -1,48 +1,56 @@
 name: Rebuild APT index
 
 on:
+  workflow_dispatch:
   push:
     branches: [main]
     paths:
       - "pool/**/*.deb"
       - "pool/*.deb"
       - "metadata/**/*.json"
+      - "depictions/**/*.json"
       - "tools/build-apt-index.py"
+      - "tools/github_repo.py"
       - "tools/publish-apt-index-api.py"
       - ".github/workflows/rebuild-apt-index.yml"
 
 permissions:
   contents: write
 
+concurrency:
+  group: rrubb-apt-main
+  cancel-in-progress: false
+
 jobs:
   rebuild:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - name: Download triggering source snapshot
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          archive="$RUNNER_TEMP/rrubb-source.tar.gz"
-          source="$RUNNER_TEMP/rrubb-source"
-          curl --fail --silent --show-error --location \
-            -H "Authorization: Bearer $GITHUB_TOKEN" \
-            -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/repos/$GITHUB_REPOSITORY/tarball/$GITHUB_SHA" \
-            -o "$archive"
-          mkdir -p "$source"
-          tar -xzf "$archive" --strip-components=1 -C "$source"
-          echo "SOURCE_DIR=$source" >> "$GITHUB_ENV"
-
       - name: Install Zstandard support
         run: python3 -m pip install zstandard
 
-      - name: Build package indexes
-        run: python3 "$SOURCE_DIR/tools/build-apt-index.py" "$SOURCE_DIR"
-
-      - name: Publish package indexes through GitHub API
+      - name: Build and publish from the latest main
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          GITHUB_SHA: ${{ github.sha }}
-          GITHUB_REPOSITORY: ${{ github.repository }}
-        run: python3 "$SOURCE_DIR/tools/publish-apt-index-api.py" "$SOURCE_DIR"
+        shell: bash
+        run: |
+          set -euo pipefail
+          api="https://api.github.com/repos/$GITHUB_REPOSITORY"
+          fetch() {
+            curl --fail --silent --show-error --location --retry 3 \
+              -H "Authorization: Bearer $GITHUB_TOKEN" \
+              -H "Accept: application/vnd.github+json" "$@"
+          }
+          for attempt in {1..6}; do
+            SOURCE_SHA=$(fetch "$api/git/ref/heads/main" | jq -er '.object.sha')
+            export SOURCE_SHA
+            source_dir=$(mktemp -d "$RUNNER_TEMP/rrubb.XXXXXXXX")
+            fetch "$api/tarball/$SOURCE_SHA" -o "$RUNNER_TEMP/rrubb-source.tar.gz"
+            tar -xzf "$RUNNER_TEMP/rrubb-source.tar.gz" --strip-components=1 -C "$source_dir"
+            python3 "$source_dir/tools/build-apt-index.py" "$source_dir"
+            status=0
+            python3 "$source_dir/tools/publish-apt-index-api.py" "$source_dir" || status=$?
+            if [[ $status -ne 75 ]]; then exit "$status"; fi
+          done
+          echo "The source changed in every attempt. Re-run this workflow." >&2
+          exit 1
