@@ -538,21 +538,21 @@ SHA256: 60524d9ed2f0522202737f036db0e41063b0fc620ccde77d4781c40d81b4487e
 
 Package: com.local.widget17
 Name: Widget17 小组件刷新助手 (RootHide)
-Description: 在 iOS 16 桌面点按蛋仔派对和小鹏汽车小组件即可请求刷新。重启桌面后可查看上轮结果，画面持续相同时最多补发一次请求。蛋仔双卡可切换实际叠放页。小鹏支持只读车控兼容性检查，5.25.1 的原组件车控需要 iOS 17。
+Description:  在 iOS 16 桌面点按蛋仔派对和小鹏汽车小组件即可请求刷新。蛋仔中号单卡可直接打开农场选择，识别两套真实配置后可试切换，双卡支持切换叠放页。小鹏刷新改为延后重建，诊断可查看按钮配置和车控兼容性，原地车控尚未接通。
 Maintainer: Rrubb
 Author: Rrubb
 Section: 自用
 Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate | libellekit
 Architecture: iphoneos-arm64e
-Version: 0.3.57
-Installed-Size: 432
+Version: 0.3.58
+Installed-Size: 464
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.widget17.json
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.widget17.json
-Filename: pool/self-use/com.local.widget17_0.3.57_iphoneos-arm64e.deb
-Size: 84968
-MD5sum: 2620912ef401ff815ee0851adea13e7f
-SHA1: f1c1e194ea5d030ed33b527c76beb7d53d2a4d31
-SHA256: 21575184824460ad2a25df0094013201a06e8ac639b0e2923cc48683c1048113
+Filename: pool/self-use/com.local.widget17_0.3.58_iphoneos-arm64e.deb
+Size: 94816
+MD5sum: 0decf3b41e3712e143511746c7b89307
+SHA1: 650420f3f47c7df2d61e2b5fb822e6248c44e779
+SHA256: d93821f6b9574ea7e0cf459effa5cdecffd2da1c6568095a10b0666acc95a297
 
 Package: com.nx.stheno
 Name: Stheno
