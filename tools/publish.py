@@ -183,9 +183,11 @@ def fetch(path):
 
 
 def check_download(path, row):
+    digest = hashlib.sha256()
     with online(path) as response:
-        digest = hashlib.file_digest(response, "sha256").hexdigest()
-    return digest == row["SHA256"]
+        while chunk := response.read(1024 * 1024):
+            digest.update(chunk)
+    return digest.hexdigest() == row["SHA256"]
 
 
 def release_matches(release, packages):
@@ -214,7 +216,7 @@ def index_matches(rows, expected, meta):
     return True
 
 
-def verify(args, expected, meta, detail, paths):
+def verify(args, expected, meta, detail, paths, *, repo=None, head=None, debs=()):
     deadline = time.monotonic() + args.timeout
     reason = "等待部署"
     while True:
@@ -234,6 +236,19 @@ def verify(args, expected, meta, detail, paths):
             else:
                 print(f"Pages 验证通过，{args.package} 共 {len(rows)} 条索引，本次核对了 {len(paths)} 个 deb 的 SHA-256。")
                 return
+
+            # Pages can skip an intermediate deployment. A later publication is
+            # acceptable only if replaying our edit would change nothing.
+            if repo is not None and (current := repo.head()) != head:
+                latest = State.read(repo, repo.snapshot(current), args.package)
+                if latest.indexed():
+                    pending, new_rows, new_meta, new_detail = plan(args, latest, latest, debs)
+                    if pending or not set(paths).issubset(new_rows):
+                        raise RuntimeError(
+                            f"提交后 {args.package} 又被修改。请先用 --show 检查最新版本和资料。"
+                        )
+                    expected, meta, detail = new_rows, new_meta, new_detail
+                head = current
         except (URLError, TimeoutError, ConnectionError, json.JSONDecodeError) as exc:
             reason = str(exc)
         remaining = deadline - time.monotonic()
@@ -288,7 +303,7 @@ def run(args):
     print("已提交" if changes else "内容已同步", commit, flush=True)
     paths = {p for p in changes if p.endswith(".deb") and p in expected}
     paths.update(p for p in expected if any(Path(p).name == deb.name for deb in debs))
-    verify(args, expected, meta, detail, sorted(paths))
+    verify(args, expected, meta, detail, sorted(paths), repo=repo, head=commit, debs=debs)
 
 
 if __name__ == "__main__":
