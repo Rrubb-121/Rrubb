@@ -502,6 +502,23 @@ SHA1: d53c2845e433da5d245d0e8ecea7c3f1e5e34bfd
 SHA256: 6032897249f2c5fd17e048c31ce6ccd0b41403f8aa2eb11fad9e1af8c8a3344f
 
 Package: com.local.faceidfast16
+Name: 面容窗口快速关闭
+Description: iOS 16.3.1 面容验证窗口快速关闭与操作恢复。
+Maintainer: Rrubb
+Author: Rrubb
+Section: 自用
+Depends: firmware (>= 16.3.1), firmware (<< 16.4), mobilesubstrate | libellekit
+Conflicts: com.udevs.quickdismissfaceid
+Architecture: iphoneos-arm64
+Version: 0.2.4
+Installed-Size: 92
+Filename: pool/self-use/com.local.faceidfast16_0.2.4_iphoneos-arm64.deb
+Size: 9084
+MD5sum: bda13c7c2e53824060efee0427ab2355
+SHA1: cb0461c0082cd731d0a50f37a1c08d99d18d9594
+SHA256: 103b7f1d0859b45d2a5574b424e9dfd0837721be2e5cff1d07ba39a0dcf09f23
+
+Package: com.local.faceidfast16
 Name: 面容窗口快速关闭 (RootHide)
 Description: iOS 16.3.1 面容验证窗口快速关闭与操作恢复。
 Maintainer: Rrubb
