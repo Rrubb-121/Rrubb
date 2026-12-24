@@ -724,6 +724,42 @@ MD5sum: 6f3ce8e7df706a72cdf3cd6e682ba13c
 SHA1: 66e8398202aeac207811567e766fb51d9af4878e
 SHA256: 63de0ceebe75927673e8c2f223865ac874e8bce08484385fadbe551912e273f1
 
+Package: io.github.local.sleepfocusnodim
+Name: 睡眠专注不变暗
+Description: 关闭睡眠专注对锁屏和通知中心的自动变暗，支持设置开关和桌面注销。适用于 iOS 16.3.1。
+Author: Rrubb
+Maintainer: Rrubb
+Section: 自用
+Depends: firmware (>= 16.3.1), firmware (<< 16.4), mobilesubstrate | libellekit, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Installed-Size: 288
+Depiction: https://rrubb-121.github.io/Rrubb/depictions/io.github.local.sleepfocusnodim.json
+SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/io.github.local.sleepfocusnodim.json
+Filename: pool/self-use/io.github.local.sleepfocusnodim_1.0.2_iphoneos-arm64.deb
+Size: 11846
+MD5sum: dc13dc1d03c5ababb756a84629101c98
+SHA1: ad9038e47e962aa8fb963fede8a24850865eb8c7
+SHA256: e3e14dd41ab04b3a500e59ece2a4cf2db26f544e6af6400d5b817f9b02bcebe2
+
+Package: io.github.local.sleepfocusnodim
+Name: 睡眠专注不变暗(RootHide)
+Description: 关闭睡眠专注对锁屏和通知中心的自动变暗，支持设置开关和桌面注销。适用于 iOS 16.3.1。
+Author: Rrubb
+Maintainer: Rrubb
+Section: 自用
+Depends: firmware (>= 16.3.1), firmware (<< 16.4), mobilesubstrate | libellekit, preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Installed-Size: 292
+Depiction: https://rrubb-121.github.io/Rrubb/depictions/io.github.local.sleepfocusnodim.json
+SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/io.github.local.sleepfocusnodim.json
+Filename: pool/self-use/io.github.local.sleepfocusnodim_1.0.2_iphoneos-arm64e.deb
+Size: 11784
+MD5sum: ce37cc531dcdf332cff2a8ceed8edf6b
+SHA1: e481e6e5a948d10e3dd633f04624ebf42d2e50e4
+SHA256: 5281d8ef2ca30c6eeb0ac6039b58e5ffb48fea0b25bb607d13d6b99594c565f6
+
 Package: me.luki.arizona
 Name: Arizona
 Description: Move the stock clock, date and lock glyph on the fly
