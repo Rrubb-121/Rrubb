@@ -549,10 +549,10 @@ Installed-Size: 544
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.widget17.json
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.local.widget17.json
 Filename: pool/self-use/com.local.widget17_0.3.64_iphoneos-arm64e.deb
-Size: 118992
-MD5sum: d429105dde68584ea677a2f437aafe8f
-SHA1: 3c88b33a66fc4b002c1b1cbe56ed5c9e93afde98
-SHA256: ef637d31925ee8b76a94dd47e2d5d73ccd4ca9cfd701c08422ca4cf03dfa147f
+Size: 119148
+MD5sum: f7d9dc46c8df99b18c8e721233ef9c7e
+SHA1: 68ea31dde371eb310c0f3b048b534f50b778fdb7
+SHA256: 6c2fb94abc05b6b2c0e002aee98358588832943b6490d956872f6c06df3a2b59
 
 Package: com.nx.stheno
 Name: Stheno
