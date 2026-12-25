@@ -1,6 +1,6 @@
 {
   "Name": "Widget17 小组件刷新助手 (RootHide)",
-  "Description": "适用于 iOS 16 RootHide。0.3.68 为蛋仔与小鹏扩展进程增加持久在线刷新请求监听，修复已注入进程后续点击不再触发的问题。桌面实际更新时间刷新仍待 iPhone 14 Pro Max 真机验证。",
+  "Description": "适用于 iOS 16 RootHide。0.3.69 扩大并放大蛋仔中号刷新按钮，拦截刷新区的 SpringBoard 图标打开手势。离线构建校验通过，蛋仔和小鹏实际更新时间刷新待目标 iPhone 真机验证。",
   "Author": "Rrubb",
   "Maintainer": "Rrubb",
   "Section": "自用",
