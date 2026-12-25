@@ -721,21 +721,21 @@ SHA256: cad4b841c00efe2062800c5e7bfb810c0b758d0434f259974c7f6ecf3d0b2291
 
 Package: com.nx.stheno
 Name: Stheno
-Description: Stheno 支持分屏、缩小窗口、悬浮图标和横屏尺寸设置。可长按或下拉通知横幅打开分屏，缩窄横屏键盘底部留白，从屏幕边缘搜索应用、使用快捷工具和控制中心模块，也可在设置中开关诊断日志。
+Description: Stheno 支持分屏、缩小窗口、悬浮图标和横屏尺寸设置。可分别设置下拉和长按通知横幅打开分屏，缩窄横屏键盘底部留白，从屏幕边缘搜索应用、使用快捷工具和控制中心模块，也可在设置中开关诊断日志。
 Maintainer: Crassna
 Author: Crassna（Rrubb自用版）
 Section: 自用
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 16.1)
 Architecture: iphoneos-arm64e
-Version: 0+iconoriginal.100main1
-Installed-Size: 5761
+Version: 0+iconoriginal.101main1
+Installed-Size: 5762
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.nx.stheno.json
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.nx.stheno.json
-Filename: pool/self-use/com.nx.stheno_0+iconoriginal.100main1_iphoneos-arm64e.deb
-Size: 1163008
-MD5sum: 61c4821e5baed5f06be46bb38c9d36ce
-SHA1: e6b31f8488e95a4f5dde5405e1c385409ae90427
-SHA256: 53a9c9eedfff09828925237d609669d638e001a2d6cbdadc5b31c055a43af301
+Filename: pool/self-use/com.nx.stheno_0+iconoriginal.101main1_iphoneos-arm64e.deb
+Size: 1167180
+MD5sum: 0bc1fde587b59dc60fb24c875f1f6d00
+SHA1: f9d2300b78f2a28ee58108cb14ba108a715b4ef5
+SHA256: 2dee99c06cd1d605b50d58317cae566ef40a19d6e13b4d86a694b432a4826ac1
 
 Package: com.rrubb.controlcenterkeeprefresh
 Name: 控制中心不中断
