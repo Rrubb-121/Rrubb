@@ -1,6 +1,6 @@
 {
   "Name": "Widget17 小组件刷新助手 (RootHide)",
-  "Description": "适用于 iOS 16 RootHide。桌面点按蛋仔派对和小鹏汽车小组件可请求系统刷新。0.3.66 将小鹏首次手动点击改为请求系统酌情调整预算，真机效果待验证。支持蛋仔农场配置与切页，小鹏车控提供兼容性检查。",
+  "Description": "适用于 iOS 16 RootHide。可在桌面为蛋仔派对和小鹏汽车小组件发起系统刷新。源内提供 0.3.52 对照包。小鹏原地车控未接通，蛋仔农场切换待真机验证。",
   "Author": "Rrubb",
   "Maintainer": "Rrubb",
   "Section": "自用",
