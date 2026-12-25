@@ -1,6 +1,6 @@
 {
   "Name": "Widget17 小组件刷新助手 (RootHide)",
-  "Description": "适用于 iOS 16 RootHide。0.3.70 恢复桌面原生扩展刷新调用，并记录扩展注入与取数阶段。离线构建和双架构签名校验通过，目标 iPhone 上的实际刷新仍待验证。",
+  "Description": "适用于 iOS 16 RootHide。0.3.71 在扩展会话取得后立即提交桌面时间线请求，并行等待原生刷新回报。离线构建和双架构签名校验通过，目标设备结果待复测。",
   "Author": "Rrubb",
   "Maintainer": "Rrubb",
   "Section": "自用",
