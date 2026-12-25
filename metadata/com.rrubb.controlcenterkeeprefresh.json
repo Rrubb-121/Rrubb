@@ -3,5 +3,6 @@
   "Maintainer": "Rrubb",
   "Section": "自用",
   "Depiction": "https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json",
-  "SileoDepiction": "https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json"
+  "SileoDepiction": "https://rrubb-121.github.io/Rrubb/depictions/com.rrubb.controlcenterkeeprefresh.json",
+  "Description": "下拉通知中心或控制中心时，让当前 App 继续刷新画面。默认全局启用，可分别开关两个中心，或为指定 App 启用或禁用。应用列表会显示每个 App 实际生效的中心，修改设置无需注销。适用于 iOS 16.3.x。"
 }
