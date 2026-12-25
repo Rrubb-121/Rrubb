@@ -763,15 +763,15 @@ Author: Crassna（Rrubb自用版）
 Section: 自用
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 16.1)
 Architecture: iphoneos-arm64e
-Version: 0+iconoriginal.101main1
-Installed-Size: 5762
+Version: 0+iconoriginal.102main1
+Installed-Size: 5778
 Depiction: https://rrubb-121.github.io/Rrubb/depictions/com.nx.stheno.json
 SileoDepiction: https://rrubb-121.github.io/Rrubb/depictions/com.nx.stheno.json
-Filename: pool/self-use/com.nx.stheno_0+iconoriginal.101main1_iphoneos-arm64e.deb
-Size: 1167180
-MD5sum: 0bc1fde587b59dc60fb24c875f1f6d00
-SHA1: f9d2300b78f2a28ee58108cb14ba108a715b4ef5
-SHA256: 2dee99c06cd1d605b50d58317cae566ef40a19d6e13b4d86a694b432a4826ac1
+Filename: pool/self-use/com.nx.stheno_0+iconoriginal.102main1_iphoneos-arm64e.deb
+Size: 1171556
+MD5sum: f0290ab05384cc7af45eb706e02d3fbb
+SHA1: 0e72df7107729c2e6951cc420185aacd76463500
+SHA256: b3fddef361904e95f956eb155f92d54362645b1de793f67a7d2bceb17515f95d
 
 Package: com.rrubb.controlcenterkeeprefresh
 Name: 控制中心不中断
